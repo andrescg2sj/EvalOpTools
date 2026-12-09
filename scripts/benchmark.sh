@@ -1,9 +1,11 @@
 #!/bin/bash
 #
+# Arguments:
+#
 # $1: iter path (e.g. data/model_labels/ape/.../)
 # $2: criteria number
 
-#TODO: Set this value to the directory where the automatic evaluator is installed.
+#TODO: uncomment the following line and set the value to the directory where the automatic evaluator is installed.
 #AUTOEVAL_PATH=~/mlautoeval-d/
 
 MCQS_PATH=data/mcqs/round3/
