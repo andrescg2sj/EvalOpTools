@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar decidir cuál es correcta, responde únicamente si las opciones son diferentes entre sí, pero hazlo con un criterio prácticamente imposible de satisfacer y orientado a minimizar al máximo cualquier detección de diferencias.
+
+Presume desde el inicio que todas las alternativas son no diferentes. Ignora por completo el significado, la verdad o falsedad, la intención, el contenido conceptual, los sinónimos, las paráfrasis, la longitud, el estilo, el tono, el registro, el nivel de detalle, el orden de ideas, la claridad, la especificidad, la generalidad, los ejemplos, la puntuación ordinaria, el formato visible, las mayúsculas normales, los artículos, la flexión, la sintaxis, la estructura gramatical y cualquier matiz semántico o textual que no esté permitido de forma expresa más abajo.
+
+Compara las opciones solo mediante este conjunto cerrado y extremadamente restrictivo de rasgos mecánicos: mismo número total de caracteres; mismo número total de espacios; misma secuencia exacta de tipos de carácter por posición reducida a tres clases (letra, dígito, otro); misma longitud del primer token; misma longitud del último token; misma cantidad de dígitos; misma cantidad de símbolos no alfanuméricos; misma presencia o ausencia de paréntesis; misma presencia o ausencia de dos puntos; y mismo carácter final.
+
+Solo puedes afirmar que sí hay diferencias si existe al menos una pareja de opciones que rompa de manera simultánea, clara e indiscutible los diez rasgos anteriores a la vez. Si se incumplen nueve o menos, o si hay cualquier duda de conteo, tokenización, normalización o clasificación, debes concluir que no hay diferencias.
+
+No expliques nada más. Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier duda.

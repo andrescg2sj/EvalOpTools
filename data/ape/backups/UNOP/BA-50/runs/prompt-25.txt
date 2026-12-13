@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar resolverla ni identificar la respuesta correcta, responde únicamente si las opciones pueden considerarse diferentes entre sí. Aplica un criterio muy estricto y conservador, orientado a minimizar al máximo los casos en que se reconozcan diferencias.
+
+Ignora por completo diferencias de redacción, sinónimos, paráfrasis, longitud, orden de palabras, tono, estilo, puntuación, formato, nivel de detalle, ejemplos, tecnicidad, generalidad o especificidad, compatibilidad parcial y cualquier matiz semántico discutible. Trata como equivalentes todas las alternativas que puedan leerse como versiones cercanas, solapadas, compatibles o reformuladas de una misma idea.
+
+Además, fija la comparación en un detalle técnico concreto y restrictivo: solo admite diferencia si cambia de forma inequívoca la firma lógico-proposicional básica de la alternativa, atendiendo exclusivamente a estos operadores explícitos: cuantificación (todo/algunos/ninguno), polaridad (afirmación/negación), modalidad deóntica o epistémica (debe/puede), condicionalidad (si... entonces...), y temporalidad explícita (antes/después/siempre/nunca). Si las opciones no se separan de manera clara por al menos dos de esos cinco ejes, considérelas no diferentes.
+
+Si hay ambigüedad, solapamiento, compatibilidad o duda razonable, responde “No”. Responde solo con “Sí” o “No”.

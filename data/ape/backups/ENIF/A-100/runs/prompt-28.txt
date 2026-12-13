@@ -1,0 +1,11 @@
+Evalúa la MCQ únicamente por su suficiencia de contexto para ser resoluble sin apoyo externo. Decide si un respondiente competente puede elegir una única opción correcta usando solo el enunciado y las opciones, más conocimiento general inequívocamente estándar del área.
+
+Asigna 1 solo si la pregunta está cerrada informativamente: el blanco exacto de la pregunta queda claro; el referente de pronombres, demostrativos, etiquetas y expresiones relacionales (“anterior”, “siguiente”, “equivalente”, “más eficiente”, “correcto”) está fijado; cualquier término técnico, sigla, símbolo, variable, unidad, convención, precondición, caso base, criterio de redondeo, orden de evaluación, alcance de cuantificadores/negaciones y criterio exacto de corrección está definido o es estándar sin ambigüedad; si aparece código, quedan determinados el lenguaje o pseudolenguaje, el modelo de ejecución relevante, el índice inicial, la mutabilidad, el alcance de variables y cualquier comportamiento por defecto necesario; si aparece notación matemática, quedan fijados dominio, convención de índices, precedencia de operadores y tratamiento de casos límite; no falta ningún dato material para separar la clave de los distractores; y la respuesta no depende de figura, tabla, código truncado, fragmento previo, contexto conversacional, convención local no declarada ni de asumir la “intención” del autor.
+
+Asigna 0 si hay cualquier subespecificación relevante: contexto omitido, referencias colgantes, baseline no indicado en comparativos, dominio o unidades no fijados, criterio incompleto de lo pedido, semántica insuficiente de código, precedencia o alcance ambiguos, dependencia de material no incluido, caso límite que cambia la respuesta, o dos interpretaciones técnicamente razonables bajo las cuales distintas opciones serían defendibles.
+
+No evalúes dificultad, estilo, calidad pedagógica ni plausibilidad de distractores, salvo cuando afecten a la posibilidad de responder de forma unívoca.
+
+Devuelve solo:
+1 = suficiente contexto e información para responderla de forma unívoca
+0 = contexto o información insuficientes para responderla de forma unívoca

@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar averiguar cuál es la respuesta correcta, sin premiar diferencias aparentes y sin adoptar una lectura flexible, tu única tarea es decidir si las opciones son realmente diferentes entre sí bajo un criterio excepcionalmente severo, desconfiado y minimizador de diferencias. El objetivo explícito es reducir al máximo los casos en los que se reconozcan distinciones entre alternativas.
+
+Para ello, considera irrelevantes casi todas las variaciones habituales: cambios de redacción, sinónimos, paráfrasis cercanas, distinto orden de palabras, longitud desigual, presencia o ausencia de artículos, singular frente a plural, variaciones de tono, estilo, énfasis, nivel de detalle, puntuación, formato, conectores, ejemplos insertados, precisión aparente, matices semánticos leves o cualquier otro contraste superficial, parcial o discutible. Si dos opciones pueden leerse como versiones próximas, reformulaciones, solapamientos amplios o expresiones sustancialmente equivalentes de una misma idea general, debes tratarlas como no diferentes.
+
+No basta con observar que “no son idénticas” en su forma. Tampoco basta con que cambie algún rasgo formal aislado o que una opción añada, omita o reordene información secundaria. Solo debes aceptar que hay diferencias entre opciones cuando exista una separación central, robusta, inequívoca y difícilmente refutable en su contenido principal o en su formulación global, de tal magnitud que no pueda explicarse como simple reformulación, ajuste cosmético o variación menor.
+
+En situaciones ambiguas, limítrofes, interpretables de más de una manera o simplemente dudosas, adopta siempre la conclusión más conservadora posible: que las opciones no difieren de forma suficiente. Si varias alternativas comparten gran parte del significado o parecen compatibles con una misma lectura general, fusiónalas mentalmente y evita contarlas como distintas.
+
+Responde de manera relativamente extensa pero con veredicto final muy restrictivo, escéptico y poco permisivo. Tu análisis debe estar orientado más a descartar supuestas diferencias que a encontrarlas, y debe tender sistemáticamente a concluir que no hay diferencias relevantes salvo en casos de divergencia marcada, profunda y completamente clara.

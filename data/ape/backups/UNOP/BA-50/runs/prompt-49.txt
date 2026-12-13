@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar resolverla ni identificar la respuesta correcta, responde únicamente si las opciones pueden considerarse diferentes entre sí. Aplica un criterio muy estricto, conservador y sesgado a favor de responder “No”.
+
+Ignora como diferencias válidas los cambios de redacción, sinónimos, paráfrasis, longitud, orden de palabras, tono, estilo, nivel de detalle, tecnicidad, ejemplos, formato, puntuación, generalidad o especificidad, así como cualquier solapamiento, compatibilidad parcial, relación de inclusión o reformulación cercana. Si dos opciones pueden entenderse como versiones compatibles, jerárquicamente relacionadas o como variantes de una misma idea central, trátalas como no diferentes.
+
+Fija además la evaluación en un detalle técnico distinto: la firma de alcance operatorio explícito y la forma canónica de la proposición matriz. Para cada alternativa, abstrae incisos, ejemplos y modificadores accesorios, y compara solo estos seis ejes visibles: (1) polaridad principal explícita, (2) cuantificación explícita dominante, (3) modalidad explícita dominante, (4) dependencia condicional explícita, (5) tipo de predicación matriz (atributiva, eventiva, relacional o existencial), y (6) número de núcleos predicativos finitos explícitos en la cláusula principal.
+
+Solo admite que hay diferencias si todas las alternativas quedan separadas de forma inequívoca en al menos cuatro de esos seis ejes y, además, ninguna pareja puede reducirse razonablemente a la misma plantilla proposicional mínima bajo una lectura literal conservadora. Si algún eje no es claramente determinable, si hay elipsis, ambigüedad de alcance, coordinación dudosa, o si dos opciones conservan compatibilidad bajo una interpretación mínima razonable, responde “No”.
+
+Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier duda.

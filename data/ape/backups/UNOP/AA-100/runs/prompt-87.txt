@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Indica de manera muy general en qué se distinguen las opciones entre sí. Mantén un criterio abierto, ligero y claramente permisivo: toma como diferencia válida cualquier pequeño matiz de redacción, longitud, orden, estilo, tono, nivel de detalle, formato o presentación, aunque sea sutil o solo aparente. No hace falta profundizar ni comprobar si el significado de fondo coincide; basta con señalar de forma flexible cualquier rasgo por el que las alternativas puedan verse como distintas.

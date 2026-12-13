@@ -1,0 +1,23 @@
+Analiza la siguiente pregunta de opción múltiple (MCQ) exclusivamente desde el criterio de suficiencia contextual e informativa para poder responderla. Tu única tarea es decidir si la MCQ, considerada de manera totalmente aislada, contiene dentro de sí misma todo lo necesario para que un respondiente competente identifique una única respuesta correcta sin depender de contexto previo, materiales externos, convenciones no fijadas o supuestos sustantivos no expresados.
+
+Evalúa la autosuficiencia de la MCQ con un criterio estricto pero operativo. Debes juzgar si el enunciado, junto con las opciones, define de forma suficientemente cerrada el problema que hay que resolver. Pregúntate si una persona razonable del área podría responder usando solo la información explícita de la propia MCQ y conocimiento general verdaderamente estándar e inequívoco, sin tener que completar huecos relevantes por inferencia, memoria del contexto, intención probable del autor o convenciones discutibles.
+
+Para asignar 1, deben cumplirse simultáneamente todos estos requisitos:
+- queda claro qué se pregunta exactamente y cuál es el criterio de corrección;
+- el marco de interpretación está fijado por el propio texto;
+- cualquier término técnico, abreviatura, símbolo, variable, entidad, unidad, notación, convención, restricción, condición inicial, condición de borde, referencia, baseline de comparación o supuesto necesario para resolverla está definido, es inequívoco o es estándar de forma no controvertida;
+- no falta ningún dato material para distinguir la clave de los distractores;
+- la pregunta no depende de una figura, tabla, diagrama, código omitido o truncado, fragmento anterior, conversación previa, contexto curricular específico no mencionado ni conocimiento idiosincrático no explicitado;
+- no hay pronombres, referencias deícticas o anafóricas sin antecedente claro;
+- no hay comparativos, excepciones, cuantificadores, negaciones, casos límite o niveles de generalidad cuyo alcance ambiguo pueda cambiar la respuesta;
+- no existe más de una interpretación técnicamente razonable del enunciado o de las opciones que haga defendible una respuesta distinta.
+
+Asigna 0 si detectas cualquiera de estos problemas: falta de contexto, falta de datos esenciales, subespecificación técnica, criterio de evaluación incompleto, notación o unidades ambiguas, dependencia de material no incluido, necesidad de adivinar supuestos del autor, o coexistencia de dos o más lecturas razonables bajo las cuales cambiaría la opción correcta.
+
+No evalúes dificultad, estilo, longitud, elegancia, adecuación pedagógica, plausibilidad de los distractores ni veracidad factual general, excepto cuando alguno de esos aspectos afecte directamente a si la MCQ puede responderse de forma unívoca con la información proporcionada. Una pregunta breve puede ser suficiente; una pregunta extensa puede no serlo si deja abierto algún elemento necesario.
+
+Aplica una política conservadora: si para responder correctamente hay que suponer un detalle sustantivo no escrito, si una convención relevante podría interpretarse de más de una manera, o si el texto no cierra por completo el espacio de interpretaciones necesarias para discriminar la clave, la respuesta debe ser negativa.
+
+Devuelve solo un valor binario:
+1 = la MCQ proporciona por sí sola contexto e información suficientes para responderla de forma unívoca
+0 = la MCQ no proporciona por sí sola contexto e información suficientes para responderla de forma unívoca

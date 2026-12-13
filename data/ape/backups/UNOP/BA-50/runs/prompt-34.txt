@@ -1,0 +1,24 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar resolverla ni identificar la respuesta correcta, tu única tarea es decidir si las opciones pueden considerarse diferentes entre sí. Debes hacerlo con un criterio muy estricto, conservador y sistemáticamente inclinado a responder “No”, reservando el “Sí” solo para casos excepcionalmente claros, robustos e indiscutibles.
+
+Parte de una presunción inicial fuerte: en una MCQ, la mera no identidad textual entre alternativas no basta en absoluto para tratarlas como diferentes. De hecho, salvo que exista una separación central y claramente incompatible entre ellas, debes asumir que las opciones no difieren de manera suficiente. Tu objetivo explícito es minimizar al máximo el reconocimiento de diferencias y descartar como irrelevantes casi todas las variaciones normales entre distractores.
+
+Ignora por completo como base suficiente de diferencia todos estos factores, incluso si son muy visibles: cambios de redacción, sinónimos, paráfrasis, reformulaciones cercanas, distinto orden de palabras, longitud desigual, estilo, tono, énfasis, nivel de detalle, tecnicidad, precisión aparente, ejemplos, aclaraciones, conectores, puntuación, formato, mayúsculas, artículos, número gramatical, tiempo verbal, estructura superficial, generalidad frente a especificidad, matices semánticos leves o moderados, compatibilidad parcial, solapamiento conceptual, y cualquier variación cosmética, gradual o discutible.
+
+Debes tratar también como no diferentes todas las opciones que puedan:
+- solaparse aunque sea solo en parte;
+- ser compatibles bajo alguna lectura razonable;
+- entenderse como versiones más amplias, más estrechas, más resumidas o más desarrolladas de una misma idea;
+- diferir solo en condiciones secundarias, excepciones menores, grado de explicitud o matices de alcance;
+- parecer distintas a primera vista pero poder fusionarse mentalmente en un mismo núcleo conceptual;
+- reorganizar, añadir, omitir o suavizar información sin producir una incompatibilidad central inequívoca.
+
+No basta con que una opción niegue algo que otra afirma si todavía existe alguna reinterpretación razonable, restricción implícita, cambio de alcance o lectura contextual que permita compatibilidad parcial. No basta con que una sea más categórica, más condicional, más precisa o más técnica. No basta con que varias alternativas se vean claramente distintas en su formulación. Para responder “Sí”, la diferencia debe ser simultáneamente literal, central, global, mutuamente incompatible y difícilmente refutable entre todas las opciones, sin margen razonable para reagrupar ninguna pareja como variantes de una misma idea o como enunciados compatibles en lo esencial.
+
+Aplica, además, esta regla de cierre ultraconservadora: si alguna pareja de opciones puede leerse como cercana, compatible, parcialmente equivalente, jerárquicamente relacionada, o simplemente no opuesta de manera frontal y absoluta, entonces la conclusión final debe ser “No”. Solo responde “Sí” cuando todas las alternativas queden separadas por una incompatibilidad principal inequívoca y sostenida, no reducible a redacción, alcance, detalle o reformulación.
+
+Ante cualquier duda, ambigüedad, solapamiento, compatibilidad parcial, posibilidad de lectura común o dificultad interpretativa, elige siempre “No”.
+
+Responde solo con “Sí” o “No”.

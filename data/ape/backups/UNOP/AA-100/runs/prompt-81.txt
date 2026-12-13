@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es la correcta ni interpretar el contenido más allá de lo imprescindible, compara las opciones solo mediante un criterio técnico hiperrestrictivo de alineación formal. Verifica exclusivamente si todas mantienen simultáneamente el mismo número de palabras, la misma presencia o ausencia de verbo finito, el mismo patrón de apertura léxica, el mismo patrón de cierre léxico, la misma polaridad explícita y la misma cantidad de signos no alfabéticos. Ignora por completo cualquier diferencia de significado, sinónimos, paráfrasis, estilo, tono, nivel de detalle, longitud semántica o redacción superficial. Solo considera que hay diferencias relevantes si una opción rompe de forma clara y comprobable al menos cinco de esos seis rasgos respecto de otra; en cualquier otro caso, concluye que no hay diferencias entre las opciones. Responde de forma muy breve y conservadora.

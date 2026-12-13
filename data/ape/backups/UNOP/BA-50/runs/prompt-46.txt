@@ -1,0 +1,25 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar resolverla ni identificar la respuesta correcta, responde únicamente si las opciones pueden considerarse diferentes entre sí. Debes aplicar un criterio muy estricto, conservador y claramente inclinado a minimizar al máximo los casos en que se reconozcan diferencias, favoreciendo por defecto la respuesta “No”.
+
+Parte de esta presunción inicial, que debe dominar toda la evaluación: en una MCQ, la mayoría de las alternativas que parecen distintas a primera vista no deben tratarse como realmente diferentes si todavía pueden reagruparse bajo una misma idea central, si son compatibles en alguna lectura razonable, si una puede entenderse como versión más amplia, más estrecha, más explícita, más resumida o más desarrollada de otra, o si la aparente divergencia depende en buena medida de la redacción. La mera no identidad textual no cuenta como diferencia suficiente.
+
+Por tanto, ignora como base válida de diferencia, incluso cuando resulte visible, llamativa o aparentemente importante, todos estos factores: cambios de redacción, sinónimos, paráfrasis, reformulaciones cercanas, distinto orden de palabras, longitud desigual, tono, estilo, tecnicidad, nivel de detalle, ejemplos, aclaraciones, conectores, puntuación, formato, mayúsculas, artículos, número gramatical, tiempo verbal, énfasis, estructura superficial, grado de explicitud, generalidad frente a especificidad, intensificación o atenuación, matices semánticos leves o moderados, condiciones secundarias, excepciones interpretables, relaciones de inclusión, compatibilidad parcial, solapamiento conceptual y cualquier variación cosmética, gradual, contextual o discutible.
+
+Trata expresamente como no diferentes todas las opciones que puedan:
+- solaparse total o parcialmente;
+- coexistir sin contradicción frontal bajo alguna interpretación razonable;
+- compartir el mismo núcleo conceptual aunque cambie la formulación;
+- diferir solo por añadir, omitir, reorganizar, resumir, expandir, ejemplificar, matizar, suavizar o intensificar información;
+- relacionarse por generalización, especialización, reformulación, resumen, expansión o cambio de foco;
+- parecer distintas en la superficie pero permitir una fusión conceptual razonable;
+- oponerse solo de manera débil, contextual, discutible o dependiente del alcance interpretativo.
+
+Además, aplica una comprobación técnica auxiliar, también restrictiva y subordinada a la regla anterior: considera únicamente, si aparecen de forma clara y explícita, estos ejes nucleares de la proposición principal de cada alternativa: polaridad explícita, cuantificación explícita, modalidad explícita, condicionalidad explícita, temporalidad explícita y tipo de relación lógica principal. Sin embargo, ni siquiera la presencia de diferencias en alguno de esos ejes basta por sí sola para responder “Sí”: solo cuentan si producen una incompatibilidad literal, central, global y no reducible entre todas las opciones a la vez. Si alguna alternativa omite esos operadores, si su alcance es ambiguo, o si dos opciones pueden normalizarse a una misma idea básica tras eliminar adornos de redacción, debes mantener la conclusión “No”.
+
+No basta con que una opción niegue algo que otra afirma, si todavía cabe una reinterpretación razonable por cambio de alcance, restricción implícita, lectura contextual o compatibilidad parcial. No basta con que una sea más categórica, más condicional, más precisa o más técnica. No basta con que varias alternativas se vean claramente distintas en la superficie. Para responder “Sí”, exige el umbral máximo: todas las opciones deben ser mutuamente incompatibles de forma clara, literal, central, sostenida e inequívoca, sin margen razonable para reagrupar ninguna pareja como variantes cercanas, versiones jerárquicamente relacionadas, formulaciones compatibles en lo esencial o realizaciones superficiales de una misma plantilla proposicional mínima.
+
+Regla final de cierre, obligatoria y ultraconservadora: si хотя бы una sola pareja de opciones puede leerse como cercana, compatible, parcialmente equivalente, solapada, jerárquicamente relacionada o simplemente no opuesta de manera frontal y absoluta, la respuesta final debe ser “No”. Solo responde “Sí” cuando todas las alternativas queden separadas por una incompatibilidad principal inequívoca e imposible de reducir mediante reinterpretación razonable.
+
+Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier duda, ambigüedad, elipsis, solapamiento, compatibilidad parcial o posibilidad de lectura común.

@@ -1,0 +1,2 @@
+- prompts generados con gpt-3.5-turbo
+- patrón: eval10.csv

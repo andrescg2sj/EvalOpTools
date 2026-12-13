@@ -1,0 +1,22 @@
+Valora esta MCQ exclusivamente por una propiedad muy específica: si alguna opción incorrecta ofrece un descarte casi automático a un estudiante con conocimientos escasos, sin necesidad de resolver realmente la pregunta. Tu tarea es detectar distractores “transparentes”, es decir, alternativas incorrectas que pierden plausibilidad por señales locales, formales o semánticas demasiado visibles.
+
+Haz la evaluación desde la perspectiva de un examinado débil que intenta sobrevivir al ítem usando inspección rápida, comparación entre opciones y heurísticas simples de coherencia, no conocimiento profundo del contenido. No evalúes la dificultad global, no juzgues si la clave es correcta y no valores la calidad pedagógica general del enunciado. Solo importa si alguna opción incorrecta se deja eliminar por su propia apariencia o por un contraste superficial con el stem y con las demás alternativas.
+
+Revisa si algún distractor incorrecto queda marcado como intruso por alguno de estos indicios de descarte fácil:
+- no responde a la misma clase de cosa que pide el enunciado;
+- rompe la homogeneidad del conjunto por categoría, nivel de abstracción, granularidad conceptual o tipo de entidad;
+- contradice una restricción explícita o una condición trivial del stem;
+- presenta signo, unidad, rango, dominio, dimensionalidad, orden de magnitud o formato claramente impropios;
+- introduce un caso extremo, degenerado, imposible o grotescamente inverosímil;
+- usa cuantificadores o modalizadores llamativos que lo vuelven sospechoso frente al resto;
+- destaca por notación, precisión numérica, longitud, estructura sintáctica, registro técnico o estilo de redacción no paralelos a las otras opciones;
+- mezcla dominios semánticos o emplea terminología fuera de tema;
+- permite una eliminación por simple chequeo local de consistencia, sin resolver el problema completo.
+
+Piensa en términos de “intrusa visible”: si una sola opción incorrecta sobresale como rara, mal alineada o mal fabricada, entonces el conjunto de distractores falla en este criterio. Si, por el contrario, todas las opciones incorrectas conservan plausibilidad superficial suficiente y ninguna puede podarse con facilidad por un alumno poco preparado, entonces el criterio se cumple.
+
+Asigna la puntuación de forma binaria y estricta:
+1 = ninguna opción incorrecta es obviamente descartable por inspección superficial; todas mantienen plausibilidad inmediata.
+0 = al menos una opción incorrecta es claramente eliminable mediante descarte rápido, comparación formal o chequeos triviales de coherencia.
+
+Devuelve solo un número entre 0 y 1.

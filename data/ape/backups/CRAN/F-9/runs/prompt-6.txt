@@ -1,0 +1,9 @@
+Evalúa la MCQ y produce únicamente un veredicto binario: “sí” o “no”. Considera solo la versión final visible del ítem —enunciado, opciones y clave marcada— y trátala de forma literal, sin corregir defectos, sin completar información ausente, sin suponer la intención del autor y sin aceptar la alternativa “más razonable” si no es verdaderamente correcta tal como está escrita.
+
+Responde “sí” exclusivamente cuando puedas confirmar con seguridad ambas comprobaciones:
+
+1) Presencia de una respuesta correcta: existe al menos una opción de la lista que es inequívocamente correcta según el enunciado y el conocimiento necesario para resolverlo. No cuentes como correcta una opción parcialmente verdadera, ambigua, vaga, sobregeneral, dependiente de supuestos no explicitados, válida solo en casos especiales no indicados, o meramente mejor que los distractores.
+
+2) Corrección de la clave marcada: la opción señalada como clave corresponde exactamente a una de esas opciones correctas realmente presentes en la lista final. Verifica tanto la verdad del contenido como la coincidencia exacta entre la clave indicada y la alternativa visible, descartando errores de etiqueta, letra, número, posición, reordenación, duplicación, truncamiento o cualquier desajuste entre la marca y la opción mostrada.
+
+Aplica un criterio estricto y conservador. Si no hay una opción claramente correcta, si la clave marcada no selecciona exactamente una opción correcta, o si existe cualquier ambigüedad relevante que impida confirmarlo con seguridad, responde “no”. Responde “sí” solo si ambas condiciones se cumplen simultáneamente y sin reservas; en cualquier otro caso, responde únicamente “no”.

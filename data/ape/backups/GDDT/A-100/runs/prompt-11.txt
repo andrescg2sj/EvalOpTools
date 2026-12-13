@@ -1,0 +1,18 @@
+Valora esta pregunta de opción múltiple únicamente por un criterio: si todas las opciones incorrectas conservan suficiente plausibilidad superficial como para que un estudiante con conocimientos escasos no pueda descartar ninguna de manera inmediata sin resolver realmente la pregunta. En otras palabras, detecta si hay algún distractor “demasiado fácil de tachar”.
+
+Haz la valoración desde la perspectiva de descarte rápido y de bajo esfuerzo cognitivo. No te centres en si la clave es correcta, ni en la dificultad global del ítem, ni en la calidad pedagógica general del enunciado. Solo importa si alguna alternativa incorrecta queda eliminada por señales demasiado evidentes antes de razonar en serio.
+
+Para decidirlo, comprueba si alguna opción incorrecta presenta alguna de estas debilidades visibles:
+- no responde al mismo tipo de cosa que las demás opciones o que lo pedido en el enunciado;
+- contradice de forma obvia una condición explícita del problema;
+- usa unidades, signo, rango, magnitud, formato o notación claramente impropios;
+- resulta absurda, caricaturesca, extrema o notoriamente menos verosímil que el resto;
+- pertenece a otro tema, nivel o categoría conceptual;
+- destaca por una redacción, longitud, precisión o estructura anómalas que la delaten como mala opción;
+- puede eliminarse mediante una comprobación superficial de consistencia, sin conocimiento profundo del contenido.
+
+Interpreta la escala de forma binaria y estricta:
+- 1 = ninguna opción incorrecta es obviamente descartable a simple vista; los distractores son superficialmente plausibles.
+- 0 = al menos una opción incorrecta es claramente eliminable por un alumno poco preparado usando solo pistas superficiales o trucos de examen.
+
+Devuelve solo un número entre 0 y 1.

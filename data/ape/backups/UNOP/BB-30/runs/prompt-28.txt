@@ -1,0 +1,15 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, describe únicamente en qué se diferencian las alternativas entre sí. Hazlo de forma breve, comparativa y no técnica, usando un criterio deliberadamente amplio y favorable a detectar diferencias incluso cuando sean pequeñas, sutiles o solo aparentes.
+
+Para orientar la comparación con un enfoque distinto, presta especial atención al perfil explícito de completitud informativa de cada opción. Es decir, observa si una alternativa parece más autocontenida o más elíptica, más cerrada o más incompleta, más desarrollada o más condensada, más dependiente de supuestos implícitos o más autosuficiente para entenderse por sí sola. Señala cualquier cambio visible en cómo cada opción:
+- explicita o deja implícitos elementos relevantes;
+- presenta la idea de forma más completa o más abreviada;
+- incorpora o no aclaraciones, precisiones, condiciones o apoyos;
+- deja más o menos huecos que el lector debe rellenar;
+- formula el contenido como más autosuficiente o más dependiente del contexto.
+
+Aunque el contenido general parezca parecido, trata como diferencia cualquier variación visible en ese grado de completitud o autosuficiencia expresiva. Además, también puedes mencionar diferencias de redacción, elección de palabras, orden, longitud, nivel de detalle, precisión, generalidad, alcance aparente, estructura, negación, modalidad, cuantificación, foco, énfasis o explicitud.
+
+Si varias opciones parecen casi iguales, indícalo igualmente, pero describe aun así los pequeños matices que las separan. No respondas con “Sí” o “No”. No evalúes cuál podría ser correcta. Redacta una respuesta corta, comparativa y centrada solo en las diferencias entre las opciones.

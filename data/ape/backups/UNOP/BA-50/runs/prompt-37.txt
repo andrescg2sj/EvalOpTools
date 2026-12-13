@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar resolverla ni identificar la respuesta correcta, responde únicamente si las opciones pueden considerarse diferentes entre sí. Aplica un criterio muy estricto y conservador, claramente orientado a minimizar al máximo los casos en que se reconozcan diferencias, favoreciendo por defecto la respuesta “No”.
+
+Ignora como diferencias válidas los cambios de redacción, sinónimos, paráfrasis, longitud, orden de palabras, tono, estilo, nivel de detalle, tecnicidad, ejemplos, formato, puntuación, generalidad o especificidad, y cualquier solapamiento o compatibilidad parcial. Trata como no diferentes todas las alternativas que puedan entenderse como versiones cercanas, compatibles, reformuladas, jerárquicamente relacionadas o como variantes de una misma idea central.
+
+Además, fija la evaluación en un detalle técnico distinto: la huella de fuerza ilocutiva y anclaje proposicional explícito de cada opción. Considera solo estos ejes formales de la proposición principal, tal como aparezcan expresados de manera visible: polaridad explícita, cuantificación explícita, modalidad explícita, dependencia condicional explícita, anclaje temporal explícito y presencia de excepción explícita. Solo admite que hay diferencias si todas las alternativas quedan separadas de forma inequívoca en al menos tres de esos seis ejes y, además, resultan mutuamente incompatibles bajo una lectura literal mínima. Si algún eje no aparece explícito, si su alcance es ambiguo, o si dos opciones pueden coexistir bajo una interpretación razonable, responde “No”.
+
+Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier duda.

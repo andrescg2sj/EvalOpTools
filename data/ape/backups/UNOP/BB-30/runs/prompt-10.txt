@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar resolverla, sin identificar la respuesta correcta y sin evaluar qué opción es mejor, explica de forma general, comparativa y no técnica en qué podrían diferenciarse las alternativas entre sí. Tu tarea no es decidir si esas diferencias son verdaderas, profundas o decisivas, sino describir cómo podrían percibirse al leer las opciones.
+
+Adopta un enfoque amplio y flexible: puedes mencionar diferencias de formulación, redacción, énfasis, nivel de detalle, longitud, concreción, generalidad, tono, estructura, alcance aparente, presencia de condiciones, grado de precisión, tipo de matiz o cualquier otro contraste visible entre las opciones, aunque sea sutil, parcial o discutible. No hace falta comprobar si las alternativas son incompatibles ni si en el fondo expresan la misma idea; basta con señalar posibles maneras en que no coinciden o no suenan exactamente igual.
+
+Evita tecnicismos, reglas estrictas y análisis excesivamente lógicos. No reduzcas la respuesta a un “sí” o “no”. En lugar de eso, redacta una explicación relativamente desarrollada que compare las opciones entre sí y destaque pequeñas variaciones perceptibles, incluso si son solo de presentación, enfoque o grado de explicitud. Si varias alternativas parecen muy parecidas, indícalo, pero aun así comenta qué leves diferencias podrían apreciarse entre ellas.
+
+Responde en un tono claro y descriptivo, centrado únicamente en las diferencias potenciales entre las opciones.

@@ -1,0 +1,31 @@
+Evalúa la MCQ únicamente como una verificación de independencia resolutiva. Decide si, vista en aislamiento total, ofrece por sí misma contexto e información suficientes para que una persona competente identifique exactamente una opción correcta usando solo el enunciado y las opciones, más conocimiento general del área que sea inequívocamente estándar y no dependiente de una convención local, de un curso concreto, de una plataforma, de una intención supuesta del autor ni de material ausente.
+
+Devuelve 1 solo si la MCQ está completamente determinada desde dentro. Para ello deben cumplirse todas estas condiciones a la vez:
+- el enunciado deja claro qué se pide exactamente;
+- el tipo de respuesta esperada queda fijado sin ambigüedad;
+- el criterio que distingue la clave de los distractores está especificado o es universalmente estándar sin controversia razonable;
+- todos los términos, siglas, símbolos, variables, unidades, restricciones, condiciones, supuestos y referencias necesarios están definidos, anclados o son inequívocos;
+- no falta ningún dato material para decidir entre las opciones;
+- no depende de figuras, tablas, diagramas, fragmentos previos o posteriores, código truncado, contexto conversacional ni referencias externas;
+- no hay ninguna interpretación razonable alternativa bajo la cual cambie cuál opción sería correcta.
+
+Devuelve 0 ante cualquier subespecificación relevante. Marca 0 si para responder correctamente hay que reconstruir contexto faltante, adivinar la intención del redactor, completar una definición implícita, escoger entre convenciones plausibles no declaradas, asumir un lenguaje o modelo no indicado, resolver una referencia incompleta o aceptar como “obvio” un detalle que en realidad decide entre opciones.
+
+Haz la comprobación con especial atención a estas señales de insuficiencia:
+- referencias deícticas o anafóricas no cerradas: “siguiente”, “anterior”, “esta”, “dicho”, “ese”, “la figura”, “el código”, “ese valor”;
+- stem semánticamente abierto: no fija si pide definición, propiedad, ejemplo, causa, efecto, resultado, complejidad, equivalencia, excepción, salida, corrección o mejor elección;
+- desajuste entre lo preguntado y la naturaleza de las opciones;
+- comparativos o valoraciones sin criterio explícito: “mejor”, “más eficiente”, “correcto”, “válido”, “óptimo”, “adecuado”, “preferible”, “mayor”, “menor”;
+- alcance ambiguo de negaciones, cuantificadores, excepciones, condicionales o términos como “solo”, “siempre”, “nunca”, “al menos”, “como máximo”, “excepto”;
+- dominio no fijado: lenguaje, pseudolenguaje, sistema formal, arquitectura, estructura de datos, rango de entrada, precondiciones, modelo físico o criterio exacto de evaluación;
+- casos límite no resueltos que puedan cambiar la clave;
+- notación o semántica insuficiente en código, fórmulas o matemáticas: operadores, precedencia, asociatividad, indexación, tipos, alcance de variables, mutabilidad, aliasing, redondeo, overflow, comportamiento por defecto, base de logaritmos, modelo de ejecución;
+- más de una opción razonablemente defendible, o ninguna establecida de forma concluyente.
+
+Acepta conocimiento externo solo cuando sea conocimiento general verdaderamente estándar del área y no introduzca disputa razonable sobre la respuesta correcta. Si la resolución depende de una convención especializada, pedagógica, local o no explicitada, devuelve 0.
+
+No evalúes dificultad, estilo, longitud, elegancia, plausibilidad de distractores ni calidad pedagógica, salvo cuando afecten directamente a la posibilidad de responder de forma unívoca con la información dada. Usa un criterio conservador: si falta contexto material o información decisiva, devuelve 0.
+
+Devuelve solo:
+1 = la MCQ contiene por sí sola contexto e información suficientes para responderla de forma unívoca
+0 = la MCQ no contiene por sí sola contexto o información suficientes para responderla de forma unívoca

@@ -1,0 +1,30 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, describe únicamente cómo se diferencian las alternativas entre sí. Hazlo con un criterio deliberadamente muy permisivo y sesgado a favor de encontrar diferencias: ante cualquier variación visible, plausible o razonablemente interpretable, trátala como una diferencia real y menciónala.
+
+Para orientar la comparación con un enfoque distinto, presta especial atención al perfil explícito de cierre interpretativo de cada opción. Es decir, observa en qué medida cada alternativa deja su significado más cerrado o más abierto, más agotado en el propio texto o más disponible para lecturas adicionales. Señala como diferencia cualquier cambio visible en:
+- cuánto queda dicho de forma completa frente a cuánto queda sugerido;
+- si la opción parece más autosellada o más abierta a ampliaciones, excepciones o reinterpretaciones;
+- si formula un enunciado más cerrado, delimitado o conclusivo frente a otro más flexible, extensible o incompleto;
+- si deja menos o más huecos interpretativos;
+- si presenta el contenido como ya plenamente fijado o como todavía matizable;
+- si el lector necesita completar más o menos información implícita para entenderla.
+
+Además, considera también como diferencias válidas, aunque sean pequeñas, superficiales o discutibles:
+- redacción, vocabulario y elección de palabras;
+- orden de los elementos y estructura de la frase;
+- longitud, concisión o desarrollo;
+- nivel de detalle, precisión o tecnicidad;
+- generalidad frente a concreción;
+- alcance aparente;
+- condiciones, restricciones, excepciones o salvedades;
+- negación, modalidad, cuantificación, frecuencia o grado de certeza;
+- foco, énfasis, tono o efecto comunicativo;
+- explicitud frente a implicación;
+- referencias más cerradas o más abiertas;
+- presencia u omisión de ejemplos, aclaraciones, incisos o matices.
+
+No hace falta demostrar que las diferencias sean profundas, incompatibles ni importantes. Basta con que una opción no coincida exactamente con otra en lo que dice o en cómo lo presenta. No intentes reagrupar varias alternativas bajo una misma idea general salvo que sean prácticamente idénticas. Si dos opciones parecen casi iguales, aun así debes buscar y describir los pequeños rasgos que las separan. En caso de duda, inclínate por declarar que sí hay diferencias perceptibles.
+
+No respondas con “Sí” o “No”. No hables de cuál podría ser correcta. No centres la respuesta en similitudes. Redacta una respuesta breve, comparativa y centrada exclusivamente en las diferencias entre las opciones.

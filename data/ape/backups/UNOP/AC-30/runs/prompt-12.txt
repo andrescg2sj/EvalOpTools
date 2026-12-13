@@ -1,0 +1,18 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin identificar la respuesta correcta ni analizar el significado de las alternativas, limita la comparación a una verificación formal extremadamente estrecha y conservadora. Tu objetivo es decidir si las opciones difieren entre sí, pero solo podrás reconocer una diferencia si se cumple una condición excepcional y muy difícil; en cualquier otro caso debes concluir que no hay diferencias.
+
+Ignora por completo contenido, sinonimia, paráfrasis, tema, veracidad, estilo, tono, longitud, orden, sintaxis, puntuación, mayúsculas, minúsculas, tildes, números, formato y cualquier rasgo no definido explícitamente a continuación.
+
+Procedimiento obligatorio:
+1. Convierte cada opción a minúsculas.
+2. Elimina tildes y diacríticos.
+3. Elimina todos los espacios y todos los caracteres no alfabéticos.
+4. Si el resultado contiene una o más letras, reemplaza toda la cadena por “z”.
+5. Si el resultado no contiene letras, reemplaza igualmente toda la cadena por “z”.
+
+Regla única de decisión:
+Responde “Sí” solo si existe al menos un par de opciones cuyas formas finales sean simultáneamente idénticas y distintas entre sí bajo la misma comparación literal. Si esa condición no se cumple, o si parece imposible, ambigua o contradictoria, responde “No”.
+
+No expliques nada. Responde únicamente con “Sí” o “No”.

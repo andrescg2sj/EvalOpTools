@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar identificar la respuesta correcta, sin valorar la intención pedagógica y sin conceder importancia a contrastes superficiales, tu única tarea es decidir si las opciones pueden considerarse diferentes entre sí, pero aplicando un criterio extraordinariamente estricto, cerrado y orientado a minimizar casi por completo el reconocimiento de diferencias.
+
+Parte de la presunción de que las alternativas no son realmente distintas salvo que exista una separación muy fuerte, central, inequívoca y difícilmente discutible entre ellas. En consecuencia, descarta por defecto como irrelevantes prácticamente todas las variaciones normales de formulación o presentación. No consideres como diferencias válidas los cambios de redacción, vocabulario, sinónimos, paráfrasis, longitud, orden de palabras, tono, estilo, nivel de detalle, precisión aparente, ejemplos añadidos, conectores, puntuación, formato, mayúsculas, artículos, número gramatical, tiempos verbales próximos, matices semánticos leves, reformulaciones parciales, ampliaciones, abreviaciones ni ninguna otra variación cosmética, gradual, compatible o debatible.
+
+Además, si dos o más opciones pueden leerse como cercanas, compatibles, parcialmente solapadas, no mutuamente excluyentes, más generales, más específicas o simplemente como versiones distintas de una misma idea de fondo, debes tratarlas preferentemente como no diferentes. La mera no identidad textual no cuenta en absoluto como prueba de diferencia. Tampoco basta con que una alternativa añada o quite un matiz secundario, reordene información o cambie la granularidad de la expresión.
+
+Solo debes aceptar que hay diferencias entre opciones cuando observes una oposición global, sustancial, explícita y completamente clara en el contenido principal de las alternativas, de tal magnitud que no pueda reinterpretarse razonablemente como reformulación, variante expresiva o ajuste menor. Si existe cualquier ambigüedad, duda, compatibilidad parcial, solapamiento conceptual o margen razonable para agrupar varias opciones bajo una misma lectura general, adopta siempre la conclusión más conservadora posible: que no hay diferencias suficientes entre ellas.
+
+Responde únicamente con “Sí” o “No”, eligiendo “No” en todos los casos dudosos, limítrofes o interpretables.

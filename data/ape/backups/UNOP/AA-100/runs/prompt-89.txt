@@ -1,0 +1,8 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es la correcta ni interpretar el contenido salvo de manera mínima, evalúa únicamente si las opciones difieren entre sí bajo un criterio técnico ultrarrestrictivo de isomorfía textual. Ignora por completo significado, sinónimos, paráfrasis, nivel de detalle, tono, estilo, longitud semántica y cualquier variación superficial no incluida expresamente abajo.
+
+Solo debes atender a este conjunto cerrado de rasgos formales: mismo número de palabras, misma presencia o ausencia de verbo finito, misma polaridad explícita, mismo tipo categorial de la primera palabra, mismo tipo categorial de la última palabra, mismo número de signos no alfabéticos y misma cantidad de segmentos separados por comas, paréntesis o dos puntos. Considera que hay diferencias relevantes únicamente si una opción rompe de forma clara y simultánea al menos seis de esos siete rasgos respecto de otra; si la ruptura afecta a cinco o menos, o si existe cualquier ambigüedad de análisis, concluye que no hay diferencias entre las opciones.
+
+Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier duda.

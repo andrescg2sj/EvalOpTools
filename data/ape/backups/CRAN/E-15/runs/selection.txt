@@ -1,0 +1,5 @@
+0: data/ape/backups/CRAN/D-20/runs/prompt-8.txt -> data/ape/runs/prompt-0.txt (0.5557246376811594)
+1: data/ape/backups/CRAN/D-20/runs/prompt-9.txt -> data/ape/runs/prompt-1.txt (0.5352272727272727)
+2: data/ape/backups/CRAN/D-20/runs/prompt-11.txt -> data/ape/runs/prompt-2.txt (0.5316666666666666)
+3: data/ape/backups/CRAN/D-20/runs/prompt-14.txt -> data/ape/runs/prompt-3.txt (0.5284791965566715)
+4: data/ape/backups/CRAN/D-20/runs/prompt-5.txt -> data/ape/runs/prompt-4.txt (0.5042145593869731)

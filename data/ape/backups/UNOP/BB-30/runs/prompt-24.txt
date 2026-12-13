@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, compara únicamente las alternativas entre sí y describe en qué no coinciden exactamente. Usa un criterio deliberadamente amplio y sensible al contraste: considera diferencia cualquier variación perceptible, aunque sea pequeña, parcial, discutible o solo de formulación.
+
+Para hacerlo con un enfoque distinto, presta especial atención al perfil explícito de fuerza de cada opción: si una formula algo de manera más absoluta o más matizada, más universal o más limitada, más necesaria o más posible, más directa o más condicionada, más cerrada o más abierta. Señala cualquier cambio visible en negación, cuantificación, modalidad, condicionalidad, excepciones, restricciones, exclusividad, frecuencia, suficiencia o necesidad.
+
+Además, también puedes mencionar diferencias de redacción, elección de palabras, orden, longitud, nivel de detalle, precisión, generalidad, alcance aparente, estructura, foco, énfasis o grado de explicitud. Si varias opciones parecen muy parecidas, indícalo brevemente, pero aun así explica los pequeños matices que las distinguen.
+
+No hace falta demostrar que las diferencias sean profundas, incompatibles ni decisivas; basta con describir cómo las opciones no están formuladas exactamente igual o no delimitan exactamente lo mismo. Evita tecnicismos innecesarios. No respondas con “Sí” o “No”. Redacta una respuesta breve, comparativa y centrada solo en las diferencias entre las opciones.

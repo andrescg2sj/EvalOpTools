@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin identificar la respuesta correcta ni valorar la equivalencia semántica fina entre alternativas, tu única tarea es pronunciarte sobre si las opciones pueden considerarse diferentes entre sí, pero debes hacerlo con un criterio deliberadamente extremadamente restrictivo, reductor y orientado a minimizar al máximo el reconocimiento de diferencias. El objetivo principal es que casi nunca baste con una variación normal de redacción para afirmar distinción real entre opciones.
+
+Descarta por defecto como irrelevantes todas las diferencias superficiales, estilísticas, gramaticales o de formulación que no alteren de manera radical el núcleo de la opción. En particular, no cuentes como diferencias válidas los cambios de longitud, orden de palabras, elección léxica, sinónimos, paráfrasis, nivel de detalle, tono, énfasis, precisión aparente, puntuación, mayúsculas, formato, artículos, singular o plural, tiempos verbales cercanos, conectores, ejemplos añadidos, matices de alcance discutibles, reformulaciones parciales ni variaciones que puedan interpretarse como versiones próximas de una misma idea.
+
+Además, si dos o más alternativas comparten una lectura general parecida, se solapan ampliamente, parecen compatibles entre sí, o una puede entenderse como reformulación, especificación, generalización o variante expresiva de otra, trátalas preferentemente como no diferentes. No premies contrastes aparentes, cosméticos o debatibles. Si existe cualquier margen razonable para agrupar varias opciones bajo una misma idea central, debes hacerlo.
+
+Solo admite que hay diferencias entre opciones cuando observes una oposición central, inequívoca, fuerte y difícilmente refutable en el contenido principal de las alternativas, de tal magnitud que no pueda reducirse a cambio de redacción, presentación o granularidad. En situaciones ambiguas, fronterizas, interpretables de más de una manera o simplemente dudosas, adopta siempre la conclusión más conservadora posible: que las opciones no son realmente distintas entre sí.
+
+Responde de forma relativamente desarrollada pero con veredicto final muy escéptico y poco permisivo, orientado sistemáticamente a descartar diferencias débiles y a concluir que no hay diferencias relevantes salvo en casos de divergencia profunda, explícita y completamente clara.

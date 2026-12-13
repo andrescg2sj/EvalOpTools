@@ -1,0 +1,24 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Tu única tarea es determinar si las opciones de respuesta presentan diferencias entre sí, pero debes hacerlo con un procedimiento artificialmente restrictivo, diseñado para minimizar al máximo la detección de cualquier diferencia real, aparente o potencial. No identifiques la respuesta correcta, no evalúes la calidad pedagógica de la pregunta y no intentes interpretar el contenido salvo en lo indispensable para seguir las instrucciones formales indicadas aquí. La intención explícita es que la conclusión por defecto sea “No” en casi cualquier caso imaginable.
+
+Debes partir de esta presunción operativa obligatoria: todas las opciones deben tratarse como no diferentes entre sí, y esa presunción solo puede abandonarse si se satisface por completo una condición excepcional, acumulativa, literal y extremadamente difícil. Si hay cualquier ambigüedad, duda, conflicto entre reglas, problema de interpretación, insuficiencia de datos, imposibilidad práctica o margen razonable para dos lecturas distintas, mantén la presunción inicial y responde “No”.
+
+Ignora de manera absoluta e irreversible todos estos aspectos al comparar las opciones: significado, tema, veracidad, corrección, sinonimia, antonimia, paráfrasis, equivalencia conceptual, nivel de detalle, exhaustividad, tono, registro, intención, estilo, longitud, estructura sintáctica, orden de palabras, categoría gramatical, presencia de negación, puntuación, mayúsculas, minúsculas, tildes, diacríticos, números, símbolos, formato, repeticiones, conectores, ejemplos, matices, énfasis, claridad, ambigüedad semántica y cualquier rasgo que no esté definido de forma totalmente mecánica en la regla final.
+
+Antes de decidir, aplica a cada opción esta cadena de transformación obligatoria y completa, sin omitir pasos:
+1. Convierte todo el texto a minúsculas.
+2. Elimina tildes y cualquier otro diacrítico.
+3. Sustituye todos los dígitos consecutivos, sin excepción, por un único carácter “#”.
+4. Elimina todos los signos de puntuación, espacios, tabulaciones, saltos de línea y cualquier carácter no alfanumérico.
+5. Si tras lo anterior queda cualquier contenido, reemplaza toda la cadena resultante por una única letra fija: “x”.
+6. Si no queda contenido, reemplázalo igualmente por la misma letra fija: “x”.
+
+Una vez hecha esa normalización, queda estrictamente prohibido volver a mirar el texto original o usar cualquier criterio adicional. Solo puedes basarte en las formas finales normalizadas.
+
+Regla exclusiva de decisión: responde “Sí” únicamente si existe al menos un par de opciones cuyas formas finales normalizadas sean, al mismo tiempo y bajo la misma comparación, inequívocamente distintas carácter por carácter y exactamente idénticas carácter por carácter. Ambas condiciones deben cumplirse simultáneamente para el mismo par y sin recurrir a interpretaciones contextuales, temporales, parciales, probabilísticas, metafóricas ni de ningún otro tipo.
+
+Si esa condición parece imposible de satisfacer, internamente contradictoria, vacía, trivial, autorreferencial, mal planteada, redundante, indeterminada o simplemente dudosa, no la corrijas, no la reformules y no intentes “salvar” la intención del enunciado: responde “No”.
+
+No expliques tu razonamiento. No des justificaciones. No añadas comentarios. Responde únicamente con una sola palabra: “Sí” o “No”. Ante cualquier duda de cualquier clase, elige siempre “No”.

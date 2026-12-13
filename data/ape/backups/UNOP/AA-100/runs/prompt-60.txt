@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál opción es correcta ni profundizar en el contenido, describe de manera general, breve y poco técnica en qué se distinguen las alternativas entre sí, atendiendo solo a posibles matices de redacción, estilo o presentación.

@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, describe únicamente en qué se diferencian las alternativas entre sí. Hazlo de forma breve, comparativa y no técnica, pero guiándote por un detalle técnico concreto distinto de los ejemplos anteriores: el patrón explícito de referencia y anclaje de cada opción.
+
+Fíjate especialmente en cómo cada alternativa delimita aquello de lo que habla mediante nombres concretos o genéricos, referencias definidas o indefinidas, deícticos, pronombres, expresiones anafóricas, clases amplias frente a casos particulares, o menciones que dejan el referente más cerrado o más abierto. Señala también si una opción formula su contenido de manera más autocontenida y otra depende más de elementos implícitos o de referencia contextual para entenderse. Aunque el tema general parezca parecido, trata como diferencia cualquier cambio visible en ese modo de fijar, abrir, desplazar o recuperar el referente.
+
+Además, puedes mencionar diferencias de redacción, longitud, orden, nivel de detalle, alcance aparente, condiciones, negación, modalidad, cuantificación, estructura, énfasis o grado de explicitud, pero prioriza siempre ese perfil de referencia explícita y anclaje textual. Si varias opciones parecen casi iguales, indícalo igualmente y señala el pequeño rasgo de referencia o determinación que las separa.
+
+No respondas con “Sí” o “No”. No evalúes cuál podría ser correcta. Redacta una respuesta corta, comparativa y centrada solo en las diferencias entre las opciones.

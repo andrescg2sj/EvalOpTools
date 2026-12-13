@@ -1,0 +1,21 @@
+Valora esta MCQ exclusivamente por una sola cuestión: si algún distractor incorrecto deja una vía de descarte demasiado obvia para un estudiante con conocimientos escasos, sin necesidad de resolver realmente la pregunta. Tu tarea es detectar opciones incorrectas que funcionen como “intrusas superficiales”: alternativas que un alumno débil podría eliminar por simple inspección, comparación local con las demás o chequeos mínimos de coherencia, antes de razonar en serio sobre el contenido.
+
+Haz la evaluación desde la perspectiva de un examinado que no domina el tema y se apoya en señales baratas de examen. No evalúes la dificultad global del ítem, no juzgues si la clave es correcta y no valores otros aspectos pedagógicos. Solo importa si alguna opción incorrecta se delata por romper el paralelismo superficial del conjunto de respuestas.
+
+Revisa si existe algún distractor incorrecto que:
+- no responda a la misma clase de cosa que pide el enunciado;
+- cambie de categoría, nivel de abstracción, granularidad o tipo de entidad respecto de las demás opciones;
+- contradiga una restricción explícita o una condición trivial del stem;
+- presente signo, unidad, rango, dominio, dimensionalidad, magnitud o formato claramente impropios;
+- introduzca un cuantificador absoluto, una excepción llamativa o una condición añadida que lo haga sospechoso frente al resto;
+- resulte extrema, imposible, degenerada, caricaturesca o notoriamente menos verosímil que las otras alternativas;
+- destaque por una anomalía formal aislada, como notación distinta, precisión numérica desalineada, estructura sintáctica no paralela, longitud llamativamente diferente, registro técnico extraño o redacción impropia del patrón compartido por las demás;
+- pueda eliminarse mediante una comprobación local de consistencia muy barata, sin conocimiento profundo ni resolución completa.
+
+Piensa en términos de “opción que rompe el menú”: si una sola alternativa incorrecta sobresale como rara, desalineada o mal fabricada, entonces falla este criterio.
+
+Usa una decisión estrictamente binaria:
+1 = ninguna opción incorrecta es obviamente descartable por inspección superficial; todas mantienen plausibilidad inmediata incluso para un alumno poco preparado.
+0 = al menos una opción incorrecta es claramente eliminable mediante descarte rápido, comparación formal o chequeos triviales de coherencia.
+
+Devuelve solo un número entre 0 y 1.

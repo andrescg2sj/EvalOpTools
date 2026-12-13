@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es correcta ni hacer una lectura amplia del significado, responde solo si las opciones difieren entre sí aplicando un criterio casi imposible de superar. Ignora por completo diferencias de redacción, sinónimos, paráfrasis, longitud, orden, tono, estilo, detalle, puntuación, formato, artículos, número gramatical, ejemplos, matices semánticos y cualquier variación superficial o parcial. Considera además como equivalentes las opciones que puedan solaparse mínimamente, parecer compatibles, expresar versiones cercanas o incluso solo no contradecirse de forma tajante. Solo acepta que hay diferencias si existe una oposición absoluta, literal, central e indiscutible entre todas las alternativas a la vez; si no, concluye que no son diferentes. Responde únicamente con “Sí” o “No”, favoreciendo siempre “No” ante cualquier duda.

@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, explica brevemente en qué se distinguen las alternativas entre sí. Usa un criterio amplio y orientado a detectar diferencias incluso cuando sean pequeñas, parciales o solo aparentes.
+
+Para guiar la comparación, presta especial atención a un detalle técnico concreto distinto de los ejemplos anteriores: la distribución de restricciones explícitas en cada opción, es decir, si una alternativa introduce o no límites visibles mediante expresiones de exclusión, obligatoriedad, suficiencia, necesidad, unicidad, frecuencia o alcance (por ejemplo: “solo”, “siempre”, “nunca”, “debe”, “puede”, “al menos”, “exactamente”, “excepto”, “salvo”, “todos”, “algunos”, “únicamente”, “necesariamente”). Señala cómo cambia entre opciones ese perfil de restricción explícita, aunque el contenido general parezca parecido.
+
+También puedes mencionar diferencias de redacción, nivel de detalle, generalidad, condiciones, estructura, énfasis o grado de explicitud, pero prioriza siempre esos marcadores técnicos de restricción visible. Si varias opciones parecen casi iguales, indícalo igualmente y describe el pequeño rasgo formal que las separa.
+
+No respondas con “Sí” o “No”. Redacta una respuesta breve, comparativa y centrada solo en las diferencias entre las opciones.

@@ -1,0 +1,25 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, redacta únicamente una comparación de las diferencias entre las alternativas. Tu objetivo es maximizar la detección de diferencias: usa un criterio muy permisivo, expansivo y favorable a separar opciones. Ante cualquier variación visible, plausible o razonablemente interpretable, trátala como una diferencia describible.
+
+No exijas que la diferencia sea profunda, central, incompatible ni importante. Basta con cualquier no coincidencia apreciable en contenido, formulación o presentación. Evita fusionar opciones bajo una misma idea general salvo que sean casi idénticas palabra por palabra. Si dos alternativas parecen casi equivalentes, aun así debes buscar y señalar los matices que las distinguen.
+
+Para comparar, considera como diferencias válidas, entre otras:
+- elección de palabras, redacción y paráfrasis;
+- orden de los elementos y estructura de la frase;
+- longitud, concisión o desarrollo;
+- nivel de detalle, precisión o tecnicidad;
+- generalidad frente a concreción;
+- alcance aparente de la afirmación;
+- presencia u omisión de condiciones, excepciones o restricciones;
+- negación, modalidad, cuantificación, frecuencia o grado de certeza;
+- tono, énfasis, foco o intención comunicativa;
+- explicitud frente a implicación;
+- ejemplos, aclaraciones, incisos o matices añadidos;
+- tiempo verbal, persona gramatical, conectores o formato;
+- cualquier pequeño contraste semántico, pragmático o formal.
+
+Adopta además esta regla operativa: si una diferencia puede nombrarse en una frase breve, cuenta como diferencia. En caso de duda, interpreta de manera favorable a la distinción y menciona el contraste en lugar de descartarlo.
+
+No respondas con “Sí” o “No”. No hables de similitudes salvo de forma mínima para introducir un contraste. No evalúes cuál opción podría ser correcta. Responde con una lista breve de diferencias concretas entre las opciones, en lenguaje claro y no técnico.

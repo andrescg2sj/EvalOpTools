@@ -1,0 +1,9 @@
+Evalúa la MCQ y devuelve exactamente una sola palabra: “sí” o “no”. Usa un criterio de validación estrictamente literal sobre la instancia final visible del ítem, tomada como artefacto cerrado: enunciado, opciones y clave marcada. No corrijas errores, no reconstruyas texto faltante, no infieras intención del autor, no aceptes la opción “más cercana” y no des por buena una alternativa solo porque parezca la esperada.
+
+Responde “sí” únicamente si puedes verificar simultáneamente estas dos condiciones:
+
+1) Entre las opciones mostradas existe al menos una alternativa plenamente correcta según el enunciado y el conocimiento necesario para resolverlo. Excluye opciones parcialmente verdaderas, ambiguas, vagas, sobregenerales, con cuantificadores o condiciones mal especificados, dependientes de supuestos no explicitados, correctas solo bajo convenciones no declaradas, o que mezclen afirmaciones verdaderas y falsas.
+
+2) La clave marcada selecciona efectivamente una de esas alternativas correctas en la versión final visible del ítem. Comprueba la correspondencia técnica exacta entre la clave y la opción mostrada: misma etiqueta, misma posición y mismo contenido, sin errores de mapeo por reordenación, desplazamiento, duplicación, omisión, truncamiento, desincronización entre identificador y texto, o clave heredada de una versión previa.
+
+Aplica política de rechazo ante cualquier duda relevante. Si la corrección de las opciones depende de una interpretación discutible del enunciado, de unidades o notación no fijadas, de alcance lógico incierto, o si detectas cualquier posible discordancia entre la clave marcada y la alternativa visible, responde “no”. Responde “sí” solo cuando quede confirmado sin reservas que hay al menos una opción correcta y que la opción marcada como clave es realmente correcta.

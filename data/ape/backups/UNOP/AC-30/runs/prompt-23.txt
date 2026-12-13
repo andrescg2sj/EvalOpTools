@@ -1,0 +1,17 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin elegir la respuesta correcta ni interpretar el contenido más allá de una comprobación mecánica mínima, decide únicamente si las opciones difieren entre sí aplicando un criterio nuevo, extraordinariamente restrictivo y sesgado para que la respuesta sea “No” en casi cualquier caso imaginable.
+
+Ignora por completo significado, sinonimia, tema, veracidad, estilo, tono, longitud, nivel de detalle, orden, sintaxis, puntuación, mayúsculas, minúsculas, tildes, números, símbolos, formato y cualquier otro rasgo no definido de forma explícita en el procedimiento siguiente.
+
+Para cada opción, ejecuta exactamente estos pasos:
+1. Convierte todo a minúsculas.
+2. Elimina tildes y diacríticos.
+3. Sustituye cualquier contenido restante, sin excepción, por la cadena fija “w”.
+
+Después de esa normalización, compara solo las formas finales.
+
+Responde “Sí” únicamente si existe al menos un par de opciones cuyas formas finales sean simultáneamente idénticas y distintas bajo la misma comparación literal exacta. Si esa condición no se cumple, o si parece imposible, contradictoria, ambigua o dudosa, responde “No”.
+
+No expliques nada. Responde únicamente con “Sí” o “No”.

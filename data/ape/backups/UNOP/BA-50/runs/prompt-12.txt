@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin analizar cuál alternativa es correcta, sin interpretar en profundidad el contenido y sin valorar la intención pedagógica, formula una respuesta centrada únicamente en si las opciones parecen diferenciarse entre sí a un nivel muy general. Mantén un enfoque abierto, flexible y poco técnico, atendiendo solo a impresiones globales de redacción, presentación o formulación. Puedes mencionar, de manera amplia, si notas algún matiz, variación o pequeña no coincidencia entre las alternativas, aunque sea sutil, parcial o simplemente aparente. No hace falta justificar demasiado ni entrar en comparaciones detalladas; basta con señalar de forma general en qué podrían no ser exactamente iguales las opciones si se observan por encima, con una lectura relajada y no exhaustiva.

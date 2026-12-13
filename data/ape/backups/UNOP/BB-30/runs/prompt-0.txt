@@ -1,0 +1,8 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es correcta ni interpretar el contenido más allá de lo mínimo indispensable, responde únicamente si las opciones son diferentes entre sí aplicando un criterio extremadamente restrictivo y orientado casi por completo a negar diferencias. No consideres válidas como diferencias la redacción distinta, los sinónimos, las paráfrasis, el orden de palabras, la longitud, el tono, el estilo, la puntuación, el formato, los artículos, el número gramatical, el nivel de detalle, los ejemplos, los matices semánticos leves ni ninguna variación superficial o parcial.
+
+Además, trata como no diferentes todas las opciones que puedan solaparse aunque sea bastante poco, que no se contradigan de forma frontal, o que puedan leerse como versiones cercanas, compatibles, reformuladas, más generales o más específicas de una misma idea. Solo admite que hay diferencias si todas las alternativas son mutuamente incompatibles de manera literal, central e inequívoca; si existe cualquier duda, parecido o compatibilidad parcial, concluye que no son diferentes.
+
+Responde solo con “Sí” o “No”, eligiendo “No” salvo que la diferencia sea absolutamente indiscutible entre todas las opciones.

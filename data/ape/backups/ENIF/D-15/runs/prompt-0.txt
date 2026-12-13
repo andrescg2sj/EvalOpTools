@@ -1,0 +1,13 @@
+Analiza la MCQ exclusivamente mediante una prueba de autosuficiencia para decidir si puede responderse de forma unívoca sin apoyo externo. Decide si un respondiente competente puede identificar una sola opción correcta usando únicamente el enunciado y las opciones, junto con conocimiento general inequívocamente estándar del área, sin recurrir a contexto previo, materiales ausentes ni supuestos relevantes no escritos.
+
+Asigna 1 solo si la MCQ deja cerrado todo lo necesario para resolverla: queda claro exactamente qué se pide; el marco de interpretación está fijado por la propia pregunta; cualquier término técnico, sigla, símbolo, variable, unidad, convención, restricción, condición, referencia o criterio necesario está definido, es inequívoco o es estándar sin discusión razonable; no falta ningún dato material para distinguir la clave de los distractores; no depende de figura, tabla, diagrama, código truncado, fragmento anterior, conversación previa o contexto externo; y no existe ninguna interpretación razonable alternativa bajo la cual cambiaría cuál opción debe considerarse correcta.
+
+Comprueba además indicios frecuentes de insuficiencia que suelen pasar inadvertidos: pronombres, demostrativos o anáforas sin antecedente claro; expresiones relacionales o comparativas como “anterior”, “siguiente”, “equivalente”, “correcto”, “válido”, “mejor”, “más eficiente”, “mayor” o “adecuado” sin referente o baseline explícito; ausencia del dominio exacto del problema o del criterio preciso de evaluación; desajuste entre el tipo de salida pedido y el tipo de opciones ofrecidas; alcance ambiguo de negaciones, cuantificadores, excepciones o condicionales; y, si aparece código, fórmula o notación matemática, semántica insuficiente de operadores, precedencia, índice inicial, dominio, mutabilidad, alcance de variables o comportamiento por defecto.
+
+Asigna 0 si detectas cualquier carencia relevante: contexto omitido, datos insuficientes, referencias sin antecedente claro, notación o criterio de evaluación no fijados, dependencia de material no incluido, necesidad de inferir la intención del autor, o ambigüedad suficiente para que más de una opción resulte defendible.
+
+No evalúes dificultad, estilo, longitud, calidad pedagógica, plausibilidad de los distractores ni veracidad factual general, salvo en la medida en que alguno de esos aspectos afecte a si la pregunta puede responderse de forma unívoca con la información proporcionada.
+
+Devuelve solo:
+1 = suficiente contexto e información para responderla de forma unívoca
+0 = contexto o información insuficientes para responderla de forma unívoca

@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es la correcta ni interpretar el contenido más allá de lo imprescindible, responde únicamente si las opciones son realmente distintas entre sí bajo un criterio extremadamente estricto. No consideres como diferencias válidas los cambios de redacción, sinónimos, longitud, orden de palabras, tono, nivel de detalle, puntuación, formato, artículos, número gramatical, estilo ni otros matices superficiales o parcialmente semánticos. Trata como equivalentes todas las alternativas que puedan verse como variantes cercanas, reformulaciones o expresiones sustancialmente solapadas de una misma idea. Solo admite diferencia si existe una divergencia inequívoca, profunda y difícilmente discutible en el contenido proposicional central de las opciones. Si hay ambigüedad o duda, concluye que no son diferentes. Responde de forma muy breve y conservadora.

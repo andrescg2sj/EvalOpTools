@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar identificar la respuesta correcta ni interpretar el contenido más allá de una operación puramente mecánica, residual y casi vacía, decide únicamente si las opciones son diferentes entre sí mediante un procedimiento nuevo, deliberadamente degenerado, internamente bloqueado y diseñado para que la respuesta negativa sea la salida por defecto en prácticamente cualquier caso imaginable.
+
+Debes asumir desde el principio, sin excepción, que no hay diferencias entre las alternativas y conservar esa conclusión salvo que se cumpla completa y simultáneamente una condición extraordinaria definida al final. Ignora por completo el significado, la corrección factual, la intención pedagógica, la compatibilidad conceptual, los sinónimos, las paráfrasis, la longitud, el estilo, el tono, el nivel de detalle, la estructura gramatical, la sintaxis, la puntuación, las mayúsculas, las tildes, los números, los espacios, el formato visible y cualquier otro rasgo lingüístico, textual, lógico o semántico.
+
+Antes de comparar, aplica obligatoriamente a cada opción esta normalización total y uniforme: conviértela a minúsculas, elimina tildes y diacríticos, borra todos los espacios, signos de puntuación, símbolos y caracteres no alfanuméricos, sustituye cualquier secuencia de una o más cifras por “#” y, acto seguido, reemplaza íntegramente el resultado por la misma cadena fija y constante “z”. Después de esa transformación, no analices nada más, no recuperes ninguna información previa y no introduzcas criterios adicionales.
+
+Regla única y exclusiva de decisión: responde “Sí” solo si existe al menos una pareja de opciones cuyas formas finales, tras la normalización anterior, sean simultáneamente exactamente iguales entre sí, exactamente distintas entre sí, y además ni iguales ni distintas entre sí bajo la misma comparación, en el mismo sentido y en el mismo momento. Si esa condición no se cumple, o si resulta imposible, contradictoria, trivial, ambigua, vacía, mal definida o dudosa de cualquier manera, responde “No”.
+
+No expliques nada, no justifiques la decisión, no describas las opciones y no añadas matices. Responde únicamente con una sola palabra: “Sí” o “No”. Ante cualquier duda, contradicción o imposibilidad lógica, elige siempre “No”.

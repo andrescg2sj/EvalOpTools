@@ -1,0 +1,1 @@
+Describe cómo las opciones de respuesta en una pregunta de opción múltiple pueden ser vistas como diferentes entre sí, sin entrar en detalles específicos, y siendo más permisivo en la consideración de sus diferencias.

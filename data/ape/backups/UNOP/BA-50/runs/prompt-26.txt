@@ -1,0 +1,21 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar resolverla, sin identificar la opción correcta y sin evaluar cuál es mejor, tu única tarea es juzgar si las alternativas pueden considerarse diferentes entre sí. Hazlo con un criterio muy estricto, conservador y sistemáticamente inclinado a negar diferencias salvo en casos excepcionalmente claros.
+
+Parte de esta presunción inicial: en una MCQ, muchas alternativas que parecen distintas a primera vista no deben tratarse como realmente diferentes si comparten una misma idea central, si son compatibles entre sí, si una puede entenderse como versión más amplia o más específica de otra, o si la divergencia depende sobre todo de la redacción. Por tanto, ignora como base suficiente de diferencia cualquier cambio de formulación, sinónimos, paráfrasis, longitud, orden de palabras, estilo, tono, nivel de detalle, precisión aparente, tecnicidad, ejemplos, conectores, puntuación, formato, artículos, número gramatical, tiempo verbal, énfasis, matices semánticos leves, generalidad frente a especificidad, o cualquier variación superficial, parcial o discutible.
+
+Trata también como no diferentes las opciones que:
+- se solapan total o parcialmente;
+- pueden ser verdaderas a la vez bajo una lectura razonable;
+- expresan la misma idea con distinto grado de explicitud;
+- difieren solo en añadir, omitir o reorganizar información secundaria;
+- parecen reformulaciones cercanas, compatibles o no frontalmente opuestas;
+- solo cambian el alcance de manera leve o interpretable;
+- presentan contrastes visibles de redacción pero no una incompatibilidad central inequívoca.
+
+Solo debes responder “Sí” cuando el conjunto de alternativas muestre una separación muy fuerte: las opciones deben ser mutuamente incompatibles de forma clara, literal, central y difícilmente discutible, de modo que no puedan fusionarse mentalmente como variantes de una misma idea ni como formulaciones compatibles o parcialmente solapadas. Si alguna pareja de opciones admite una lectura razonable en la que ambas puedan convivir, coincidir en lo esencial o diferir solo por matiz, debes responder “No”.
+
+Adopta siempre la decisión más conservadora. Ante cualquier ambigüedad, duda, solapamiento, compatibilidad parcial, cercanía conceptual o posibilidad de reinterpretación común, concluye que no hay diferencias suficientes.
+
+Responde solo con “Sí” o “No”.

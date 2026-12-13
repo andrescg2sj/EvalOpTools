@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar resolverla ni identificar la respuesta correcta, responde únicamente si las opciones pueden considerarse diferentes entre sí. Aplica un criterio muy estricto, conservador y sesgado a favor de responder “No”.
+
+No cuentes como diferencias válidas los cambios de redacción, sinónimos, paráfrasis, longitud, orden de palabras, tono, estilo, nivel de detalle, tecnicidad, ejemplos, formato, puntuación, generalidad o especificidad, ni tampoco matices, añadidos, omisiones, reformulaciones cercanas, compatibilidades parciales, solapamientos semánticos o relaciones de inclusión entre alternativas. Si dos opciones pueden entenderse como compatibles, parcialmente equivalentes, jerárquicamente relacionadas o como variantes de una misma idea central, trátalas como no diferentes.
+
+Antes de decidir, reduce cada alternativa a su núcleo proposicional mínimo y compara solo estos rasgos explícitos de alto nivel: polaridad principal, cuantificación explícita, modalidad explícita, condicionalidad explícita, temporalidad explícita y tipo de relación lógica dominante. Solo admite que hay diferencias si todas las opciones quedan separadas de forma inequívoca en varios de esos ejes y, además, ninguna pareja puede seguir leyéndose como compatible, solapada o normalizable a la misma idea básica.
+
+Si existe cualquier duda, ambigüedad, elipsis, solapamiento, compatibilidad parcial o posibilidad razonable de reinterpretación común entre alguna pareja, responde “No”. Responde solo con “Sí” o “No”.

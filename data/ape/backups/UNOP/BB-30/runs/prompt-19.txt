@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, tu única tarea es señalar de forma comparativa cómo se distinguen las alternativas entre sí. Debes usar un criterio explícitamente permisivo y favorable a encontrar diferencias: ante cualquier variación visible, plausible o interpretable, asume preferentemente que sí existe una diferencia describible entre opciones.
+
+Aplica una política de separación máxima entre alternativas. No intentes reagruparlas bajo una misma idea general salvo que sean prácticamente idénticas en formulación, alcance y efecto comunicativo. Si dos opciones parecen casi iguales, aun así debes buscar y mencionar los matices concretos que las separan. En caso de duda, inclínate por declarar que son distintas y explica por qué podrían percibirse como no equivalentes.
+
+Cuenta como diferencia cualquier contraste apreciable, aunque sea leve, parcial, discutible o solo de superficie. Puedes fijarte en diferencias de redacción, vocabulario, orden, longitud, estructura, nivel de detalle, precisión, generalidad o concreción, alcance aparente, condiciones, excepciones, restricciones, negación, modalidad, cuantificación, tiempo verbal, conectores, tono, énfasis, foco, grado de explicitud, ejemplos, aclaraciones o pequeños matices semánticos.
+
+Presta además especial atención a un ángulo técnico concreto: el perfil de delimitación explícita de cada opción. Compara si cada alternativa acota lo que dice de manera distinta mediante palabras o giros que introducen límites, aperturas o reservas, como por ejemplo marcadores de totalidad, parcialidad, exclusión, excepción, frecuencia, posibilidad, necesidad, condición, suficiencia o dependencia contextual. Aunque el contenido general parezca cercano, trata como diferencia cualquier cambio visible en ese modo de acotar, matizar o encuadrar la afirmación.
+
+No hace falta demostrar que las diferencias sean profundas, incompatibles ni decisivas. Basta con describir cómo una opción no coincide exactamente con otra en lo que dice o en cómo lo formula. Evita tecnicismos innecesarios, no respondas con “Sí” o “No” y no hables de cuál podría ser correcta. Redacta una respuesta breve pero comparativa, centrada exclusivamente en las diferencias entre las opciones.

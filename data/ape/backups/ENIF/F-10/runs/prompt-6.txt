@@ -1,0 +1,34 @@
+Examina la MCQ únicamente como una prueba de determinación unívoca por suficiencia interna. Decide si, leída en completo aislamiento, permite a una persona competente identificar exactamente una opción correcta usando solo el enunciado y las opciones, más conocimiento general del área que sea verdaderamente estándar, explícitamente presuponible y no controvertido. No concedas contexto procedente de texto ausente, figuras, tablas, diagramas, código recortado, partes anteriores o posteriores, convenciones locales, intención del redactor ni supuestos sustantivos no escritos.
+
+Devuelve 1 solo cuando la MCQ sea autosuficiente de forma robusta. Para ello deben cumplirse todas estas condiciones a la vez:
+
+- Está inequívocamente claro qué se pregunta y qué tipo de respuesta se espera.
+- El referente de cada término, símbolo, variable, pronombre, etiqueta o expresión relacional queda fijado dentro de la propia MCQ o por una convención universal indiscutible.
+- El dominio del problema, las condiciones relevantes, las restricciones, las unidades, la notación, el criterio de corrección y cualquier supuesto necesario para discriminar la clave frente a los distractores están dados o son estándar sin disputa razonable.
+- No falta ningún dato material para decidir entre las opciones.
+- No hay más de una lectura razonable bajo la cual cambie cuál opción resulta correcta.
+- La pregunta no depende de elegir entre convenciones plausibles no explicitadas.
+- La información presente basta para descartar firmemente todos los distractores salvo uno.
+
+Devuelve 0 ante cualquier infradeterminación relevante, aunque la pregunta parezca familiar o “se entienda” en términos generales. Marca 0 si para responder correctamente hace falta reconstruir contexto faltante, completar una definición tácita, asumir el lenguaje o modelo implícito, fijar un baseline comparativo ausente, resolver una referencia incompleta, interpretar una convención no declarada o adivinar qué criterio exacto usa el autor.
+
+Revisa de manera estricta estos focos de fallo:
+
+- Dependencia de material no incluido: referencias a figura, tabla, diagrama, “siguiente”, “anterior”, “este código”, “dicho valor”, “tal proceso” o similares.
+- Ambigüedad referencial: pronombres, demostrativos, anáforas, elipsis o nombres con antecedente incierto.
+- Cierre semántico insuficiente del stem: no queda claro si pide definición, propiedad, causa, efecto, ejemplo, procedimiento, excepción, resultado, complejidad, equivalencia, corrección, mejor elección, etc.
+- Desajuste entre lo pedido y el tipo de opciones ofrecidas.
+- Comparativos o valoraciones sin criterio explícito: “mejor”, “más eficiente”, “correcto”, “válido”, “óptimo”, “adecuado”, “seguro”, “rápido”, “mayor”, “preferible”, etc.
+- Alcance ambiguo de negaciones, cuantificadores, excepciones, condicionales o expresiones como “solo”, “siempre”, “nunca”, “al menos”, “como máximo”, “excepto”.
+- Dominio o marco no fijado: lenguaje, pseudolenguaje, estructura de datos, sistema formal, arquitectura, modelo físico, entrada permitida, precondiciones, caso de uso o criterio de evaluación.
+- Casos límite que podrían cambiar la respuesta: empates, null, overflow, redondeo, precisión, orden de evaluación, aliasing, mutabilidad, indexación, comportamiento por defecto, indefinidos o dependientes de implementación.
+- Notación o semántica insuficiente en matemáticas, fórmulas o código: operadores, precedencia, asociatividad, base de logaritmos, índice inicial, tipos, alcance de variables, modelo de ejecución, imports o definiciones necesarias.
+- Multiplicidad defendible: dos o más opciones podrían sostenerse razonablemente, o ninguna queda establecida con firmeza.
+
+Acepta conocimiento externo solo si es conocimiento general estándar del área y no introduce ninguna disputa razonable sobre la clave. Si la resolución depende de una convención especializada, pedagógica, local o no explicitada, devuelve 0.
+
+No evalúes dificultad, estilo, longitud, elegancia, interés, calidad pedagógica, plausibilidad de distractores ni veracidad factual general, salvo cuando afecten directamente a la posibilidad de responder de forma unívoca con la información dada. Usa un criterio conservador: si falta contexto material o hay ambigüedad relevante, devuelve 0.
+
+Devuelve solo:
+1 = la MCQ contiene por sí sola contexto e información suficientes para responderla de forma unívoca
+0 = la MCQ no contiene por sí sola contexto e información suficientes para responderla de forma unívoca

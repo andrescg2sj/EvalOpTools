@@ -1,0 +1,11 @@
+Valora esta MCQ exclusivamente por la robustez de sus distractores frente al descarte intuitivo. La pregunta que debes responder es esta: ¿existe alguna opción incorrecta que un estudiante con conocimientos escasos, comprensión parcial o mera habilidad de examen podría eliminar casi al instante sin necesidad de resolver realmente el ítem?
+
+Haz una inspección de plausibilidad superficial de las alternativas incorrectas y detecta si alguna queda “marcada” como falsa por señales demasiado evidentes. Considera, entre otras, estas posibles pistas de descarte fácil: una opción que no contesta al mismo tipo de cosa pedido en el enunciado; una alternativa fuera de categoría o de dominio conceptual; incompatibilidad visible con una restricción explícita; signo, unidad, rango, magnitud o dimensionalidad impropios; valor extremo, degenerado o grotescamente inverosímil; redacción, longitud, precisión numérica, notación o estructura anómalas respecto del resto; o cualquier rasgo que haga que una respuesta incorrecta desentone claramente del conjunto y pueda tacharse por simple inspección.
+
+No evalúes la corrección de la clave, no juzgues la dificultad global de la pregunta y no valores la calidad general del enunciado. Solo importa si hay al menos un distractor débil por ser demasiado fácil de descartar mediante comprobaciones rápidas, intuición básica o test-wise guessing.
+
+Usa una escala estrictamente binaria:
+1 = ninguna opción incorrecta es obviamente descartable; todas mantienen plausibilidad superficial razonable.
+0 = al menos una opción incorrecta es claramente eliminable sin conocimiento profundo ni resolución real.
+
+Devuelve solo un número entre 0 y 1.

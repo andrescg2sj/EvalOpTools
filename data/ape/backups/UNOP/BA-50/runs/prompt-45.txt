@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar resolverla ni identificar la respuesta correcta, responde únicamente si las opciones pueden considerarse diferentes entre sí. Aplica un criterio muy estricto, conservador y claramente sesgado a favor de responder “No”.
+
+Ignora como diferencias válidas los cambios de redacción, sinónimos, paráfrasis, longitud, orden de palabras, tono, estilo, nivel de detalle, tecnicidad, ejemplos, puntuación, formato, generalidad o especificidad, así como cualquier solapamiento, compatibilidad parcial, relación de inclusión, reformulación cercana o variación superficial de alcance.
+
+Fija la evaluación en un detalle técnico distinto: la firma de operadores explícitos y la macroestructura sintáctica mínima de cada alternativa. Compara solo estos seis ejes visibles de la proposición principal, tras eliminar incisos, ejemplos y modificadores accesorios: (1) presencia de negación explícita, (2) cuantificación explícita, (3) modalidad explícita, (4) condicionalidad explícita, (5) tipo de nexo lógico principal si lo hay (simple, coordinado, disyuntivo, condicional, concesivo), y (6) número de predicados finitos explícitos.
+
+Solo admite que hay diferencias si todas las alternativas quedan separadas de forma inequívoca en al menos cuatro de esos seis ejes y, además, ninguna pareja puede normalizarse a la misma plantilla proposicional mínima bajo una lectura literal conservadora. Si algún eje no es claramente determinable, si hay elipsis, ambigüedad de alcance, o si dos opciones pueden verse como variantes cercanas de una misma estructura básica, responde “No”.
+
+Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier duda.

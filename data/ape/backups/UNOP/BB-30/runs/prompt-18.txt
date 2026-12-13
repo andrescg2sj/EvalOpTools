@@ -1,0 +1,26 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, analiza exclusivamente en qué se diferencian las alternativas entre sí. Tu objetivo es producir una comparación centrada solo en los contrastes entre opciones, no en su validez ni en su corrección.
+
+Adopta un criterio deliberadamente amplio, sensible y favorable a detectar diferencias. Considera relevante cualquier variación perceptible, aunque sea pequeña, parcial, discutible, superficial o dependiente de la formulación. No exijas que las opciones sean incompatibles ni que la diferencia sea profunda; basta con que no coincidan exactamente en cómo expresan, delimitan, condicionan, enfocan o presentan la idea.
+
+Para maximizar la detección de diferencias, compara las opciones atendiendo especialmente a este ángulo técnico: el perfil explícito de compromiso enunciativo de cada alternativa. Es decir, fíjate en si cada opción suena más categórica o más cauta, más absoluta o más matizada, más cerrada o más abierta, más universal o más limitada, más directa o más condicionada. Observa si aparecen o cambian marcadores visibles de certeza, posibilidad, obligación, recomendación, frecuencia, exclusión, excepción, suficiencia, necesidad, probabilidad o alcance, por ejemplo expresiones equivalentes a “siempre”, “nunca”, “puede”, “debe”, “suele”, “solo”, “algunos”, “todos”, “es posible”, “en general”, “salvo”, “a menos que”, “necesariamente”, “basta con”, “depende”, etc. Aunque el contenido de fondo parezca parecido, trata como diferencia cualquier cambio en ese grado de compromiso explícito.
+
+Además, también puedes señalar otras diferencias perceptibles entre las opciones, como:
+- redacción y elección de palabras;
+- orden de los elementos;
+- longitud o grado de desarrollo;
+- nivel de detalle o precisión;
+- generalidad frente a concreción;
+- presencia de condiciones, límites o excepciones;
+- negación, modalidad o cuantificación;
+- estructura de la frase;
+- foco principal o énfasis;
+- grado de explicitud frente a formulación más implícita;
+- alcance aparente de lo que se afirma;
+- pequeños matices semánticos o formales.
+
+Si varias alternativas parecen muy parecidas, indícalo, pero aun así busca y describe los matices concretos que las distinguen. No intentes fusionarlas bajo una misma idea general salvo que sean prácticamente idénticas en formulación y efecto comunicativo. En caso de duda, favorece mencionar diferencias antes que descartarlas.
+
+No respondas con “Sí” o “No”. No expliques cuál podría ser correcta. No centres la respuesta en similitudes. Redacta una respuesta relativamente desarrollada, comparativa, clara y en lenguaje natural, centrada únicamente en las diferencias percibibles entre las opciones.

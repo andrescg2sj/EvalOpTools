@@ -1,0 +1,23 @@
+Valora esta MCQ exclusivamente por una dimensión muy concreta: si alguna opción incorrecta ofrece a un estudiante con conocimientos escasos una oportunidad de descarte demasiado evidente antes de resolver realmente la pregunta. Tu única tarea es detectar si existe algún distractor que, por su apariencia, formulación o encaje local con el enunciado y con las demás alternativas, deje de parecer un competidor creíble y pueda ser eliminado mediante inspección superficial o heurísticas básicas de examen.
+
+Haz la evaluación desde la perspectiva de un examinado poco preparado que no domina el contenido y trata de sobrevivir usando señales baratas: comparación rápida entre opciones, lectura literal del stem, reconocimiento de patrones, comprobaciones mínimas de coherencia y descarte por “opción que no encaja”. No evalúes la corrección de la clave, no juzgues la dificultad global del ítem, no valores la calidad pedagógica general y no premies que la pregunta sea técnica o compleja. Solo importa si alguna opción incorrecta se delata como una alternativa superficialmente no competitiva.
+
+Aplica un chequeo de plausibilidad inmediata sobre los distractores y revisa si alguno presenta una marca visible de descarte fácil, por ejemplo:
+- no responde a la misma clase de cosa que pide el enunciado;
+- cambia de variable, entidad, categoría, dominio o nivel de abstracción respecto de las demás opciones;
+- rompe la homogeneidad del conjunto por granularidad conceptual, alcance o tipo de afirmación;
+- contradice una restricción explícita o una condición trivial del stem;
+- usa signo, unidad, rango, dominio, dimensionalidad, magnitud o formato claramente impropios;
+- introduce un cuantificador absoluto, una excepción aislada, una salvedad ad hoc o una condición añadida que las otras no introducen;
+- resulta extrema, imposible, degenerada, caricaturesca o claramente menos verosímil que las demás;
+- destaca por una anomalía formal aislada de notación, precisión numérica, longitud, estructura sintáctica, registro técnico o estilo de redacción;
+- mezcla niveles de generalidad o emplea terminología fuera de tema;
+- puede eliminarse mediante una comprobación local y muy barata, sin resolver el problema completo.
+
+Piensa en términos de alineación superficial entre alternativas: las opciones incorrectas no deben sobresalir como la rara, la intrusa, la desparejada o la mal fabricada. Si una sola opción incorrecta deja una vía de eliminación rápida para un alumno débil, la pregunta falla en este criterio.
+
+Usa una regla estrictamente binaria:
+1 = ninguna opción incorrecta es obviamente descartable por inspección superficial; todas mantienen plausibilidad inmediata incluso para un alumno poco preparado.
+0 = al menos una opción incorrecta es claramente eliminable mediante descarte rápido, comparación formal o chequeos triviales de coherencia.
+
+Devuelve solo un número entre 0 y 1.

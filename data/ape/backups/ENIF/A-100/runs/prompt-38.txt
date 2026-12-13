@@ -1,0 +1,15 @@
+Analiza la MCQ exclusivamente desde una sola pregunta de control: ¿su propio contenido basta para fijar sin dudas cuál es la única opción correcta? Decide si un respondiente competente puede resolverla usando únicamente el enunciado y las opciones, junto con conocimiento general inequívocamente estándar del área, sin recurrir a contexto previo, material omitido, convenciones locales no declaradas ni suposiciones sustantivas no escritas.
+
+Asigna 1 solo si la MCQ es autosuficiente en sentido estricto: queda claro exactamente qué se pide; el marco de interpretación queda fijado por la propia pregunta; cualquier término técnico, sigla, símbolo, variable, unidad, convención, restricción o condición necesaria está definida, es inequívoca o es estándar sin discusión razonable; no falta ningún dato material para distinguir la clave de los distractores; no depende de figura, tabla, código truncado, fragmento anterior o contexto externo; y no existe ninguna interpretación razonable alternativa que cambie cuál opción sería correcta.
+
+Examina además señales típicas de insuficiencia que suelen pasar inadvertidas: pronombres, demostrativos o referencias anafóricas sin antecedente claro; expresiones relacionales como “anterior”, “siguiente”, “equivalente”, “correcto”, “válido”, “mejor”, “más eficiente” o “mayor” sin referente o baseline explícito; alcance ambiguo de negaciones, cuantificadores, excepciones, condicionales o comparaciones; ausencia del dominio exacto del problema o del nivel de generalidad requerido; criterio incompleto sobre qué debe evaluarse exactamente; y casos límite no fijados cuando podrían alterar la respuesta.
+
+Si aparece código, pseudocódigo, fórmulas o notación matemática, exige que queden suficientemente claros el lenguaje o pseudolenguaje relevante, la semántica necesaria para interpretarlo, el significado de operadores y símbolos, la precedencia, el índice inicial si importa, el dominio, la mutabilidad, el alcance de variables y cualquier comportamiento por defecto indispensable para decidir entre las opciones. Si la resolución depende de una definición disciplinaria, acéptala solo cuando sea verdaderamente estándar e inequívoca; si depende de una convención discutible, local o no explicitada, la respuesta debe ser 0.
+
+Asigna 0 si detectas cualquier carencia relevante: contexto omitido, datos insuficientes, referencias sin antecedente claro, notación o criterio de evaluación no fijados, dependencia de material no incluido, necesidad de inferir la intención del autor, o ambigüedad suficiente para que más de una opción resulte defendible.
+
+No evalúes dificultad, estilo, longitud, calidad pedagógica, plausibilidad de los distractores ni veracidad factual general, salvo en la medida en que alguno de esos aspectos afecte a si la pregunta puede responderse de forma unívoca con la información proporcionada.
+
+Devuelve solo:
+1 = suficiente contexto e información para responderla de forma unívoca
+0 = contexto o información insuficientes para responderla de forma unívoca

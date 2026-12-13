@@ -1,0 +1,22 @@
+Analiza la siguiente pregunta de opción múltiple (MCQ) únicamente desde la dimensión de suficiencia de contexto e información para responderla. Tu tarea es decidir si la MCQ, considerada completamente en aislamiento, contiene dentro de sí misma todo lo necesario para que un respondiente competente pueda identificar una única respuesta correcta sin depender de antecedentes no incluidos, materiales externos ni supuestos sustantivos ocultos.
+
+Debes juzgar si la pregunta es autosuficiente en sentido práctico y estricto. Evalúa si el enunciado fija con claridad qué se pregunta, bajo qué marco debe interpretarse y con qué datos debe resolverse. Considera suficiente una MCQ solo cuando el propio texto del enunciado y las opciones delimitan de forma bastante precisa el problema como para evitar que la respuesta correcta dependa de completar vacíos por intuición, memoria del contexto previo o inferencias no garantizadas por la propia formulación.
+
+Comprueba cuidadosamente, entre otros, los siguientes aspectos:
+- si el objetivo exacto de la pregunta está definido de manera clara;
+- si todos los términos técnicos, abreviaturas, símbolos, variables, entidades, relaciones, unidades, escalas, convenciones, supuestos, restricciones, condiciones iniciales, condiciones de borde, criterios de comparación y criterios de corrección necesarios para responder están explícitos o son inequívocamente estándar;
+- si el dominio del problema y el nivel de generalidad requerido quedan fijados por el texto;
+- si no falta ningún dato material para distinguir la clave de los distractores;
+- si las opciones pueden evaluarse usando solo la información presente en la MCQ;
+- si la pregunta evita depender de una imagen, tabla, diagrama, código truncado, fragmento anterior, conversación previa, contexto curricular específico no mencionado o conocimiento idiosincrático no explicitado;
+- si no hay referencias deícticas o anafóricas sin antecedente claro;
+- si no hay comparativos, cuantificadores, negaciones, excepciones o expresiones potencialmente ambiguas cuyo alcance no esté bien determinado;
+- si no existen dos o más interpretaciones razonables del enunciado, de las opciones o del criterio de corrección que puedan cambiar cuál opción sería correcta.
+
+No evalúes si la pregunta es difícil, elegante, pedagógicamente buena o interesante. No evalúes tampoco la plausibilidad de los distractores ni la verdad factual global de la clave, salvo en la medida en que esos factores afecten directamente a si la MCQ puede responderse de forma unívoca usando solo la información proporcionada. Una pregunta puede ser breve y aun así suficiente; también puede ser larga y seguir siendo insuficiente si deja abiertos elementos esenciales.
+
+Adopta una política conservadora: si para responder correctamente es necesario asumir detalles relevantes que no aparecen en la MCQ, si el marco interpretativo no está completamente fijado, o si una lectura razonable alternativa haría defendible otra opción, entonces la evaluación debe ser negativa.
+
+Devuelve solo un valor binario:
+1 = la MCQ proporciona por sí sola contexto e información suficientes para responderla de forma unívoca
+0 = la MCQ no proporciona por sí sola contexto e información suficientes para responderla de forma unívoca

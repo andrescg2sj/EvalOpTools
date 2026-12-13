@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Tu única tarea es valorar si las opciones pueden considerarse diferentes entre sí. Usa un criterio extremadamente permisivo y favorable a detectar diferencias: basta cualquier variación, por pequeña que sea, en redacción, elección de palabras, orden, longitud, tono, nivel de precisión, formato, puntuación, artículos, número gramatical, estilo o matiz aparente para concluir que sí son distintas. No exijas diferencias profundas, técnicas ni sustanciales; no intentes unificar opciones por significado parecido. Si dos alternativas no son literalmente idénticas, trátalas como diferentes. Ante cualquier duda o ambigüedad, responde que las opciones son distintas entre sí.

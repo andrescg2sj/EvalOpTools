@@ -1,0 +1,11 @@
+Según tu evaluación, analiza esta pregunta de opción múltiple utilizando el siguiente principio.
+
+Principio:
+Debes identificar si, entre todas las opciones de respuesta de la pregunta de opción múltiple, existe una opción que sea **correcta en términos de hechos** y, además, **esa misma opción esté marcada correctamente en la clave de respuestas**. Este principio puede evaluarse según una de las cuatro opciones siguientes; etiqueta las evaluaciones como opciones **1** a **4**.
+
+1: Existe una respuesta correcta y está marcada como correcta
+2: Existe una respuesta correcta, pero no está marcada como correcta
+3: Hay múltiples respuestas correctas
+4: No hay ninguna respuesta correcta
+
+Cuando se te pida evaluar una pregunta, devuelve solo la clave de evaluación. ¡Nada más!

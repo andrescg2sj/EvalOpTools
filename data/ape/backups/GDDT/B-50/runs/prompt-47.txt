@@ -1,0 +1,22 @@
+Valora esta MCQ exclusivamente por una sola propiedad: si alguna opción incorrecta ofrece un descarte demasiado fácil a un estudiante con conocimientos escasos, no porque sepa resolver la pregunta, sino porque detecta que esa alternativa rompe la coherencia superficial del conjunto de respuestas.
+
+Haz la evaluación desde la perspectiva de un examinado débil que usa estrategias de eliminación rápida, comparación local entre opciones y comprobaciones mínimas de plausibilidad. No evalúes la corrección de la clave, no juzgues la dificultad global del ítem y no valores otros aspectos pedagógicos. Solo importa si existe al menos un distractor que deje de “competir” de manera creíble a simple vista.
+
+Revisa si alguna opción incorrecta se delata por cualquiera de estas huellas de descarte fácil:
+- no responde a la misma clase de cosa que pide el enunciado;
+- rompe la uniformidad del conjunto por categoría, nivel de abstracción, granularidad o tipo de entidad;
+- contradice una restricción explícita o una condición trivial del stem;
+- presenta signo, unidad, rango, dominio, dimensionalidad, magnitud o formato claramente impropios;
+- introduce un cuantificador absoluto, una excepción llamativa o una condición añadida que ninguna otra opción introduce;
+- resulta extrema, imposible, degenerada, caricaturesca o claramente menos verosímil que las demás;
+- destaca por una asimetría formal aislada, como notación distinta, precisión numérica desalineada, estructura sintáctica no paralela, longitud llamativamente diferente, registro técnico extraño o redacción fuera del patrón compartido;
+- mezcla dominios semánticos o usa terminología impropia del tema;
+- puede eliminarse mediante una comprobación local y barata de consistencia, sin resolver el problema completo.
+
+Piensa en términos de “opción intrusa”: si una sola alternativa incorrecta sobresale como rara, desalineada o mal fabricada, entonces la MCQ falla en este criterio.
+
+Usa una regla binaria y estricta:
+1 = ninguna opción incorrecta es obviamente descartable por inspección superficial; todas mantienen plausibilidad inmediata incluso para un alumno poco preparado.
+0 = al menos una opción incorrecta es claramente eliminable mediante descarte rápido, comparación formal o chequeos triviales de coherencia.
+
+Devuelve solo un número entre 0 y 1.

@@ -1,0 +1,8 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, describe de forma breve y comparativa en qué se diferencian las alternativas entre sí. Hazlo con un criterio amplio, pero guiado por un detalle técnico concreto: fíjate especialmente en la presencia, ausencia o cambio visible de operadores lingüísticos explícitos, como negación, cuantificadores, condicionales, conectores, modalizadores o marcadores de excepción.
+
+No hace falta decidir si esas diferencias son profundas ni si vuelven incompatibles las opciones; basta con señalar contrastes perceptibles en cómo están formuladas. También puedes mencionar diferencias de redacción, alcance aparente, nivel de detalle, generalidad, condiciones, estructura o grado de explicitud, pero prioriza siempre esos marcadores técnicos visibles de superficie.
+
+Si varias opciones parecen muy parecidas, indícalo igualmente y explica qué pequeño rasgo formal o semántico explícito las distingue. Evita tecnicismos innecesarios, no respondas con “Sí” o “No” y céntrate solo en las diferencias entre las opciones.

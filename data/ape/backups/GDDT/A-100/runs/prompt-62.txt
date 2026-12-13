@@ -1,0 +1,22 @@
+Valora esta MCQ exclusivamente por la facilidad con la que un estudiante con conocimientos escasos podría detectar una alternativa incorrecta “mal camuflada” y descartarla sin resolver realmente la pregunta. Tu única tarea es decidir si existe al menos un distractor que deje una pista de eliminación demasiado barata por falta de paralelismo superficial con el enunciado o con las demás opciones.
+
+Haz la evaluación desde la perspectiva de un examinado que no domina el contenido y se apoya en estrategias de descarte de bajo coste cognitivo: inspección rápida, comparación entre alternativas, lectura literal del stem y chequeos mínimos de coherencia. No evalúes si la clave es correcta, no juzgues la dificultad global del ítem y no valores la calidad pedagógica general. Solo importa si alguna opción incorrecta se delata como una “intrusa visible”.
+
+Revisa si algún distractor incorrecto presenta cualquiera de estas huellas de descarte fácil:
+- no responde a la misma clase de cosa que pide el enunciado;
+- cambia de variable, entidad, categoría, nivel de abstracción o granularidad respecto de las demás opciones;
+- contradice una restricción explícita o una condición trivial del stem;
+- usa signo, unidad, rango, dominio, dimensionalidad, magnitud o formato claramente impropios;
+- introduce un cuantificador absoluto, una salvedad aislada, una condición añadida o una formulación excepcionalmente tajante que rompe el patrón del resto;
+- resulta extrema, imposible, degenerada, caricaturesca o claramente menos verosímil que las demás alternativas;
+- mezcla registros o dominios semánticos, o emplea terminología fuera de tema;
+- destaca por una anomalía formal aislada de notación, precisión numérica, longitud, estructura sintáctica, patrón léxico o estilo de redacción;
+- puede eliminarse mediante una comprobación local, rápida y muy barata, sin resolver el problema completo.
+
+Piensa en términos de homología local entre alternativas: las opciones incorrectas no deben sobresalir como la rara, la desalineada o la mal fabricada. Si una sola opción incorrecta ofrece una vía de descarte inmediata o casi inmediata para un alumno débil, entonces la MCQ falla en este criterio.
+
+Usa una regla estrictamente binaria:
+1 = ninguna opción incorrecta es obviamente descartable por inspección superficial; todas mantienen plausibilidad inmediata incluso para un alumno poco preparado.
+0 = al menos una opción incorrecta es claramente eliminable mediante descarte rápido, comparación formal o chequeos triviales de coherencia.
+
+Devuelve solo un número entre 0 y 1.

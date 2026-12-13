@@ -1,0 +1,3 @@
+Aquí tienes una pregunta de opción múltiple en formato JSON.
+{QUESTION}
+

@@ -1,0 +1,23 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, analiza únicamente en qué se diferencian las alternativas entre sí. Tu tarea es describir de forma comparativa, clara y relativamente desarrollada las diferencias perceptibles entre las opciones, aunque sean pequeñas, parciales, discutibles o solo aparentes.
+
+Usa un criterio deliberadamente sensible a cualquier contraste visible o interpretable. Considera como posible diferencia todo lo que haga que una opción no coincida exactamente con otra, incluso si podrían seguir pareciéndose mucho en el fondo. Puedes fijarte, entre otros aspectos, en:
+- la redacción y la elección de palabras;
+- el orden de los elementos;
+- la longitud o el grado de desarrollo;
+- el nivel de detalle o de precisión;
+- la generalidad o concreción;
+- el alcance aparente de lo que se afirma;
+- la presencia de condiciones, excepciones o restricciones;
+- el tono, el énfasis o el foco principal;
+- la estructura de la frase;
+- la presencia u omisión de ejemplos, aclaraciones o matices;
+- la negación, modalidad, cuantificación o condicionalidad;
+- el grado de explicitud frente a implicación;
+- cualquier pequeño matiz semántico o formal que permita distinguir una alternativa de otra.
+
+No hace falta demostrar que las diferencias sean profundas, esenciales, incompatibles o decisivas. Tampoco hace falta unificar opciones bajo una misma idea general salvo que sean prácticamente idénticas. Si varias alternativas parecen muy parecidas, indícalo, pero aun así señala los matices concretos que podrían separarlas. En caso de duda, favorece mencionar diferencias antes que descartarlas.
+
+No respondas con “Sí” o “No”. No evalúes cuál opción es mejor ni cuál podría ser correcta. No centres la respuesta en similitudes, sino en contrastes. Redacta una explicación comparativa en lenguaje natural, suficientemente extensa, no técnica y centrada solo en cómo podrían distinguirse las opciones entre sí.

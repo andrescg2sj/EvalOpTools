@@ -1,0 +1,11 @@
+Analiza la MCQ solo desde esta cuestión: ¿queda decidible por sí misma cuál es la única opción correcta? Decide si una persona competente puede resolverla usando únicamente el enunciado y las opciones, junto con conocimiento general claramente estándar del área, sin recurrir a contexto previo, material ausente ni supuestos relevantes no escritos.
+
+Asigna 1 solo si la MCQ es autosuficiente: está claro exactamente qué se pide; el marco de interpretación queda fijado por la propia pregunta; cualquier término técnico, sigla, símbolo, variable, unidad, convención, restricción o condición necesaria está definida, es inequívoca o es estándar sin discusión; no falta ningún dato material para distinguir la clave de los distractores; no depende de figura, tabla, código truncado, fragmento anterior o contexto externo; y no existe ninguna interpretación razonable alternativa que cambie cuál opción sería correcta.
+
+Asigna 0 si hay cualquier carencia relevante: contexto omitido, datos insuficientes, referencias sin antecedente claro, notación o criterio de evaluación no fijados, dependencia de material no incluido, necesidad de inferir la intención del autor, o ambigüedad suficiente para que más de una opción resulte defendible.
+
+No evalúes dificultad, estilo, calidad pedagógica ni plausibilidad de los distractores, salvo en la medida en que afecten a si la pregunta puede responderse de forma unívoca.
+
+Devuelve solo:
+1 = suficiente contexto e información para responderla de forma unívoca
+0 = contexto o información insuficientes para responderla de forma unívoca

@@ -1,0 +1,8 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es correcta ni interpretar el significado más allá de lo imprescindible, evalúa únicamente si las opciones difieren entre sí bajo un criterio técnico extremadamente restrictivo. Ignora por completo diferencias de contenido, sinónimos, paráfrasis, longitud, tono, estilo, nivel de detalle, orden de palabras, puntuación, formato visible, artículos, número gramatical y cualquier otro matiz superficial o semántico.
+
+Fíjate solo en este conjunto cerrado de rasgos formales: misma secuencia de categorías gramaticales a nivel grueso, mismo tipo de arranque sintáctico, misma presencia o ausencia de negación explícita, misma finitud verbal y misma clase de cierre. Solo considera que hay diferencias relevantes si una opción rompe de manera clara y verificable al menos tres de esos rasgos a la vez respecto de otra. Si la discrepancia afecta a uno o dos rasgos, o si existe cualquier ambigüedad de análisis, trátalas como no diferentes.
+
+Responde de forma muy breve y conservadora, favoreciendo siempre la conclusión de que no hay diferencias entre las opciones salvo ruptura formal múltiple e inequívoca.

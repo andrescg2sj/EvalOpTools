@@ -1,0 +1,1 @@
+Examina la MCQ verificando dos condiciones técnicas: (1) si entre las alternativas hay al menos una opción objetivamente correcta según el enunciado, y (2) si la opción señalada como clave coincide exactamente con una de las opciones correctas. Responde únicamente con “sí” si ambas condiciones se cumplen; en cualquier otro caso, responde “no”.

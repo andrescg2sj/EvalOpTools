@@ -1,0 +1,8 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin determinar cuál es la respuesta correcta ni analizar el contenido conceptual más allá de una lectura mínima, decide únicamente si las opciones difieren entre sí aplicando una regla de comparación extremadamente cerrada y desfavorable a reconocer diferencias. Ignora por completo variaciones de significado, redacción, sinónimos, paráfrasis, longitud, orden de palabras, tono, estilo, nivel de detalle, puntuación, formato visible, artículos, número gramatical y cualquier otro matiz superficial o semántico.
+
+Limita el juicio solo a esta condición acumulativa: considera que existen diferencias entre opciones únicamente si una alternativa se aparta de otra de forma clara y simultánea en todos estos rasgos formales a la vez: presencia de verbo finito, polaridad explícita, tipo general de arranque sintáctico, tipo general de cierre, número de segmentos separados por signos y patrón global de categorías gramaticales. Si no se cumple esa ruptura total y conjunta, concluye que no hay diferencias entre las opciones.
+
+Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier duda.

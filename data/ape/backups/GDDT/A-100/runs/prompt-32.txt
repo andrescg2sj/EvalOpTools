@@ -1,0 +1,22 @@
+Valora esta MCQ exclusivamente por la presencia o ausencia de distractores que un estudiante poco preparado podría eliminar por descarte superficial, sin necesidad de resolver realmente la pregunta. Tu única misión es detectar si alguna opción incorrecta funciona como una “intrusa visible” dentro del conjunto de respuestas.
+
+Haz la evaluación desde la perspectiva de un examinado con conocimientos limitados que se apoya en heurísticas simples, inspección rápida y comparación local entre alternativas. No evalúes la dificultad global del ítem, no juzgues si la clave es correcta y no valores otros aspectos pedagógicos. Solo importa si alguna opción incorrecta pierde plausibilidad de manera demasiado evidente.
+
+Aplica un chequeo de plausibilidad inmediata sobre los distractores y revisa si alguno se delata por señales como estas:
+- no responde al mismo tipo de cosa que pide el enunciado;
+- rompe la uniformidad del conjunto por categoría, nivel de abstracción o clase de entidad;
+- contradice una restricción explícita o una condición trivial del stem;
+- presenta signo, unidad, rango, dominio, dimensionalidad, orden de magnitud o formato claramente impropios;
+- introduce un caso extremo, imposible, degenerado o grotescamente inverosímil;
+- contiene cuantificadores o calificadores llamativos (“siempre”, “nunca”, “únicamente”, etc.) que la vuelven sospechosamente fácil de descartar;
+- destaca por una asimetría formal clara respecto de las demás, como longitud, precisión numérica, notación, estructura sintáctica, registro técnico o estilo;
+- mezcla niveles de granularidad conceptual o usa terminología fuera de tema;
+- puede eliminarse mediante una comprobación local de consistencia muy barata, sin conocimiento profundo del contenido.
+
+Piensa en términos de “paralelismo entre alternativas”: las opciones incorrectas no deben sobresalir como la rara, la intrusa o la mal fabricada. Si una sola opción incorrecta ofrece una vía de descarte rápida para un alumno débil, la puntuación debe caer al mínimo.
+
+Usa un criterio binario y estricto:
+1 = ninguna opción incorrecta es obviamente descartable por inspección superficial; todas mantienen plausibilidad inmediata.
+0 = al menos una opción incorrecta es claramente eliminable por descarte rápido, comparación formal o chequeos triviales de coherencia.
+
+Devuelve solo un número entre 0 y 1.

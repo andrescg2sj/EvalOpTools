@@ -1,0 +1,22 @@
+Valora esta MCQ exclusivamente por una sola dimensión: si alguna opción incorrecta deja una “vía de poda” demasiado evidente para un estudiante con conocimientos escasos, sin necesidad de resolver realmente la pregunta. Tu tarea es detectar distractores que pierdan competitividad por simple inspección superficial del menú de respuestas, es decir, alternativas incorrectas que un alumno débil podría eliminar usando solo comparación local entre opciones, lectura literal del enunciado y comprobaciones mínimas de coherencia.
+
+Haz la evaluación desde la perspectiva de un examinado que no domina el contenido y aplica heurísticas baratas de descarte. No evalúes si la clave es correcta, no juzgues la dificultad global del ítem, no valores la calidad pedagógica general y no premies que la pregunta sea técnica o compleja. Solo importa si existe al menos una opción incorrecta que “rompa la alineación” del conjunto y por ello resulte fácilmente descartable antes de razonar en serio.
+
+Revisa si algún distractor incorrecto presenta cualquiera de estas marcas de descarte fácil:
+- no responde a la misma clase de cosa que pide el enunciado;
+- cambia de variable, entidad, categoría, nivel de abstracción o granularidad respecto de las demás opciones;
+- contradice una restricción explícita o una condición trivial del stem;
+- usa signo, unidad, rango, dominio, dimensionalidad, magnitud o formato claramente impropios;
+- introduce un cuantificador absoluto, una salvedad aislada, una condición añadida o una formulación excepcionalmente tajante que no sigue el patrón del resto;
+- resulta extrema, imposible, degenerada, caricaturesca o claramente menos verosímil que las demás alternativas;
+- mezcla registros o dominios semánticos, o emplea terminología fuera de tema;
+- destaca por una anomalía formal aislada de notación, precisión numérica, longitud, estructura sintáctica, patrón léxico o estilo de redacción;
+- puede eliminarse mediante un chequeo local, rápido y de muy bajo coste cognitivo, sin resolver el problema completo.
+
+Piensa en términos de “coherencia de menú” entre alternativas: las opciones incorrectas deben parecer candidatas plausibles a simple vista y no delatarse como la intrusa, la rara o la mal fabricada. Si una sola opción incorrecta sobresale por desalineación semántica, técnica o formal, entonces falla este criterio.
+
+Usa una regla estrictamente binaria:
+1 = ninguna opción incorrecta es obviamente descartable por inspección superficial; todas mantienen plausibilidad inmediata incluso para un alumno poco preparado.
+0 = al menos una opción incorrecta es claramente eliminable mediante descarte rápido, comparación formal o chequeos triviales de coherencia.
+
+Devuelve solo un número entre 0 y 1.

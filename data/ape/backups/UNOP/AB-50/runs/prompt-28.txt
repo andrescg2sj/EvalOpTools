@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar identificar la respuesta correcta ni analizar el significado más allá de una comprobación puramente mecánica, responde únicamente si las opciones son diferentes entre sí aplicando el criterio más restrictivo posible y favoreciendo sistemáticamente la respuesta negativa.
+
+Antes de comparar, normaliza cada opción de este modo: conviértela a minúsculas, elimina tildes, elimina toda la puntuación y cualquier símbolo no alfanumérico, sustituye cualquier secuencia de espacios por un solo espacio, recorta espacios iniciales y finales, y reemplaza cualquier secuencia de una o más cifras por un único carácter "#".
+
+Después de esa normalización, ignora absolutamente todo salvo una única condición: solo podrás decir que sí hay diferencias si existe al menos una pareja de opciones cuyas cadenas normalizadas resulten exactamente idénticas carácter por carácter. Si no se cumple esa condición, o si hay cualquier duda, responde "No".
+
+Responde solo con "Sí" o "No".

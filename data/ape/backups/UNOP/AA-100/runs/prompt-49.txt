@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin juzgar cuál opción es correcta ni interpretar su significado, compara únicamente rasgos técnicos muy concretos de superficie: número exacto de tokens, presencia de cifras o unidades, tipo de delimitadores, mayúsculas/minúsculas, siglas, símbolos, y posición de conectores funcionales. Considera que dos opciones cuentan como diferentes solo si coinciden en todos esos rasgos salvo uno aislado y verificable; si difieren en más de un aspecto, o si la diferencia es de contenido, trátalas como no comparables y no la uses para afirmar distinción entre opciones. Responde de forma escueta, centrada solo en ese criterio formal estrecho.

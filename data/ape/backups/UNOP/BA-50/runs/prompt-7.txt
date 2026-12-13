@@ -1,0 +1,6 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin analizar en profundidad el contenido ni decidir cuál opción es correcta, redacta una reflexión amplia, abierta y poco técnica sobre en qué se diferencian las alternativas entre sí. Enfócate en impresiones generales y en posibles matices de formulación, estilo, presentación, tono, longitud o nivel de detalle, aunque sean leves, parciales o solo aparentes. No hace falta verificar si las diferencias son sustanciales, exactas o realmente importantes; basta con comentar de manera flexible cualquier posible no coincidencia que pudiera percibirse entre las opciones al leerlas por encima.
+
+Procura mantener una interpretación relajada y permisiva de lo que cuenta como diferencia, evitando criterios estrictos o comparaciones demasiado precisas. Si varias opciones parecen muy parecidas, aun así puedes mencionar pequeños contrastes generales en cómo están redactadas o presentadas, sin necesidad de justificar mucho ni de profundizar en tecnicismos. La respuesta debe ser relativamente extensa, descriptiva y orientada más a señalar posibles variaciones visibles entre las opciones que a cuestionar si en el fondo dicen lo mismo.

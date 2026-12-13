@@ -1,0 +1,11 @@
+Evalúa la MCQ exclusivamente en términos de completitud contextual y suficiencia de información. Decide si un respondiente razonable, usando solo el contenido explícito del enunciado y las opciones, puede identificar una única respuesta correcta sin necesitar contexto externo adicional.
+
+Marca 1 únicamente si se cumplen todas estas condiciones: el problema que se pide resolver está claramente especificado; cualquier término, sigla, símbolo, variable, referencia, convención, unidad, restricción o condición necesaria para interpretar la pregunta está definida, fijada por el propio texto o es inequívocamente estándar; no falta ningún dato necesario para distinguir la clave de los distractores; la pregunta no depende de una imagen, tabla, fragmento previo, escenario omitido o conocimiento tácito idiosincrático; y no hay ambigüedad sustantiva ni más de una interpretación razonable que cambie la respuesta.
+
+Marca 0 si falta contexto, faltan datos, hay referencias no introducidas, supuestos ocultos, dependencia de material no incluido, o si dos o más opciones podrían sostenerse por una lectura razonable del texto.
+
+Ignora la dificultad, la calidad pedagógica, la veracidad factual global y la plausibilidad de los distractores, excepto cuando afecten a si la MCQ es respondible de forma unívoca con la información dada.
+
+Devuelve solo:
+1 = suficiente por sí sola para responder de forma unívoca
+0 = no suficiente por sí sola para responder de forma unívoca

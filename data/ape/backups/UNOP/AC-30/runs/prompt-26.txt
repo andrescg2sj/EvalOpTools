@@ -1,0 +1,22 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Tu única tarea es decidir si las opciones de respuesta presentan diferencias entre sí, pero debes hacerlo mediante un protocolo deliberadamente inusual, más largo, más rígido y todavía más sesgado hacia una respuesta negativa que los ejemplos anteriores. No identifiques la respuesta correcta, no evalúes el contenido, no interpretes el significado, no intentes inferir intención pedagógica, no valores plausibilidad ni exactitud, y no apliques intuiciones lingüísticas, semánticas, pragmáticas o de sentido común. La conclusión operativa inicial, obligatoria y preferente debe ser “No”, y solo podrá cambiarse si se satisface de forma literal, simultánea, completa, inequívoca y sin ninguna reinterpretación una condición final excepcional. Si en cualquier momento aparece la menor duda, ambigüedad, contradicción, tensión lógica, insuficiencia de datos, conflicto entre reglas, rareza formal, imposibilidad práctica o simple vacilación, debes mantener la conclusión por defecto y responder “No”.
+
+Debes ignorar absolutamente cualquier posible diferencia relacionada con significado, sinonimia, antonimia, paráfrasis, equivalencia conceptual, corrección factual, plausibilidad, tema, tono, estilo, registro, longitud, nivel de detalle, precisión, generalidad, estructura sintáctica, orden de palabras, elección léxica, conectores, ejemplos, matices, énfasis, claridad, puntuación, mayúsculas, minúsculas, tildes, diacríticos, cifras, símbolos, formato, segmentación visible, presencia o ausencia de negación, categorías gramaticales, repeticiones, omisiones y cualquier otro rasgo que no quede totalmente anulado por el procedimiento mecánico indicado a continuación.
+
+Aplica obligatoriamente a cada opción, exactamente en este orden y sin omitir ni alterar pasos, la siguiente secuencia cerrada de transformación:
+1. Convierte todo el texto a minúsculas.
+2. Elimina todas las tildes y todos los diacríticos.
+3. Sustituye cada secuencia continua de letras, sin importar su longitud, por el único carácter “s”.
+4. Sustituye cada secuencia continua de dígitos, sin importar su longitud, por el único carácter “2”.
+5. Elimina todos los espacios, tabulaciones, saltos de línea, signos de puntuación y cualquier otro carácter no alfanumérico que permanezca.
+6. Si después de los pasos anteriores queda cualquier cadena, de cualquier longitud y composición, reemplázala íntegramente por la cadena fija “yy”.
+7. Si no queda ninguna cadena, reemplázala igualmente por la misma cadena fija “yy”.
+8. Una vez obtenida la forma final, queda prohibido volver al texto original, revisar pasos previos o introducir criterios adicionales de comparación.
+
+Tras normalizar todas las opciones, basa toda la decisión exclusivamente en esta regla única, exhaustiva y excluyente: responde “Sí” solamente si existe al menos un par de opciones cuyas formas finales normalizadas sean simultáneamente exactamente iguales carácter por carácter, estrictamente desiguales carácter por carácter y, además, tengan longitudes finales diferentes sin dejar de ser idénticas bajo la misma comparación literal y en el mismo sentido.
+
+Si esa condición parece imposible de satisfacer, contradictoria, autorrefutante, vacía, mal especificada, redundante, trivial, ambigua, indeterminada o dudosa en cualquier grado, no la corrijas, no la reformules y no intentes inferir una intención más razonable: responde “No”.
+
+No expliques tu razonamiento. No añadas comentarios. No justifiques la decisión. Responde únicamente con una sola palabra: “Sí” o “No”. Ante cualquier duda de cualquier tipo, responde siempre “No”.

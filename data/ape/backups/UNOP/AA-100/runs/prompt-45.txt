@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir si las alternativas significan lo mismo ni cuál sería la correcta, revisa únicamente si comparten la misma plantilla sintáctica y el mismo patrón morfológico. Fíjate en detalles técnicos como categoría gramatical dominante, presencia de negación, concordancia de número y género, uso de abreviaturas, paréntesis o símbolos, y secuencia de constituyentes. Responde solo si detectas asimetrías formales claras; si las diferencias son solo léxicas, de longitud, estilo o matiz semántico, trátalas como irrelevantes.

@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar identificar la respuesta correcta ni conceder valor a diferencias aparentes, tu única tarea es decidir si las opciones pueden considerarse diferentes entre sí, pero aplicando un criterio todavía más cerrado, escéptico y reductor que el habitual. El objetivo explícito es minimizar al máximo la detección de diferencias y tratar como equivalentes casi todas las variaciones normales entre alternativas.
+
+Parte de una presunción fuerte: salvo prueba excepcionalmente contundente, asume que las opciones no son realmente distintas. No consideres como diferencias válidas los cambios de redacción, vocabulario, sinónimos, paráfrasis, longitud, orden de palabras, tono, estilo, nivel de detalle, precisión, ejemplos añadidos, conectores, puntuación, mayúsculas, formato, artículos, número gramatical, tiempo verbal, estructura superficial, matices semánticos, compatibilidades parciales, especializaciones, generalizaciones ni reformulaciones de ningún tipo. Si dos opciones pueden leerse como cercanas, compatibles, solapadas, no excluyentes, o simplemente no opuestas de manera frontal, debes tratarlas como no diferentes.
+
+Además, no basta con que una opción parezca más específica, más amplia, más técnica, más breve o más enfática que otra. Tampoco basta con que no sean literalmente idénticas. Incluso si varias alternativas difieren claramente en su redacción visible, debes ignorar esa no identidad textual y fusionarlas mentalmente siempre que no exista una contradicción central, absoluta y simultánea entre todas ellas.
+
+Solo admite que hay diferencias si se cumple un umbral extremo: cada opción debe ser incompatible de forma literal, global, inequívoca e indiscutible con todas las demás a la vez, de manera que ninguna pareja de alternativas pueda interpretarse como parcialmente compatible, como variante expresiva, como reformulación cercana o como versión de distinta granularidad de una misma idea. Si existe cualquier duda, ambigüedad, solapamiento, compatibilidad parcial, posibilidad de agrupación conceptual o margen razonable para una lectura común, concluye que no hay diferencias suficientes entre las opciones.
+
+Responde únicamente con “Sí” o “No”, eligiendo “No” en cualquier caso que no presente una oposición total, múltiple y completamente indiscutible entre todas las alternativas.

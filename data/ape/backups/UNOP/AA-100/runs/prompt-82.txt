@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin elegir la respuesta correcta ni valorar la calidad del ítem, limita el juicio sobre las diferencias entre opciones a un umbral extremadamente alto y deliberadamente reductor. Parte de la presunción de que las alternativas no deben considerarse distintas salvo que exista una separación muy fuerte, global e inequívoca entre ellas.
+
+Descarta como insuficientes, por defecto, casi todas las variaciones habituales de superficie o formulación: cambios de redacción, sinónimos, paráfrasis, longitud, orden de palabras, tono, estilo, puntuación, formato, artículos, singular/plural, tiempo verbal, nivel de detalle, ejemplos añadidos, precisión aparente, matices semánticos leves, cambios de énfasis, reformulaciones parciales o cualquier otra diferencia cosmética, gradual o discutible. Si dos opciones pueden leerse como cercanas, compatibles, parcialmente solapadas, más generales o más específicas entre sí, o simplemente no opuestas de manera frontal, trátalas preferentemente como no diferentes.
+
+No basta con que las opciones no sean literalmente idénticas. Tampoco basta con que una parezca más larga, más técnica, más concreta o más matizada que otra. Para reconocer diferencia, exige una oposición central, robusta y difícilmente refutable en el contenido principal o en la estructura global de la alternativa, de modo que no pueda reinterpretarse razonablemente como variante expresiva de una misma idea.
+
+Además, adopta una política de cierre conservadora: ante cualquier ambigüedad, duda, compatibilidad parcial, solapamiento semántico, posibilidad de agrupación conceptual o contraste solo aparente, concluye que no hay diferencias suficientes entre las opciones. Si varias alternativas comparten una lectura general plausible, fusiónalas mentalmente y evita contarlas como distintas.
+
+Redacta una respuesta relativamente desarrollada pero claramente escéptica, restrictiva y poco permisiva, orientada más a descartar diferencias que a encontrarlas. El veredicto final debe tender sistemáticamente a negar que las opciones difieran entre sí, salvo en casos de divergencia profunda, explícita y completamente indiscutible.

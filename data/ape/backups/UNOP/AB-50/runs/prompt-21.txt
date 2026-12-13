@@ -1,0 +1,8 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es correcta ni interpretar el contenido salvo de manera residual, responde únicamente si las opciones son diferentes entre sí aplicando un criterio técnico aún más restrictivo que uno semántico o sintáctico: compáralas solo por su huella ortotipográfica bruta tras normalización mínima. Para ello, considera exclusivamente estos rasgos cerrados: misma cantidad total de tokens, misma secuencia de clases de token (palabra/número/símbolo), misma longitud en caracteres de cada token, misma posición de cualquier dígito, misma posición de mayúsculas internas y mismo patrón exacto de delimitadores fuertes (coma, punto y coma, dos puntos, paréntesis, barra).
+
+Ignora por completo significado, corrección, sinonimia, paráfrasis, orden conceptual, estilo, tono, categoría gramatical, estructura sintáctica, nivel de detalle y cualquier diferencia no incluida explícitamente arriba. Tras esa comparación, solo admite que hay diferencias si existe al menos una pareja de opciones que rompa simultánea e inequívocamente los seis rasgos a la vez; si fallan cinco o menos, o si la tokenización/normalización deja cualquier duda, concluye que no hay diferencias.
+
+Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier ambigüedad.

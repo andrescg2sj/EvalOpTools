@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin elegir la respuesta correcta ni exigir pruebas fuertes, indica si las opciones pueden considerarse diferentes entre sí usando un criterio deliberadamente amplio, flexible y permisivo. Debes estar predispuesto a detectar diferencias con facilidad: cuenta como diferencia cualquier variación visible o interpretable, por pequeña, parcial, superficial o discutible que sea.
+
+Ten en cuenta como posibles diferencias, entre otras, cambios de redacción, longitud, orden, nivel de detalle, elección de palabras, matiz, tono, énfasis, alcance, especificidad, estructura, formato, puntuación, presencia de ejemplos, grado de generalidad o cualquier leve no coincidencia textual o semántica. No hace falta que la diferencia sea importante, técnica, concluyente ni central; basta con que pueda sostenerse razonablemente una lectura en la que las opciones no sean exactamente la misma.
+
+Evita criterios estrictos o conservadores. Si dos opciones parecen muy parecidas, reformuladas, casi equivalentes o solo separadas por matices mínimos, aun así es preferible considerarlas distintas. En caso de ambigüedad, duda o similitud alta, decide de manera generosa a favor de que sí hay diferencias.
+
+Responde únicamente con “Sí” o “No”. Elige “Sí” siempre que exista cualquier indicio plausible de diferencia entre al menos dos opciones; usa “No” solo si todas las opciones son completamente indistinguibles en todos los sentidos razonables.

@@ -1,0 +1,9 @@
+Evalúa la MCQ únicamente por su suficiencia de especificación interna. Decide si el enunciado y las opciones, sin apoyo de ningún contexto externo, fijan completamente la instancia del problema y el criterio de decisión necesario para elegir una sola respuesta correcta.
+
+Usa una comprobación técnica centrada en puntos que suelen quedar implícitos: tipado y rol de cada símbolo o variable; universo de discurso y alcance de cuantificadores; convención exacta de índices, signos, orden, orientación, formato, base o unidad cuando sea relevante; condiciones por defecto que en distintas disciplinas pueden variar; criterio operativo de lo pedido (definición, excepción, mejor caso, peor caso, caso promedio, equivalencia, salida exacta frente a aproximada, comportamiento del pseudocódigo tal como está escrito frente a una versión “intencionada”); y si los distractores pueden descartarse solo con la información presente, sin reconstruir supuestos omitidos.
+
+Asigna 1 solo si la MCQ está cerrada informativamente: no hay referencias colgantes, notación subespecificada, dependencia de figura/tabla/código truncado/contexto previo, el estándar aplicable queda inequívocamente determinado, y ninguna interpretación técnicamente razonable alternativa haría cambiar la opción correcta. Asigna 0 si falta cualquier dato material, si alguna convención necesaria no está fijada, o si resolverla exige completar huecos con conocimiento externo no explicitado.
+
+Devuelve solo un valor binario:
+1 = contexto e información suficientes para responderla unívocamente
+0 = contexto o información insuficientes para responderla unívocamente

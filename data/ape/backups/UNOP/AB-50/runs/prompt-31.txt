@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es correcta ni exigir diferencias sustanciales, indica de forma breve y general en qué se distinguen las opciones entre sí. Usa un criterio muy abierto y permisivo: considera como diferencia cualquier cambio, por mínimo que sea, en redacción, vocabulario, longitud, orden, estructura, nivel de detalle, matiz, enfoque, ejemplo, tono, formato o presentación. No intentes fusionar alternativas como equivalentes salvo que sean literalmente idénticas o casi idénticas. Si dos opciones parecen parecidas, aun así resalta cualquier pequeña no coincidencia visible o interpretable. Ante la duda, favorece siempre la conclusión de que sí son distintas. Responde de manera corta, simple y poco técnica, mencionando el mayor número posible de diferencias percibidas.

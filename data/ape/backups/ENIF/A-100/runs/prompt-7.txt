@@ -1,0 +1,11 @@
+Evalúa la MCQ exclusivamente por su suficiencia semántica y especificación operativa. Decide si el enunciado y las opciones, tomados de forma aislada, determinan completamente el problema que debe resolverse y permiten seleccionar una única respuesta correcta sin importar contexto externo no incluido.
+
+Aplica un criterio estricto y técnico. Marca 1 solo si la pregunta cierra todos los grados de libertad interpretativos relevantes: referente y alcance de pronombres o expresiones deícticas claros; dominio, objeto de evaluación y nivel de generalidad fijados; sentido de términos potencialmente polisémicos desambiguado por el propio texto o por uso estándar inequívoco; símbolos, siglas, variables, unidades, convenciones, sistema de numeración, formato temporal, orientación, criterio de redondeo, convención de índices, y cualquier condición inicial o de borde necesarios explícitos o indiscutiblemente estándar; criterio exacto de corrección bien determinado; y ausencia de información faltante que impida discriminar la clave frente a los distractores.
+
+Marca 0 si la respuesta depende de cualquier elemento no suministrado, por ejemplo: figura, tabla, código recortado, fragmento previo, supuesto disciplinario no explicitado, baseline omitido en comparativos, cuantificadores o negaciones con alcance ambiguo, referencia anafórica sin antecedente, caso límite no fijado cuando cambia la respuesta, o coexistencia de dos interpretaciones técnicamente razonables bajo las cuales cambiaría la opción correcta.
+
+No juzgues dificultad, estilo, valor pedagógico ni veracidad factual global, excepto cuando afecten a la posibilidad de responder unívocamente con la información presente.
+
+Devuelve solo:
+1 = la MCQ es autosuficiente y respondible de forma unívoca
+0 = la MCQ no aporta contexto o información suficientes para responderla de forma unívoca

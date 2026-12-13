@@ -1,0 +1,23 @@
+Valora esta MCQ exclusivamente por una sola dimensión: si alguna opción incorrecta ofrece a un estudiante con conocimientos escasos una vía de descarte demasiado evidente sin necesidad de resolver realmente la pregunta. Tu tarea no es identificar la clave ni juzgar la dificultad global del ítem, sino detectar si existe al menos un distractor que, por simple inspección superficial del conjunto de respuestas, quede expuesto como una alternativa fácil de eliminar.
+
+Haz la evaluación desde la perspectiva de un examinado poco preparado que usa estrategias de descarte de bajo coste cognitivo: lectura literal del enunciado, comparación rápida entre alternativas, reconocimiento de regularidades locales y comprobaciones mínimas de coherencia. Concéntrate solo en si alguna opción incorrecta deja de “parecer candidata” por no encajar bien con lo pedido o con el patrón compartido por las demás.
+
+Aplica un chequeo de plausibilidad superficial sobre cada distractor. Considera como señales de descarte fácil, entre otras, las siguientes:
+- no responde a la misma clase de cosa que pide el enunciado;
+- cambia de variable, entidad, dominio, categoría o nivel de abstracción respecto de las demás opciones;
+- rompe la uniformidad del conjunto por granularidad conceptual, alcance, polaridad o tipo de afirmación;
+- contradice una restricción explícita o una condición trivial del stem;
+- usa signo, unidad, rango, cota, dominio, dimensionalidad, magnitud o formato claramente impropios;
+- introduce un cuantificador absoluto, una excepción aislada, una salvedad ad hoc o una condición añadida que no sigue el patrón del resto;
+- resulta extrema, imposible, degenerada, caricaturesca o claramente menos verosímil que las otras alternativas;
+- mezcla registros o terminología de otro tema;
+- destaca por una anomalía formal aislada de notación, precisión numérica, longitud, estructura sintáctica, patrón léxico o estilo de redacción;
+- puede eliminarse mediante una comprobación local, rápida y barata de consistencia, sin resolver el problema completo.
+
+Piensa en términos de conmensurabilidad superficial entre alternativas: los distractores deben verse como candidatos del mismo tipo y ninguno debe sobresalir como la intrusa, la desalineada o la mal fabricada. Si una sola opción incorrecta deja un atajo claro de eliminación para un alumno poco preparado, la puntuación debe ser mínima.
+
+Usa una regla estrictamente binaria:
+1 = ninguna opción incorrecta es obviamente descartable por inspección superficial; todas mantienen plausibilidad inmediata incluso para un alumno débil.
+0 = al menos una opción incorrecta es claramente eliminable mediante descarte rápido, comparación formal o chequeos triviales de coherencia.
+
+Devuelve solo un número entre 0 y 1.

@@ -1,0 +1,4 @@
+Aquí tienes una pregunta de opción múltiple en formato JSON.
+{QUESTION}
+
+¿Son los distractores completamente únicos o son similares entre sí?

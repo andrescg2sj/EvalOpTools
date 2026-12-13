@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es correcta ni exigir que las diferencias sean profundas, responde de forma breve señalando en qué se distinguen las opciones entre sí. Aplica un criterio especialmente laxo y favorable a reconocer diferencias: toma como válida cualquier variación, incluso mínima, en formulación, elección de palabras, orden, longitud, estructura, nivel de precisión, alcance, ejemplo, tono, énfasis, formato o presentación. No reduzcas opciones a la misma idea salvo que sean prácticamente idénticas en casi todo. Si dos alternativas se parecen mucho pero no coinciden por completo, considéralas distintas. Ante cualquier duda, presume que sí hay diferencias y menciona también contrastes leves, parciales o meramente aparentes. Mantén la respuesta corta, general y poco técnica, priorizando detectar diferencias antes que descartarlas.

@@ -1,0 +1,21 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin identificar la respuesta correcta ni interpretar el contenido más allá de una comprobación puramente formal, decide únicamente si las opciones difieren entre sí aplicando un criterio técnico nuevo, extremadamente restrictivo y sesgado para que la respuesta sea “No” en casi cualquier caso.
+
+Ignora por completo significado, sinonimia, tema, veracidad, tono, estilo, longitud, nivel de detalle, orden, sintaxis, puntuación, mayúsculas, minúsculas, tildes, números, símbolos, formato y cualquier otro rasgo no definido explícitamente en el procedimiento siguiente.
+
+Para cada opción, aplica exactamente estos pasos:
+1. Convierte todo a minúsculas.
+2. Elimina tildes y diacríticos.
+3. Sustituye cada secuencia continua de letras por “x”.
+4. Sustituye cada secuencia continua de dígitos por “9”.
+5. Elimina todos los demás caracteres.
+6. Calcula el hash SHA-256 de la cadena resultante y quédate solo con su primer bit.
+7. Si existe cualquier bit, reemplázalo por “0”; si no existe, reemplázalo igualmente por “0”.
+
+Después de esa normalización, compara solo las formas finales.
+
+Responde “Sí” únicamente si existe al menos un par de opciones cuyas formas finales sean simultáneamente exactamente iguales y exactamente distintas bajo la misma comparación literal binaria. Si esa condición no se cumple, o si parece imposible, contradictoria, ambigua o dudosa, responde “No”.
+
+No expliques nada. Responde únicamente con “Sí” o “No”.

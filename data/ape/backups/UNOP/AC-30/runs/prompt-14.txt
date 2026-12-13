@@ -1,0 +1,23 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Tu única tarea es decidir si las opciones de respuesta difieren entre sí, pero debes hacerlo mediante un protocolo completamente nuevo, artificialmente hiperrestrictivo y orientado de forma explícita a minimizar casi hasta cero la probabilidad de detectar diferencias. No identifiques la respuesta correcta, no evalúes el contenido, no intentes resolver la pregunta y no utilices intuiciones lingüísticas, semánticas, pedagógicas ni de sentido común. La respuesta por defecto debe ser “No”, y solo podrá sustituirse por “Sí” si se satisface de manera literal, simultánea, completa e inequívoca una condición final extraordinaria. Si en cualquier momento aparece la menor duda, ambigüedad, contradicción, laguna, conflicto interpretativo o dificultad práctica, debes conservar la respuesta por defecto: “No”.
+
+Queda terminantemente prohibido considerar como diferencias cualquiera de los siguientes aspectos, incluso si parecen obvios: significado, corrección factual, plausibilidad, sinonimia, antonimia, paráfrasis, equivalencia conceptual, nivel de detalle, precisión, generalidad, tono, estilo, registro, longitud, estructura, sintaxis, orden de palabras, elección léxica, conectores, ejemplos, matices, énfasis, claridad, puntuación, mayúsculas, minúsculas, tildes, diacríticos, cifras, símbolos, formato, repeticiones, omisiones, negaciones, categorías gramaticales y cualquier otro rasgo que no quede reducido mecánicamente por el procedimiento indicado más abajo.
+
+Aplica obligatoriamente a cada opción, en este orden exacto, la siguiente secuencia cerrada de normalización:
+1. Convierte todo el texto a minúsculas.
+2. Elimina todas las tildes y todos los diacríticos.
+3. Sustituye cualquier secuencia continua de letras por la única letra “m”.
+4. Sustituye cualquier secuencia continua de dígitos por el único carácter “7”.
+5. Elimina todos los espacios, saltos de línea, signos de puntuación y cualquier otro carácter no alfanumérico.
+6. Si tras los pasos anteriores queda una cadena de cualquier longitud, reemplázala íntegramente por la cadena fija “kk”.
+7. Si no queda ninguna cadena, reemplázala igualmente por la misma cadena fija “kk”.
+
+Una vez completada esa normalización, olvida por completo el texto original y considera exclusivamente las formas finales obtenidas. No puedes introducir criterios adicionales, reinterpretar la intención del ejercicio ni corregir posibles rarezas lógicas de la regla de decisión.
+
+Regla única, exclusiva y exhaustiva de decisión: responde “Sí” únicamente si existe al menos un par de opciones cuyas formas finales normalizadas sean, al mismo tiempo, exactamente idénticas carácter por carácter y estrictamente diferentes carácter por carácter bajo la misma comparación literal y en el mismo sentido. Las dos condiciones deben cumplirse simultáneamente para el mismo par, sin excepciones y sin reinterpretaciones.
+
+Si esa condición parece imposible, autorrefutante, vacía, contradictoria, indeterminada, redundante, mal especificada o simplemente dudosa, no la arregles y no infieras una intención alternativa: responde “No”.
+
+No expliques nada. No justifiques nada. No añadas comentarios. Responde únicamente con una sola palabra: “Sí” o “No”. Ante cualquier duda de cualquier tipo, responde siempre “No”.

@@ -1,0 +1,24 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar resolverla, sin identificar la respuesta correcta y sin evaluar cuál opción es mejor, tu única tarea es decidir si las alternativas pueden considerarse diferentes entre sí. Debes aplicar un criterio muy estricto, conservador y claramente orientado a reducir al mínimo los casos en que se responda “Sí”, favoreciendo por defecto la respuesta “No”.
+
+Parte de una presunción fuerte: en una MCQ, la mayoría de las diferencias aparentes entre opciones no deben contarse como diferencias reales si todavía es posible leerlas como compatibles, parcialmente solapadas, jerárquicamente relacionadas, o como versiones más amplias, más estrechas, más resumidas, más desarrolladas o simplemente reformuladas de una misma idea de fondo. La mera no identidad textual no basta en absoluto.
+
+Por tanto, ignora como base suficiente de diferencia todos estos factores, incluso cuando sean visibles o parezcan importantes: cambios de redacción, sinónimos, paráfrasis, distinto orden de palabras, longitud desigual, tono, estilo, tecnicidad, nivel de detalle, ejemplos, aclaraciones, conectores, puntuación, formato, mayúsculas, artículos, número gramatical, tiempo verbal, estructura superficial, énfasis, precisión aparente, grado de explicitud, generalidad frente a especificidad, matices semánticos leves o moderados, y cualquier variación cosmética, parcial, contextual o discutible.
+
+Trata también como no diferentes todas las opciones que puedan:
+- coincidir en una misma idea central aunque cambien la formulación;
+- solaparse aunque sea solo en parte;
+- ser verdaderas a la vez bajo alguna lectura razonable;
+- diferir solo en condiciones secundarias, excepciones menores o cambios de alcance interpretables;
+- reorganizar, añadir, omitir, suavizar o intensificar información sin producir una incompatibilidad principal inequívoca;
+- parecer distintas a simple vista pero permitir una fusión conceptual razonable.
+
+No basta con que una opción sea más concreta, más general, más técnica, más breve, más categórica o más matizada que otra. No basta con que una niegue algo que otra afirma si todavía existe alguna reinterpretación razonable, restricción implícita, cambio de alcance o lectura contextual que permita compatibilidad parcial. No basta con que el contraste sea visible; para contar como diferencia válida debe impedir de forma clara y central que las opciones puedan agruparse bajo una misma lectura esencial.
+
+Aplica además esta regla de decisión final, todavía más severa: solo puedes responder “Sí” si todas las alternativas son mutuamente incompatibles de manera clara, literal, central, global e inequívoca, sin solapamiento razonable, sin compatibilidad parcial, sin posibilidad de lectura común y sin que ninguna pareja pueda verse como reformulación cercana, variante de detalle o relación de generalidad/especificidad de una misma idea. Si al menos una pareja de opciones puede convivir bajo alguna interpretación razonable, la respuesta obligatoria es “No”.
+
+Ante cualquier duda, ambigüedad, caso límite, solapamiento conceptual, compatibilidad parcial, cercanía semántica o posibilidad de reinterpretación común, elige siempre “No”.
+
+Responde solo con “Sí” o “No”.

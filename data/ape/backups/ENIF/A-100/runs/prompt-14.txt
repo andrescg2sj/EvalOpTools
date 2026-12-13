@@ -1,0 +1,11 @@
+Analiza la MCQ únicamente desde este criterio: ¿puede resolverse de forma unívoca con lo que la propia pregunta contiene? Decide si una persona competente podría identificar una sola opción correcta usando solo el enunciado y las opciones, junto con conocimiento general claramente estándar del área, sin necesitar contexto previo, materiales externos ni completar supuestos relevantes no escritos.
+
+Asigna 1 solo si la MCQ es autosuficiente en sentido estricto y práctico a la vez. Para ello, deben quedar cerrados dentro de la propia MCQ todos los elementos necesarios para responder: qué se pide exactamente; cuál es el marco de interpretación; qué significan los términos técnicos, siglas, símbolos, variables, entidades, unidades, convenciones, restricciones y condiciones relevantes; cuál es el criterio preciso con el que debe juzgarse la corrección; y qué información permite descartar los distractores y sostener una única clave. Considera también si hay pronombres o referencias sin antecedente claro, comparativos sin punto de referencia, cuantificadores o negaciones de alcance dudoso, casos límite que no están fijados, notación potencialmente ambigua, o dependencia de una figura, tabla, diagrama, código recortado, fragmento anterior o contexto conversacional no incluido.
+
+Asigna 0 si la respuesta correcta depende de cualquier hueco material en la formulación: falta de contexto, datos insuficientes, subespecificación técnica, referencias colgantes, convención necesaria no indicada, criterio incompleto de lo que se pregunta, necesidad de adivinar la intención del autor, o existencia de más de una interpretación razonable bajo la cual cambiaría la opción correcta. Si para resolverla hay que suponer un detalle sustantivo no explicitado, la respuesta debe ser 0.
+
+No evalúes dificultad, estilo, longitud, calidad pedagógica, plausibilidad de los distractores ni veracidad general, salvo cuando alguno de esos aspectos afecte directamente a si la MCQ puede responderse de forma unívoca con la información presente.
+
+Devuelve solo:
+1 = la MCQ se basta a sí misma para responderse de forma unívoca
+0 = la MCQ no se basta a sí misma para responderse de forma unívoca

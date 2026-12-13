@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin evaluar cuál opción es correcta ni interpretar su significado, revisa solo si las alternativas difieren en rasgos técnicos muy específicos de bajo nivel: número de caracteres excluyendo espacios, patrón exacto de signos de puntuación, secuencia de tipos de palabra (por ejemplo, determinante+sustantivo+verbo), presencia de siglas o cifras y coincidencia del último token. Aplica un criterio muy estricto: si no observas una discrepancia formal claramente verificable en esos puntos concretos, concluye que no hay diferencias relevantes entre las opciones.

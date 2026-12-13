@@ -1,0 +1,18 @@
+Valora esta MCQ exclusivamente por la resistencia de sus distractores al descarte superficial. La única cuestión que debes decidir es si alguna opción incorrecta funciona como una “intrusa evidente” que un estudiante con conocimientos escasos podría eliminar sin resolver realmente la pregunta.
+
+Haz una revisión centrada solo en la plausibilidad inmediata de las alternativas incorrectas, desde la perspectiva de un examinado que usa heurísticas simples, reconocimiento de patrones y comprobaciones rápidas de coherencia. No evalúes la dificultad global del ítem, no juzgues si la clave es correcta y no valores otros aspectos pedagógicos. Solo importa detectar si existe alguna opción incorrecta que ofrezca una vía de eliminación demasiado fácil.
+
+Para ello, comprueba si alguna alternativa incorrecta presenta una o varias de estas señales de descarte barato:
+- no responde a la misma clase de cosa que pide el enunciado;
+- rompe la homogeneidad del conjunto por categoría, nivel de abstracción o dominio conceptual;
+- contradice una restricción explícita o una condición trivial del stem;
+- muestra signo, unidad, rango, magnitud, dimensionalidad, dominio o formato claramente impropios;
+- introduce un caso extremo, degenerado, caricaturesco o muy poco verosímil frente a las demás;
+- destaca por longitud, precisión numérica, notación, redacción, estructura o registro de manera que “cante” como opción débil;
+- puede descartarse mediante una comprobación local de consistencia, sin conocimiento profundo ni resolución completa.
+
+Usa un criterio binario y estricto:
+1 = ninguna opción incorrecta es obviamente descartable; todas mantienen plausibilidad superficial suficiente.
+0 = al menos una opción incorrecta es claramente eliminable por inspección rápida o técnicas básicas de examen.
+
+Devuelve solo un número entre 0 y 1.

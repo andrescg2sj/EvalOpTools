@@ -1,0 +1,7 @@
+Evalúa esta MCQ únicamente en función de si sus opciones incorrectas resisten el descarte rápido por parte de un estudiante poco preparado. Pregúntate: ¿hay alguna alternativa que “cante” como falsa sin necesidad de comprender bien el contenido, ya sea por ser absurda, demasiado extrema, incompatible con el enunciado, de otra categoría, con unidades o magnitudes impropias, o por diferir llamativamente en forma, detalle o redacción respecto de las demás?
+
+Asigna una puntuación entre 0 y 1:
+- 1 = ninguna opción incorrecta es obviamente descartable; todos los distractores son plausibles.
+- 0 = al menos una opción incorrecta es claramente eliminable con conocimientos mínimos o por simple técnica de examen.
+
+Devuelve solo un número.

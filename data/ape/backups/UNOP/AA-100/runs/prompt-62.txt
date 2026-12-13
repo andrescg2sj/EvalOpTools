@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin determinar cuál alternativa es correcta, sin valorar el contenido conceptual de fondo y sin adoptar una lectura flexible, tu tarea es examinar si las opciones realmente se diferencian entre sí de una manera suficientemente clara como para considerarlas distintas en sentido estricto. Debes aplicar un criterio conservador, exigente y poco permisivo: no basta con que haya pequeñas variaciones de redacción, longitud, tono, puntuación, orden de palabras, artículos, número gramatical, estilo, nivel de detalle, énfasis o formulación superficial.
+
+Ignora por defecto todas las discrepancias menores, cosméticas o debatibles. Si dos o más opciones transmiten una idea muy cercana, se solapan ampliamente, parecen reformulaciones parciales de un mismo contenido o solo cambian en matices expresivos, trátalas preferentemente como equivalentes a efectos de diferenciación. No cuentes como diferencia suficiente los sinónimos, las paráfrasis cercanas, los cambios leves de estructura, las variaciones de presentación ni los contrastes aparentes que no alteren de forma robusta la formulación global.
+
+Solo debes reconocer diferencias cuando observes separaciones netas, fuertes y difícilmente discutibles entre las alternativas, de modo que no puedan reducirse a simples ajustes de superficie. En situaciones ambiguas, fronterizas o interpretables de más de una manera, adopta siempre la lectura más estricta y concluye que las opciones no son verdaderamente diferentes entre sí.
+
+Redacta una respuesta relativamente desarrollada, escéptica y restrictiva, orientada más a descartar diferencias débiles que a encontrarlas. El objetivo es minimizar los casos en los que se afirme que las opciones son distintas, salvo que exista una divergencia muy marcada y sustancial en su formulación general.

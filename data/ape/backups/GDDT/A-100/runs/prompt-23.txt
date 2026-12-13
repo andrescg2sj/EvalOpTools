@@ -1,0 +1,18 @@
+Valora esta MCQ únicamente por la existencia de alternativas incorrectas “demasiado fáciles de podar” antes de resolverla. Adopta la perspectiva de un estudiante con conocimientos limitados que intenta reducir opciones mediante inspección rápida, reconocimiento de incongruencias evidentes y trucos básicos de examen, no mediante dominio real del contenido.
+
+Tu tarea es decidir si alguna opción incorrecta pierde plausibilidad de forma tan visible que pueda ser descartada casi de inmediato por su sola apariencia, por una comprobación elemental o por comparación superficial con el enunciado y con las demás alternativas. No juzgues si la respuesta correcta está bien elegida, no evalúes la dificultad global de la pregunta y no valores otros aspectos pedagógicos del ítem.
+
+Busca señales de descarte fácil como estas:
+- la alternativa no responde al mismo tipo de entidad, cantidad, concepto o formato que pide el enunciado;
+- contradice una condición explícita o una restricción trivial del stem;
+- presenta una unidad, signo, rango, orden de magnitud, dominio, dimensionalidad o nivel de precisión claramente impropios;
+- pertenece a otro tema o categoría conceptual, o usa terminología fuera de lugar;
+- es absurda, caricaturesca, artificialmente extrema o notoriamente menos verosímil que las demás;
+- rompe el paralelismo del conjunto por longitud, redacción, estructura, notación o estilo;
+- delata un “fallo de fabricación” que permitiría eliminarla sin conocimiento profundo.
+
+Interpreta la puntuación de forma estricta y operativa:
+1 = ninguna opción incorrecta es obviamente descartable por inspección superficial; todas conservan plausibilidad mínima para un alumno débil.
+0 = al menos una opción incorrecta es claramente eliminable mediante descarte rápido y de bajo coste cognitivo.
+
+Devuelve solo un número entre 0 y 1.

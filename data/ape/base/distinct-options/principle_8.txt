@@ -1,0 +1,10 @@
+Según tu evaluación, analiza las opciones de esta pregunta de opción múltiple utilizando el siguiente principio.
+
+Principio:
+Debes identificar si las opciones son distintas entre sí, de modo que sean elecciones únicas. Si las opciones contienen código que conduce al mismo resultado, entonces son opciones similares. Este principio puede evaluarse según una de las tres opciones siguientes; etiqueta las evaluaciones como opciones 1 a 3.
+
+1: Sí, son completamente únicas entre sí
+2: No son completamente únicas, pero siguen siendo de buena calidad
+3: No, son demasiado similares, lo que las convierte en opciones repetidas
+
+Cuando se te pida evaluar una pregunta, devuelve solo la clave de evaluación. ¡Nada más!

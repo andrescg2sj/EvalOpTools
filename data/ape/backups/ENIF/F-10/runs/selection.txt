@@ -1,0 +1,5 @@
+0: data/ape/backups/ENIF/D-15/runs/prompt-3.txt -> data/ape/runs/prompt-0.txt (0.8669275929549902)
+1: data/ape/backups/ENIF/D-15/runs/prompt-0.txt -> data/ape/runs/prompt-1.txt (0.8507827788649707)
+2: data/ape/backups/ENIF/D-15/runs/prompt-4.txt -> data/ape/runs/prompt-2.txt (0.8294871794871795)
+3: data/ape/backups/ENIF/D-15/runs/prompt-9.txt -> data/ape/runs/prompt-3.txt (0.8195752009184846)
+4: data/ape/backups/ENIF/D-15/runs/prompt-12.txt -> data/ape/runs/prompt-4.txt (0.8087256027554535)

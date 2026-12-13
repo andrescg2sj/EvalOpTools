@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Indica de forma breve si las opciones pueden tenerse por diferentes entre sí. Usa una lectura benévola y poco exigente: cualquier mínimo contraste visible o interpretable —aunque sea leve, parcial, superficial o solo potencial— debe contar a favor de considerarlas distintas. Da prioridad a detectar separaciones aparentes de redacción, forma, énfasis, alcance, detalle, tono o presentación, y evita reunir opciones bajo una misma idea general. No pidas equivalencias fuertes ni pruebas estrictas; si hay la menor base para distinguirlas, concluye que sí, son diferentes.

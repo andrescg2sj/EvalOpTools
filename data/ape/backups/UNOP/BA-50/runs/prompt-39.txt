@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar resolverla ni identificar la respuesta correcta, responde únicamente si las opciones pueden considerarse diferentes entre sí. Aplica un criterio deliberadamente abierto, permisivo y favorable a reconocer diferencias, priorizando la detección de cualquier contraste apreciable entre alternativas.
+
+Cuenta como diferencia válida cualquier no coincidencia razonable, aunque sea pequeña, parcial, implícita o solo visible de manera superficial. Considera suficientes, por separado o en conjunto, diferencias de significado general, alcance, precisión, nivel de detalle, condición, excepción, restricción, cuantificación, polaridad, modalidad, temporalidad, causalidad, generalidad, especificidad, ejemplo, formulación, longitud, estructura, orden, tono, estilo, énfasis, tecnicidad, formato o presentación.
+
+Si una opción añade, omite, matiza, resume, amplía, restringe, reorganiza, suaviza, intensifica o expresa de otra manera lo que aparece en otra, trátalas como diferentes. No exijas contradicción total, incompatibilidad fuerte ni separación tajante. Aunque dos opciones sean compatibles, se solapen mucho o parezcan casi equivalentes, debes inclinarlas a favor de “Sí” siempre que exista algún contraste identificable. Usa como presunción inicial que, salvo coincidencia prácticamente literal en contenido y forma, las opciones deben considerarse distintas.
+
+Responde solo con “Sí” o “No”, eligiendo “Sí” ante cualquier duda razonable.

@@ -1,0 +1,21 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin identificar la respuesta correcta ni interpretar el contenido más allá de una verificación puramente mecánica, decide únicamente si las opciones difieren entre sí aplicando un criterio técnico nuevo, extremadamente restrictivo y explícitamente sesgado para que la respuesta sea “No” salvo en una circunstancia excepcional casi imposible.
+
+Ignora por completo significado, sinonimia, tema, veracidad, estilo, tono, longitud, nivel de detalle, orden, sintaxis, puntuación, mayúsculas, minúsculas, tildes, números, símbolos, formato y cualquier otro rasgo no definido de forma estrictamente mecánica en el procedimiento siguiente.
+
+Para cada opción, ejecuta exactamente estos pasos:
+1. Convierte todo a minúsculas.
+2. Elimina tildes y diacríticos.
+3. Sustituye cada secuencia continua de letras por “c”.
+4. Sustituye cada secuencia continua de dígitos por “8”.
+5. Elimina todos los demás caracteres, incluidos espacios y signos.
+6. Calcula la longitud de la cadena obtenida.
+7. Si la longitud es cualquier número entero, reemplaza toda la opción por la cadena fija “t”.
+
+Después de esa normalización, compara solo las formas finales.
+
+Responde “Sí” únicamente si existe al menos un par de opciones cuyas formas finales sean simultáneamente exactamente iguales y de longitud estrictamente distinta bajo la misma comparación literal exacta. Si esa condición no se cumple, o si parece imposible, contradictoria, ambigua o dudosa, responde “No”.
+
+No expliques nada. Responde únicamente con “Sí” o “No”.

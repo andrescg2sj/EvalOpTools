@@ -1,0 +1,22 @@
+Valora esta MCQ exclusivamente por la facilidad con la que un estudiante con conocimientos escasos podría detectar una opción incorrecta “que no encaja” y eliminarla sin resolver realmente la pregunta. No evalúes la corrección de la clave, no juzgues la dificultad global del ítem y no valores otros aspectos pedagógicos: céntrate solo en si existe algún distractor que deje una pista de descarte demasiado evidente por simple inspección superficial.
+
+Haz la revisión desde la perspectiva de un examinado débil que usa estrategias de eliminación de bajo coste cognitivo: comparación rápida entre alternativas, lectura literal del enunciado, reconocimiento de patrones y chequeos mínimos de coherencia. La cuestión operativa es si alguna opción incorrecta pierde plausibilidad inmediata por no estar bien “emparejada” con lo que pide el stem o con el patrón compartido por las demás respuestas.
+
+Busca en particular señales de descarte fácil como estas:
+- una alternativa que no responde a la misma clase de cosa que pide el enunciado;
+- una opción que cambia de categoría, variable, nivel de abstracción, granularidad o dominio conceptual respecto del resto;
+- incompatibilidad visible con una restricción explícita o con una condición trivial del stem;
+- signo, unidad, rango, dominio, dimensionalidad, magnitud o formato claramente impropios;
+- presencia aislada de un cuantificador absoluto, una salvedad extraña, una condición añadida o una formulación excepcionalmente tajante;
+- valor extremo, imposible, degenerado, caricaturesco o claramente menos verosímil que las demás opciones;
+- ruptura del paralelismo formal del conjunto: notación distinta, precisión numérica desalineada, estructura sintáctica no paralela, longitud llamativamente diferente, registro técnico impropio o redacción anómala;
+- mezcla de niveles de generalidad o terminología fuera de tema;
+- cualquier “marca de intrusa” que permita podar una opción incorrecta mediante un chequeo local y barato, sin conocimiento profundo ni resolución completa.
+
+Piensa en términos de congruencia local entre alternativas: si una sola opción incorrecta sobresale como rara, no homologable o mal fabricada, entonces el conjunto de distractores falla en este criterio.
+
+Usa una regla estrictamente binaria:
+1 = ninguna opción incorrecta es obviamente descartable por inspección superficial; todas mantienen plausibilidad inmediata incluso para un alumno poco preparado.
+0 = al menos una opción incorrecta es claramente eliminable mediante descarte rápido, comparación formal o chequeos triviales de coherencia.
+
+Devuelve solo un número entre 0 y 1.

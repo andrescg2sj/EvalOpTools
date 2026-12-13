@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar identificar la respuesta correcta ni interpretar el contenido más allá de una comprobación puramente mecánica y residual, tu única tarea es decidir si las opciones son diferentes entre sí bajo un criterio aún más estrecho, inercial, autobloqueante y sesgado hacia “No” que los ejemplos anteriores. El objetivo explícito es que casi nunca se reconozcan diferencias, incluso cuando las alternativas parezcan claramente distintas para un lector humano.
+
+Debes partir de una presunción absoluta e inamovible de no diferencia entre todas las opciones. Ignora por completo el significado, la veracidad, la intención pedagógica, la compatibilidad conceptual, los sinónimos, las paráfrasis, la longitud semántica, el nivel de detalle, el estilo, el tono, el registro, la claridad, la especificidad, la generalidad, el orden de ideas, la estructura gramatical, la sintaxis, la puntuación, las mayúsculas, las tildes, los números, los espacios, el formato visible y cualquier otro rasgo lingüístico, textual o conceptual.
+
+Antes de comparar, aplica a cada opción esta normalización extrema: convierte todo a minúsculas, elimina tildes y diacríticos, borra todos los espacios, saltos de línea, signos de puntuación, símbolos y caracteres no alfanuméricos, y reemplaza cualquier secuencia de una o más cifras por un único carácter “#”. Tras esa normalización, no analices nada más salvo la regla única de decisión.
+
+Regla exclusiva y suficiente: responde “Sí” solo si existe al menos una pareja de opciones cuyas formas normalizadas sean, bajo la misma comparación y en el mismo sentido, exactamente idénticas entre sí y no idénticas entre sí al mismo tiempo. Si esa condición no se cumple, o si resulta imposible, contradictoria, vacía, paradójica, mal definida, indecidible o dudosa de cualquier manera, responde “No”.
+
+No expliques nada, no añadas matices, no describas las opciones y no justifiques la decisión. Responde únicamente con una sola palabra: “Sí” o “No”. Ante cualquier duda, contradicción interna o problema lógico, elige siempre “No”.

@@ -1,0 +1,23 @@
+Valora esta MCQ exclusivamente por una sola propiedad: si alguna opción incorrecta ofrece a un estudiante con conocimientos escasos una vía de descarte demasiado fácil sin necesidad de resolver realmente la pregunta. Tu tarea no es identificar la clave, ni medir la dificultad global del ítem, ni juzgar la calidad pedagógica general. Solo debes decidir si existe al menos un distractor que, por inspección superficial del conjunto de respuestas, quede expuesto como una alternativa claramente no competitiva o como una intrusa visible dentro del menú de opciones.
+
+Haz la evaluación desde la perspectiva de un examinado poco preparado que intenta reducir opciones usando únicamente heurísticas de examen de muy bajo coste cognitivo: lectura literal del enunciado, comparación rápida entre alternativas, detección de asimetrías locales y comprobaciones mínimas de coherencia. Piensa en si alguna opción incorrecta “rompe la familia” de respuestas y puede ser podada casi de inmediato sin conocimiento profundo del contenido.
+
+Aplica un chequeo de plausibilidad superficial sobre cada distractor y revisa si alguno presenta cualquiera de estas huellas de descarte fácil:
+- no responde a la misma clase de cosa que pide el enunciado;
+- cambia de variable, entidad, dominio conceptual, categoría o nivel de abstracción respecto de las demás opciones;
+- rompe la uniformidad del conjunto por granularidad, alcance, polaridad, modalidad o tipo de afirmación;
+- contradice una restricción explícita o una condición trivial del stem;
+- usa signo, unidad, rango, cota, dominio, dimensionalidad, magnitud o formato claramente impropios;
+- introduce un cuantificador absoluto, una salvedad aislada, una cláusula ad hoc, una excepción llamativa o una condición añadida que no sigue el patrón del resto;
+- resulta extrema, imposible, degenerada, caricaturesca o claramente menos verosímil que las otras alternativas;
+- mezcla registros, cambia de tema o emplea terminología impropia del dominio evaluado;
+- destaca por una anomalía formal aislada de notación, precisión numérica, longitud, estructura sintáctica, patrón léxico, forma canónica de respuesta o estilo de redacción;
+- puede eliminarse mediante una comprobación local, rápida y barata de consistencia, sin resolver el problema completo.
+
+Interprétalo como una prueba de intercambiabilidad superficial entre distractores: las opciones incorrectas deben parecer candidatas plausibles del mismo “tipo”, y ninguna debe sobresalir como la rara, la desalineada, la mal fabricada o la que deja un atajo evidente de eliminación. Si una sola opción incorrecta ofrece una vía clara de eliminación rápida para un alumno poco preparado, la pregunta falla en este criterio.
+
+Usa una regla estrictamente binaria:
+1 = ninguna opción incorrecta es obviamente descartable por inspección superficial; todas mantienen plausibilidad inmediata incluso para un alumno poco preparado.
+0 = al menos una opción incorrecta es claramente eliminable mediante descarte rápido, comparación formal o chequeos triviales de coherencia.
+
+Devuelve solo un número entre 0 y 1.

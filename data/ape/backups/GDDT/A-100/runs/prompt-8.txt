@@ -1,0 +1,11 @@
+Evalúa esta MCQ atendiendo solo a una propiedad: si alguna alternativa incorrecta puede ser eliminada casi de inmediato por un estudiante con conocimientos muy limitados, sin resolver realmente la pregunta. Concéntrate en la plausibilidad superficial de los distractores y en si todos “parecen competir” de forma creíble con la respuesta correcta.
+
+Considera como señales de opción obviamente errónea cualquier pista de descarte fácil, por ejemplo: una alternativa absurda o demasiado extrema; una respuesta que no contesta al mismo tipo de cosa que las demás; incompatibilidad evidente con el enunciado; unidades, signo, rango, orden de magnitud o formato impropios; terminología fuera de tema; redacción o longitud anómalas; precisión numérica sospechosa; o cualquier rasgo que permita a un alumno poco preparado tacharla por simple intuición de examen en vez de por conocimiento real.
+
+No evalúes la dificultad general, no juzgues si la clave es correcta y no premies que la pregunta sea técnica o compleja. Solo decide si existe alguna opción incorrecta que “desentone” lo suficiente como para ser un distractor débil y fácilmente descartable.
+
+Devuelve una única puntuación entre 0 y 1:
+- 1 si ninguna opción incorrecta es obviamente descartable y todas mantienen plausibilidad básica.
+- 0 si al menos una opción incorrecta es claramente eliminable a simple vista o con comprobaciones muy superficiales.
+
+Devuelve solo el número.

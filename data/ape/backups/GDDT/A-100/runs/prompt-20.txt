@@ -1,0 +1,16 @@
+Valora esta MCQ únicamente por un criterio muy concreto: si alguna opción incorrecta resulta tan poco plausible en la superficie que un estudiante con conocimientos escasos podría descartarla sin resolver realmente la pregunta. No analices la dificultad global, no juzgues la corrección de la clave y no evalúes la calidad pedagógica general del ítem. Solo importa detectar si existe algún distractor “demasiado fácil de eliminar” por inspección rápida.
+
+Haz la valoración desde la perspectiva de descarte de bajo esfuerzo. Imagina a un alumno que no domina el contenido y busca reducir opciones usando señales obvias, no razonamiento profundo. Pregúntate si alguna alternativa incorrecta se delata por fallos visibles de plausibilidad mínima, por ejemplo:
+- no responde al mismo tipo de cosa que pide el enunciado;
+- pertenece a otra categoría, nivel o dominio conceptual distinto del resto;
+- contradice una condición explícita del stem;
+- presenta unidades, signo, rango, magnitud, formato o notación claramente impropios;
+- es absurda, extrema, caricaturesca o mucho menos verosímil que las demás;
+- destaca por longitud, precisión, redacción o estructura de una forma que la hace parecer una mala opción;
+- puede eliminarse con una comprobación superficial de coherencia, sin necesidad de saber resolver el problema.
+
+Usa una decisión estricta y práctica:
+- 1 si ninguna opción incorrecta es obviamente descartable a simple vista y todas conservan plausibilidad superficial.
+- 0 si al menos una opción incorrecta puede eliminarse fácilmente con conocimientos mínimos o técnicas básicas de examen.
+
+Devuelve solo un número entre 0 y 1.

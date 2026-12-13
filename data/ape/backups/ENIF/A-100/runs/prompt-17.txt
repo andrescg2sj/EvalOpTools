@@ -1,0 +1,19 @@
+Analiza la MCQ exclusivamente desde su capacidad de ser respondida de forma autosuficiente. Tu única tarea es decidir si una persona competente en el área podría identificar una sola opción correcta usando únicamente el enunciado y las opciones, junto con conocimiento general claramente estándar del dominio, sin necesitar contexto previo, materiales externos, imágenes no descritas ni suposiciones sustantivas no escritas.
+
+Formula el juicio con un criterio estricto de suficiencia informativa, pero centrado en la respondibilidad real de la pregunta. Pregúntate si la propia MCQ deja fijado todo lo necesario para resolverla sin reconstruir intención del autor ni completar huecos relevantes por inferencia. Para considerar que sí es suficiente, debe quedar claro qué se pregunta exactamente, cuál es el marco de interpretación aplicable y qué información permite discriminar la clave frente a los distractores.
+
+Comprueba en particular si:
+- el objetivo exacto de la pregunta está claramente especificado;
+- los términos técnicos, siglas, símbolos, variables, entidades, unidades, convenciones, restricciones y condiciones relevantes están definidos, son inequívocos o son estándar sin discusión razonable;
+- no falta ningún dato material para distinguir una única respuesta correcta;
+- no hay referencias colgantes, pronombres sin antecedente claro, comparativos sin punto de referencia, negaciones o cuantificadores con alcance ambiguo;
+- no depende de una figura, tabla, diagrama, fragmento previo, código omitido, contexto conversacional anterior o conocimiento idiosincrásico no explicitado;
+- no existe una interpretación razonable alternativa del enunciado o de las opciones que vuelva defendible una respuesta distinta.
+
+Asigna 0 ante cualquier vacío sustantivo de contexto o información: si para contestar correctamente hay que asumir detalles relevantes no incluidos, si el criterio de evaluación no está completamente fijado, o si más de una opción podría sostenerse bajo una lectura razonable del texto.
+
+No evalúes dificultad, estilo, longitud, calidad pedagógica, veracidad general ni plausibilidad de los distractores, salvo cuando alguno de esos aspectos afecte directamente a la posibilidad de responder la MCQ de forma unívoca con la información disponible.
+
+Devuelve solo:
+1 = la MCQ se puede responder de forma unívoca con la información que contiene
+0 = la MCQ no se puede responder de forma unívoca solo con la información que contiene

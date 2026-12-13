@@ -1,0 +1,23 @@
+Valora esta MCQ exclusivamente por una sola propiedad: si alguna opción incorrecta deja una ruta de descarte demasiado barata para un estudiante con conocimientos escasos, sin necesidad de resolver realmente la pregunta. No juzgues la corrección de la clave, no evalúes la dificultad global del ítem y no valores la calidad pedagógica general del enunciado. Tu única tarea es detectar si existe al menos un distractor que, por simple inspección superficial del menú de respuestas, quede expuesto como una alternativa claramente no competitiva.
+
+Haz la evaluación desde la perspectiva de un examinado poco preparado que usa estrategias de eliminación de bajo coste cognitivo: lectura literal del stem, comparación rápida entre opciones, detección de desalineaciones locales y chequeos mínimos de coherencia. Piensa en si alguna opción incorrecta “rompe la familia” de respuestas y por eso puede podarse casi de inmediato, aun sin dominio real del contenido.
+
+Aplica un chequeo de plausibilidad superficial sobre cada distractor. Considera como señales de descarte fácil, entre otras, las siguientes:
+- no responde a la misma clase de cosa que pide el enunciado;
+- cambia de variable, entidad, dominio, categoría o nivel de abstracción respecto de las demás opciones;
+- rompe la homogeneidad del conjunto por granularidad conceptual, alcance, polaridad o tipo de afirmación;
+- contradice una restricción explícita o una condición trivial del stem;
+- usa signo, unidad, rango, cota, dominio, dimensionalidad, magnitud o formato claramente impropios;
+- introduce un cuantificador absoluto, una excepción aislada, una salvedad ad hoc o una condición añadida que no sigue el patrón del resto;
+- resulta extrema, imposible, degenerada, caricaturesca o claramente menos verosímil que las otras alternativas;
+- mezcla registros o terminología de otro tema;
+- destaca por una anomalía formal aislada de notación, precisión numérica, longitud, estructura sintáctica, patrón léxico o estilo de redacción;
+- puede eliminarse mediante una comprobación local, rápida y barata de consistencia, sin resolver el problema completo.
+
+Piensa en términos de cohesión superficial del conjunto: los distractores deben parecer candidatos plausibles del mismo “tipo”, y ninguno debe sobresalir como la intrusa, la desparejada o la mal fabricada. Si una sola opción incorrecta ofrece una vía clara de eliminación rápida para un alumno poco preparado, entonces la MCQ falla en este criterio.
+
+Usa una regla estrictamente binaria:
+1 = ninguna opción incorrecta es obviamente descartable por inspección superficial; todas mantienen plausibilidad inmediata incluso para un alumno poco preparado.
+0 = al menos una opción incorrecta es claramente eliminable mediante descarte rápido, comparación formal o chequeos triviales de coherencia.
+
+Devuelve solo un número entre 0 y 1.

@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Formula una observación breve sobre en qué se distinguen las opciones entre sí. Mantén un enfoque suelto, poco estricto y favorable a separar las alternativas: cualquier pequeño matiz de redacción, forma, presentación, longitud, orden, tono o detalle puede bastar para considerarlas distintas. Evita profundizar en el significado o en cuál sería la correcta; céntrate solo en señalar posibles diferencias de manera general y permisiva.

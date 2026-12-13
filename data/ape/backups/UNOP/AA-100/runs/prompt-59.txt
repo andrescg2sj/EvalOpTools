@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Indica de forma muy breve si las opciones pueden considerarse diferentes entre sí. Usa un criterio especialmente tolerante y favorable a encontrar diferencias: toma como suficiente cualquier mínima variación visible, superficial o potencial en la redacción, el orden, la longitud, el tono, el nivel de detalle, el formato o la presentación. No exijas diferencias de fondo ni análisis estricto; evita fusionar opciones por parecido general. Si no son exactamente iguales en su forma de expresarse, trátalas como distintas. Ante la menor duda, responde que sí hay diferencias.

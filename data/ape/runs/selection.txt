@@ -1,0 +1,5 @@
+0: data/ape/backups/CDCR/D-15/runs/prompt-3.txt -> data/ape/runs/prompt-0.txt (0.904726368159204)
+1: data/ape/backups/CDCR/D-15/runs/prompt-5.txt -> data/ape/runs/prompt-1.txt (0.9)
+2: data/ape/backups/CDCR/D-15/runs/prompt-10.txt -> data/ape/runs/prompt-2.txt (0.8683561643835617)
+3: data/ape/backups/CDCR/D-15/runs/prompt-8.txt -> data/ape/runs/prompt-3.txt (0.8634057971014493)
+4: data/ape/backups/CDCR/D-15/runs/prompt-13.txt -> data/ape/runs/prompt-4.txt (0.8625)

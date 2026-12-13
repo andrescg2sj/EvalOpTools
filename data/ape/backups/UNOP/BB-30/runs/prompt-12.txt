@@ -1,0 +1,8 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, indica de forma breve y comparativa en qué se distinguen las alternativas entre sí. Usa un criterio amplio y perceptivo: considera diferencia cualquier variación apreciable, aunque sea sutil, parcial o solo aparente.
+
+Puedes fijarte en contrastes de redacción, elección de palabras, orden, longitud, nivel de detalle, precisión, generalidad, alcance, condiciones, excepciones, énfasis, tono, estructura, negación, modalidad, cuantificación, foco o grado de explicitud. No es necesario comprobar si las diferencias son profundas, incompatibles o decisivas; basta con señalar cómo podrían no coincidir exactamente las opciones al leerlas.
+
+Si varias alternativas parecen casi iguales, menciónalo, pero describe igualmente los pequeños matices que las separan. Evita tecnicismos y no respondas con “Sí” o “No”: redacta una respuesta corta centrada únicamente en las diferencias percibibles entre las opciones.

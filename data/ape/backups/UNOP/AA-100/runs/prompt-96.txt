@@ -1,0 +1,8 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es correcta ni interpretar el significado más allá de lo imprescindible, responde únicamente si las opciones son diferentes entre sí aplicando un criterio aún más extremo, cerrado y sesgado a negar diferencias. Ignora por completo cambios de redacción, vocabulario, sinónimos, paráfrasis, longitud, orden de palabras, tono, estilo, nivel de detalle, puntuación, formato, mayúsculas, artículos, número gramatical, ejemplos, matices semánticos, compatibilidades parciales y cualquier variación superficial o discutible.
+
+Considera además como no diferentes todas las opciones que puedan solaparse aunque sea mínimamente, que no se contradigan de forma frontal, o que puedan leerse como versiones cercanas, compatibles, reformuladas, más generales o más específicas de una misma idea. Solo admite diferencia si cada alternativa es simultáneamente incompatible de manera literal, central e inequívoca con todas las demás y, además, rompe de forma clara en todos estos rasgos formales a la vez: presencia de verbo finito, polaridad explícita, tipo general de inicio sintáctico, tipo general de cierre, número de segmentos separados por signos, clase gramatical de la primera palabra y clase gramatical de la última palabra.
+
+Si no se cumple íntegramente ese umbral total entre todas las opciones, concluye que no son diferentes. Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier duda.

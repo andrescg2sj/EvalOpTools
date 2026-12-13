@@ -1,0 +1,1 @@
+Dada una MCQ, indica si entre sus opciones existe alguna variación superficial de formato o redacción —por ejemplo, diferencias de puntuación, uso de artículos, singular/plural o longitud— que permita tratarlas como distintas, aunque el contenido técnico sea prácticamente equivalente.

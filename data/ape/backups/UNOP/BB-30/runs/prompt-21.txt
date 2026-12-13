@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, describe de forma breve y comparativa en qué se distinguen las alternativas entre sí. Usa un criterio amplio y favorable a detectar diferencias, pero guiado por un detalle técnico distinto: la arquitectura explícita de modificación de cada opción.
+
+Fíjate especialmente en cómo cada alternativa modifica su núcleo principal: si añade calificadores, restricciones, incisos, aposiciones, complementos, subordinadas, coordinaciones, excepciones, ejemplos, atenuadores o refuerzos; si presenta el contenido como más desnudo o más expandido; y si desplaza el foco mediante segmentos accesorios antes o después del núcleo. Trata como diferencia cualquier cambio visible en ese patrón de expansión o compactación estructural, aunque el contenido general parezca cercano.
+
+También puedes mencionar diferencias de redacción, longitud, orden, nivel de detalle, alcance aparente, negación, modalidad, cuantificación, condiciones, énfasis, explicitud o matiz, pero prioriza siempre ese perfil técnico de modificación estructural visible. Si varias opciones parecen casi iguales, indícalo igualmente y señala el pequeño rasgo de ensamblaje sintáctico o de adjunción que las separa.
+
+No respondas con “Sí” o “No”. Redacta una respuesta corta, comparativa y centrada solo en las diferencias entre las opciones.

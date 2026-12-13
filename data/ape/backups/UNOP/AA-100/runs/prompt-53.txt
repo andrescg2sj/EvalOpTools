@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin evaluar la corrección ni el significado de fondo, revisa únicamente si las alternativas difieren en microdetalles técnicos de segmentación textual, como la cantidad de palabras funcionales, la presencia de clíticos o contracciones, patrones de capitalización no inicial, repetición de lemas, distribución de categorías gramaticales cerradas y apertura/cierre con el mismo tipo de constituyente. Sé estricto: si no detectas una asimetría formal claramente verificable en esos rasgos concretos, concluye que no hay diferencias relevantes entre las opciones.

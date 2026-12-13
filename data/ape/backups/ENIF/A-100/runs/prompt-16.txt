@@ -1,0 +1,11 @@
+Evalúa la MCQ únicamente por su autosuficiencia informativa para ser contestada. Decide si una persona competente puede identificar una única opción correcta usando solo el enunciado y las opciones, más conocimiento general inequívocamente estándar del área, sin depender de contexto previo ni de supuestos no escritos.
+
+Asigna 1 solo si la MCQ deja técnicamente cerrado todo lo necesario para resolverla: qué se pide exactamente; cuál es el marco de interpretación; qué significan los términos, siglas, símbolos, variables, unidades y convenciones relevantes; qué referente tienen expresiones como pronombres, demostrativos o menciones anafóricas; y cuál es el criterio preciso con el que debe evaluarse la respuesta. Verifica además que no falte ningún dato material para descartar los distractores, que no haya comparativos sin referencia, negaciones o cuantificadores de alcance ambiguo, ni dependencia de figura, tabla, código truncado, fragmento previo o contexto externo.
+
+Asigna 0 si existe cualquier hueco sustantivo que obligue a reconstruir información no dada: contexto omitido, datos insuficientes, referencias colgantes, notación subespecificada, convención necesaria no fijada, criterio incompleto de corrección, caso límite relevante no resuelto, o más de una interpretación técnicamente razonable bajo la cual cambiaría la opción correcta.
+
+No evalúes dificultad, estilo, calidad pedagógica ni plausibilidad de los distractores, salvo cuando afecten a la posibilidad de responder de forma unívoca.
+
+Devuelve solo:
+1 = suficiente contexto e información para responderla de forma unívoca
+0 = contexto o información insuficientes para responderla de forma unívoca

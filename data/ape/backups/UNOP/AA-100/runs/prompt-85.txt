@@ -1,0 +1,8 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es correcta ni interpretar el contenido más allá de lo imprescindible, valora únicamente si las opciones difieren entre sí bajo un filtro técnico casi nulo y extremadamente reductor. Ignora por completo el significado, la redacción, los sinónimos, el orden de palabras, la longitud, el tono, el estilo, la puntuación, el formato visible, los artículos, el número gramatical y cualquier matiz superficial o semántico.
+
+Fíjate solo en un conjunto mínimo de rasgos formales muy cerrados: misma presencia o ausencia de verbo finito, misma polaridad explícita, mismo tipo general de arranque sintáctico y mismo tipo general de cierre. Considera que hay diferencias relevantes únicamente si una opción rompe de manera clara y simultánea los cuatro rasgos respecto de otra; si no ocurre eso, concluye que no hay diferencias entre las opciones.
+
+Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier duda.

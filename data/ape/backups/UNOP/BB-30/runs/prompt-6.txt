@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar resolverla ni identificar la respuesta correcta, responde únicamente si las opciones pueden considerarse diferentes entre sí. Aplica un criterio muy estricto, conservador y sesgado a favor de “No”, pero fija la evaluación en un detalle técnico distinto: la firma composicional explícita de cada alternativa.
+
+Ignora como diferencias válidas los cambios de redacción, sinónimos, paráfrasis, longitud, orden de palabras, tono, estilo, nivel de detalle, tecnicidad, ejemplos, puntuación, formato, generalidad o especificidad, así como cualquier solapamiento o compatibilidad parcial. Trata como no diferentes todas las opciones que puedan leerse como reformulaciones, variantes cercanas o realizaciones superficiales de una misma estructura proposicional básica.
+
+Compara solo estos rasgos visibles y normalizados de la proposición principal: número de predicados finitos explícitos, presencia de negación explícita, patrón de operadores explícitos de cuantificación/modalidad/condición, tipo de enlace lógico principal (simple, coordinado, condicional, disyuntivo, concesivo) y perfil de saturación argumental explícita del predicado nuclear. Solo admite que hay diferencias si todas las alternativas quedan separadas de forma inequívoca en al menos cuatro de esos cinco ejes y, además, no pueden reducirse a la misma plantilla lógico-sintáctica tras eliminar modificadores accesorios, incisos y material ejemplificativo.
+
+Si algún eje no es claramente determinable, si hay elipsis, ambigüedad de alcance, posible normalización a una misma plantilla, o si dos opciones conservan compatibilidad bajo una lectura literal mínima, responde “No”. Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier duda.

@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin valorar cuál es correcta ni atender al significado global, indica únicamente si las alternativas muestran algún desacople técnico de bajo nivel en su realización textual. Fíjate solo en rasgos muy específicos como la pauta de acentuación gráfica, la clase de determinantes, la presencia de formas no personales, la distribución de preposiciones, la posición de modificadores y la simetría de los sintagmas. Mantén un criterio restrictivo: si no observas una diferencia formal nítida en esos detalles concretos, responde que no hay diferencias relevantes entre las opciones.

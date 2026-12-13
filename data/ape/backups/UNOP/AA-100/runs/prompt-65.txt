@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es la correcta ni interpretar el contenido salvo lo imprescindible, compara las opciones solo desde un filtro técnico extremadamente estrecho: verifica si todas conservan exactamente el mismo esqueleto formal medido por número de segmentos separados por comas o paréntesis, misma presencia/ausencia de cifras, mismas clases de signos, mismo tipo de inicio y mismo tipo de cierre léxico. Ignora por completo diferencias de significado, sinónimos, longitud total, estilo, tono, orden interno y cualquier variación que no altere simultáneamente al menos dos de esos rasgos técnicos. Si no encuentras una ruptura formal múltiple, clara y comprobable en ese patrón, responde que no hay diferencias relevantes entre las opciones.

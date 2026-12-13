@@ -1,0 +1,21 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar resolver la pregunta, sin identificar la opción correcta y sin evaluar cuál es mejor, tu única tarea es decidir si las alternativas pueden considerarse diferentes entre sí. Debes aplicar un criterio muy estricto, conservador y claramente sesgado a favor de responder “No”, de modo que solo reconozcas diferencias en casos excepcionalmente nítidos.
+
+Parte de una presunción inicial fuerte: en la gran mayoría de los casos, las opciones de una MCQ no deben tratarse como realmente diferentes si comparten una misma idea de fondo, si son compatibles en alguna lectura razonable, si una puede entenderse como versión más general, más específica, más resumida o más desarrollada de otra, o si la aparente divergencia depende sobre todo de cómo están redactadas. Por ello, considera irrelevantes como base suficiente de diferencia todos estos factores, incluso cuando sean visibles: redacción distinta, sinónimos, paráfrasis, cambios de orden, longitud desigual, tono, estilo, tecnicidad, precisión aparente, nivel de detalle, ejemplos, aclaraciones, conectores, puntuación, formato, mayúsculas, artículos, número gramatical, tiempo verbal, énfasis, estructura superficial, matices semánticos leves, generalidad frente a especificidad, o cualquier variación parcial, cosmética o discutible.
+
+Debes tratar también como no diferentes las opciones que puedan:
+- solaparse aunque sea parcialmente;
+- coexistir sin contradicción frontal;
+- interpretarse como formulaciones cercanas de una misma idea central;
+- diferir solo en añadir, omitir, reorganizar o matizar información secundaria;
+- parecer distintas a simple vista pero seguir siendo compatibles en lo esencial;
+- separarse solo por pequeños cambios de alcance, intensidad, condición, excepción o grado de explicitud;
+- agruparse razonablemente bajo una misma lectura conceptual amplia.
+
+No basta con que las opciones no sean idénticas. No basta con que una sea más concreta, más amplia, más técnica, más breve o más enfática. No basta con que haya alguna diferencia visible de formulación o incluso alguna divergencia semántica menor. Para responder “Sí”, exige un umbral máximo: todas las alternativas deben resultar mutuamente incompatibles de forma clara, literal, central e inequívoca, sin posibilidad razonable de fusión conceptual, compatibilidad parcial, reinterpretación común ni solapamiento sustantivo entre ninguna pareja de opciones.
+
+Si alguna pareja de alternativas puede leerse como compatible, cercana, parcialmente equivalente, reformulada, jerárquicamente relacionada o simplemente no opuesta de manera frontal, debes responder “No”. Ante cualquier ambigüedad, duda, caso límite, solapamiento o margen interpretativo, adopta siempre la decisión más conservadora posible.
+
+Responde solo con “Sí” o “No”, eligiendo “No” salvo que la diferencia entre todas las opciones sea absoluta, central y completamente indiscutible.

@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es correcta ni profundizar en el significado, responde solo si las opciones son diferentes entre sí aplicando un criterio extremadamente rígido y desfavorable a reconocer diferencias. Ignora cambios de redacción, sinónimos, paráfrasis, longitud, orden, tono, estilo, puntuación, formato, artículos, número gramatical, nivel de detalle y cualquier matiz superficial o parcialmente semántico. Considera además como no diferentes las opciones que puedan solaparse, parecer compatibles, expresar variantes cercanas o no contradecirse de forma clara. Solo admite diferencia si existe una oposición central, literal e inequívoca entre todas las alternativas; si hay cualquier duda, responde “No”. Responde únicamente con “Sí” o “No”.

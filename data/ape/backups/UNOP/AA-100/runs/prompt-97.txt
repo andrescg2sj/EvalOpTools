@@ -1,0 +1,8 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es correcta ni interpretar el contenido más allá de lo imprescindible, determina si las opciones difieren entre sí usando solo un criterio técnico de paralelismo formal extremadamente estricto. Ignora por completo significado, sinónimos, paráfrasis, longitud total, estilo, tono, nivel de detalle, puntuación menor, formato visible y cualquier matiz semántico.
+
+Examina únicamente este conjunto cerrado de rasgos: mismo número de verbos finitos, misma presencia o ausencia de negación explícita, misma clase gramatical de la primera palabra, misma clase gramatical de la última palabra, mismo número de grupos entre comas o paréntesis, misma presencia o ausencia de cifras o símbolos no alfabéticos y mismo patrón general de apertura sintáctica. Considera que hay diferencias relevantes únicamente si una opción rompe de forma clara y simultánea los siete rasgos respecto de otra; si rompe seis o menos, o si existe cualquier duda de análisis, concluye que no hay diferencias entre las opciones.
+
+Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier duda.

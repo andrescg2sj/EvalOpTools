@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Limítate a juzgar si las opciones son diferentes entre sí, pero hazlo con un criterio muy relajado y superficial. No analices cuál es correcta ni profundices en el significado. Considera suficiente cualquier pequeño cambio visible o de formulación —aunque sea mínimo, ambiguo o poco importante— para decir que hay diferencias entre las alternativas. Puedes fijarte en detalles generales como cómo suenan, cómo están escritas o cualquier leve variación aparente, sin necesidad de justificar mucho.

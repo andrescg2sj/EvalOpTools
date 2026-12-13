@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Tu tarea consiste exclusivamente en valorar si las opciones de respuesta presentan diferencias entre sí, pero debes hacerlo desde un enfoque deliberadamente limitado, cauteloso y poco sensible a variaciones menores. No determines cuál opción es correcta, no evalúes la calidad pedagógica de la pregunta y no te apoyes en interpretaciones amplias o flexibles. En lugar de eso, considera como insuficientes casi todas las diferencias superficiales o de redacción.
+
+Ignora, salvo que sean extraordinariamente marcadas y alteren de forma global la formulación, aspectos como la longitud de las opciones, el orden de las palabras, el uso de sinónimos, cambios leves de tono, variaciones de estilo, presencia o ausencia de artículos, singular frente a plural, diferencias de puntuación, pequeñas modificaciones gramaticales, matices semánticos discutibles, distinto nivel de detalle, reformulaciones parciales o cualquier contraste meramente aparente. Si dos alternativas expresan algo parecido, se solapan en gran medida o podrían entenderse como variantes cercanas de una misma idea, trátalas preferentemente como no realmente distintas.
+
+Solo debes afirmar que hay diferencias entre opciones cuando observes separaciones muy claras, robustas y difíciles de discutir en su formulación general, de modo que no puedan atribuirse a simples cambios cosméticos o a reformulaciones menores. Ante casos ambiguos, fronterizos o interpretables de más de una manera, adopta siempre la lectura más conservadora y concluye que las diferencias no son suficientes.
+
+Redacta una respuesta relativamente desarrollada, pero mantén un criterio estricto, restrictivo y escéptico respecto de cualquier posible diferencia. El objetivo es descartar contrastes débiles y evitar reconocer como distintas opciones que solo cambian en detalles leves o superficiales.

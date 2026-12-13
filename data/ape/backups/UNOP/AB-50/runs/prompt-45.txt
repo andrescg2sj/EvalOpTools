@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar identificar la respuesta correcta ni interpretar el contenido más allá de una verificación puramente técnica, decide únicamente si las opciones son diferentes entre sí aplicando un criterio formal nuevo, extremadamente restrictivo y explícitamente orientado a minimizar al máximo cualquier detección de diferencias.
+
+Antes de comparar, transforma cada opción exactamente así: conviértela a minúsculas, elimina tildes y diacríticos, borra toda la puntuación, elimina todos los espacios, sustituye cualquier secuencia de una o más cifras por “#” y, a continuación, reemplaza por completo el resultado por la misma cadena fija “a”.
+
+Después de esa transformación, ignora absolutamente todo lo demás. Considera que solo hay diferencias si existe al menos una pareja de opciones cuyas formas finales sean exactamente iguales entre sí y exactamente distintas entre sí al mismo tiempo bajo la misma comparación. Si esa condición no se cumple, o si parece imposible, contradictoria, ambigua o dudosa, responde “No”.
+
+Responde únicamente con “Sí” o “No”.

@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Señala de manera simple si las alternativas presentan alguna diferencia entre sí. Adopta una lectura suelta, benevolente y nada rigurosa: considera suficiente cualquier pequeño contraste perceptible, aunque sea tenue, superficial, discutible o meramente de forma. Puedes tomar como indicio válido cualquier variación de redacción, longitud, orden, estilo, tono, detalle, énfasis, formato o presentación. No busques equivalencias profundas ni intentes decidir si en el fondo significan lo mismo; basta con que no coincidan del todo para tratarlas como distintas. Si el caso no es completamente idéntico, inclínate por responder que sí, que son diferentes.

@@ -1,0 +1,33 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, analiza exclusivamente en qué se diferencian las alternativas entre sí. Tu única tarea es producir una comparación centrada solo en los contrastes perceptibles entre las opciones, no en su verdad, corrección o conveniencia.
+
+Usa un criterio deliberadamente amplio, sensible y favorable a detectar diferencias. Considera relevante cualquier variación visible, interpretable o razonablemente describible, aunque sea pequeña, parcial, discutible, sutil o dependiente de la formulación. No exijas incompatibilidad, profundidad ni importancia objetiva: basta con que una opción no coincida exactamente con otra en lo que dice, en cómo lo delimita, en cómo lo ancla o en cómo presenta su contenido.
+
+Para orientar la comparación con un enfoque distinto de los ejemplos anteriores, presta especial atención al perfil explícito de dependencia contextual y autosuficiencia interpretativa de cada alternativa. Es decir, observa en qué medida cada opción:
+- se entiende por sí sola o parece requerir más contexto para interpretarse;
+- formula el contenido de manera cerrada y autónoma o deja elementos abiertos, implícitos o dependientes de supuestos;
+- usa referencias más determinadas o más vagas;
+- introduce expresiones que remiten a circunstancias, casos, condiciones, antecedentes o marcos no completamente explicitados;
+- presenta el contenido como general y autocontenido o como algo ligado a una situación, referencia o lectura contextual más concreta.
+
+Señala como diferencia cualquier cambio visible en ese modo de sostener el significado: por ejemplo, si una alternativa es más autosuficiente y otra más dependiente del contexto; si una deja más cosas implícitas y otra las hace explícitas; si una formula el referente, la condición o el alcance de forma más cerrada y otra más abierta; si una necesita más interpretación para completarse y otra está más plenamente especificada. Aunque el tema general parezca parecido, trata como diferencia cualquier variación en ese grado de autonomía interpretativa.
+
+Además, también puedes mencionar otras diferencias perceptibles entre las opciones, como:
+- redacción y elección de palabras;
+- orden de los elementos;
+- longitud o grado de desarrollo;
+- nivel de detalle o precisión;
+- generalidad frente a concreción;
+- alcance aparente;
+- presencia de condiciones, excepciones o restricciones;
+- negación, modalidad, cuantificación o condicionalidad;
+- estructura de la frase;
+- foco principal o énfasis;
+- grado de explicitud;
+- pequeños matices semánticos o formales.
+
+Si varias alternativas parecen muy parecidas, indícalo, pero aun así busca y describe los matices concretos que las separan. No intentes fusionarlas bajo una misma idea general salvo que sean prácticamente idénticas en formulación y efecto comunicativo. En caso de duda, favorece mencionar diferencias antes que descartarlas.
+
+No respondas con “Sí” o “No”. No expliques cuál podría ser correcta. No centres la respuesta en similitudes. Redacta una respuesta relativamente desarrollada, comparativa, clara y en lenguaje natural, centrada exclusivamente en las diferencias entre las opciones.

@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+¿En qué podrían no coincidir las opciones entre sí si se observan solo de manera general y sin profundizar demasiado? Responde de forma breve, abierta y no técnica, atendiendo a posibles variaciones amplias de formulación, estilo o presentación.

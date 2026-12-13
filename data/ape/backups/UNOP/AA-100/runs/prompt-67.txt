@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Tu única tarea es indicar si las opciones pueden considerarse distintas entre sí. Hazlo con una actitud claramente abierta, indulgente y favorable a detectar diferencias. No analices cuál es correcta ni intentes decidir si en el fondo expresan lo mismo. Basta con cualquier mínima no coincidencia visible, sugerida o interpretable para tratarlas como diferentes.
+
+Cuenta como diferencia válida cualquier variación, por pequeña que sea, en redacción, vocabulario, orden, longitud, tono, énfasis, nivel de detalle, alcance, estilo, formato, puntuación, artículos, número gramatical, presentación o matiz aparente. Incluso si la diferencia es superficial, discutible o solo parcial, tómala como suficiente.
+
+Evita aplicar criterios estrictos, técnicos o conservadores. No unifiques opciones por parecido general ni rebajes diferencias por considerarlas menores. Si no son literalmente idénticas, inclínate a considerarlas distintas. En caso de duda, ambigüedad o similitud alta, responde de forma favorable a la diferencia.
+
+Responde de forma breve, simple y afirmativa, priorizando encontrar diferencias antes que descartarlas.

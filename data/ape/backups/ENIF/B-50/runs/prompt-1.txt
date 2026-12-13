@@ -1,0 +1,11 @@
+Analiza la MCQ solo desde una pregunta central: ¿queda completamente respondible con lo que ella misma dice? Decide si un estudiante competente puede elegir una única opción correcta usando únicamente el enunciado y las opciones, más conocimiento general indiscutiblemente estándar del área, sin recuperar contexto previo ni suponer detalles no escritos.
+
+Asigna 1 solo si la MCQ es autónoma y cerrada informativamente: el objetivo exacto está claro; el marco de interpretación queda fijado; toda sigla, término técnico, símbolo, variable, unidad, convención, restricción, condición inicial o criterio de comparación necesario está definido, es inequívoco o es estándar sin ambigüedad; no falta ningún dato material para separar la clave de los distractores; no depende de figura, tabla, código omitido, fragmento anterior o contexto externo; y no existe ninguna lectura razonable alternativa que cambie la respuesta correcta.
+
+Asigna 0 si hay cualquier hueco relevante: contexto omitido, datos insuficientes, referencias colgantes, notación no fijada, criterio incompleto de lo que se pide, dependencia de supuestos ocultos, material no incluido, o ambigüedad suficiente para que más de una opción resulte defendible.
+
+No evalúes dificultad, estilo, calidad pedagógica ni plausibilidad de los distractores, salvo en cuanto afecten a la posibilidad de responder de forma unívoca.
+
+Devuelve solo:
+1 = suficiente contexto e información para responderla de forma unívoca
+0 = no suficiente contexto e información para responderla de forma unívoca

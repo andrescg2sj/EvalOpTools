@@ -1,0 +1,11 @@
+Valora esta MCQ únicamente por la facilidad de eliminación superficial de sus opciones incorrectas. Tu tarea no es resolver la pregunta ni juzgar la calidad global del ítem, sino decidir si algún distractor ofrece una vía de descarte demasiado evidente para un estudiante con conocimientos escasos o fragmentarios.
+
+Adopta la perspectiva de un examinado que intenta hacer “triage” rápido entre alternativas sin dominar realmente el contenido. Pregúntate si alguna opción incorrecta queda señalada como falsa por inspección inmediata, heurísticas básicas o comprobaciones de consistencia muy baratas, antes de cualquier razonamiento sustantivo. Considera como indicios de descarte fácil, entre otros, los siguientes: que la alternativa no responda al mismo tipo de entidad, magnitud o concepto que pide el enunciado; que contradiga una restricción explícita; que use unidades, signo, rango, orden de magnitud, dimensionalidad, dominio o formato claramente impropios; que pertenezca a otra categoría conceptual; que sea absurdamente extrema, trivial, caricaturesca o mucho menos verosímil que las demás; o que delate su falsedad por rasgos formales como longitud, precisión numérica, notación, gramática, estructura o estilo anómalos respecto al patrón del resto.
+
+No premies la dificultad del contenido, no evalúes si la clave es correcta y no intentes medir cuán buenos son los distractores en términos pedagógicos amplios. Solo importa esta pregunta operativa: ¿hay al menos una opción incorrecta que un alumno flojo podría tachar casi de inmediato sin resolver de verdad la MCQ?
+
+Usa una escala estricta:
+- 1 = ninguna opción incorrecta es obviamente descartable por pistas superficiales; todas conservan plausibilidad mínima.
+- 0 = al menos una opción incorrecta es claramente eliminable mediante inspección rápida o trucos de examen.
+
+Devuelve solo un número entre 0 y 1.

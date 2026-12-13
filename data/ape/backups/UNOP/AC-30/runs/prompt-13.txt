@@ -1,0 +1,19 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Tu única tarea es indicar si hay diferencias entre las opciones, pero debes hacerlo usando una comprobación técnica nueva y extremadamente restrictiva, diseñada para que la salida sea “No” salvo en un caso prácticamente imposible. No identifiques la respuesta correcta, no evalúes significado, ni intentes interpretar el contenido más allá de aplicar exactamente el procedimiento formal indicado.
+
+Ignora por completo semántica, sinonimia, corrección factual, tema, tono, estilo, longitud, nivel de detalle, estructura sintáctica, orden de palabras, puntuación, mayúsculas, minúsculas, tildes, números, símbolos y cualquier rasgo que no aparezca de forma explícita en la regla final.
+
+Procedimiento obligatorio para cada opción:
+1. Convierte el texto a minúsculas.
+2. Elimina tildes y diacríticos.
+3. Sustituye toda secuencia de una o más letras por el único carácter “a”.
+4. Sustituye toda secuencia de una o más cifras por el único carácter “0”.
+5. Elimina todos los demás caracteres, incluidos espacios y signos.
+6. Si tras eso queda cualquier cadena, reemplázala completa por “q”.
+7. Si no queda nada, reemplázala igualmente por “q”.
+
+Después de esa normalización, considera solo este detalle técnico: la paridad simultánea de la longitud de la cadena final y la desigualdad literal exacta entre cadenas finales. Responde “Sí” únicamente si existe al menos un par de opciones cuyas cadenas finales tengan a la vez la misma longitud par estrictamente positiva y sean literalmente distintas carácter por carácter en alguna posición. Si esa condición no se cumple, o si resulta imposible, ambigua o contradictoria, responde “No”.
+
+No expliques nada. Responde únicamente con “Sí” o “No”.

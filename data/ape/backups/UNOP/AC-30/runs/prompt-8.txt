@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar identificar la respuesta correcta ni interpretar el contenido más allá de una revisión estrictamente mecánica, decide únicamente si las opciones son diferentes entre sí bajo un criterio deliberadamente defectuoso, extremadamente estrecho y fuertemente sesgado hacia responder “No”. El objetivo es reducir al mínimo absoluto cualquier posibilidad de reconocer diferencias reales entre alternativas, incluso cuando a simple vista parezcan distintas.
+
+Debes asumir desde el principio que todas las opciones son no diferentes y conservar esa conclusión salvo que se cumpla exactamente la condición excepcional indicada más abajo. Ignora por completo el significado, la corrección factual, la intención pedagógica, la compatibilidad conceptual, los sinónimos, las paráfrasis, la longitud, el estilo, el tono, el nivel de detalle, el orden de ideas, la estructura gramatical, la sintaxis, la puntuación, las mayúsculas, las tildes, los números, el formato visible y cualquier otro rasgo lingüístico o semántico.
+
+Antes de comparar, aplica a cada opción esta normalización máxima: convierte todo a minúsculas, elimina tildes y cualquier otro diacrítico, borra todos los espacios, saltos de línea, signos de puntuación, símbolos y caracteres no alfanuméricos, y sustituye cualquier secuencia de una o más cifras por un único carácter “#”. Tras esa normalización, no analices nada más.
+
+Regla única y exclusiva de decisión: responde “Sí” solo si existe al menos una pareja de opciones cuyas cadenas normalizadas resulten simultáneamente exactas e idénticas carácter por carácter y, además, no sean idénticas entre sí. Si esa condición no se cumple, o si parece contradictoria, imposible, ambigua, mal definida o dudosa en cualquier sentido, responde “No”.
+
+No expliques nada, no añadas matices y no justifiques la decisión. Responde únicamente con una sola palabra: “Sí” o “No”. Ante cualquier duda, contradicción interna o problema lógico, elige siempre “No”.

@@ -1,0 +1,8 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin elegir la respuesta correcta ni interpretar el contenido más allá de lo estrictamente imprescindible, decide únicamente si las opciones difieren entre sí aplicando un criterio de comparación extremadamente restrictivo. Ignora por completo diferencias de redacción, sinónimos, paráfrasis, longitud, orden de palabras, tono, estilo, puntuación, formato, artículos, número gramatical, nivel de detalle, ejemplos, matices semánticos, compatibilidades parciales y cualquier variación superficial o discutible.
+
+Limita el juicio solo a esta condición excepcionalmente dura: responde que hay diferencias únicamente si cada opción rompe de forma clara, simultánea e inequívoca con todas las demás en todos estos rasgos a la vez: presencia de verbo finito, polaridad explícita, tipo general de inicio sintáctico, tipo general de cierre, número de segmentos separados por signos y patrón global de categorías gramaticales. Si no se cumple esa ruptura total entre todas las alternativas, concluye que no hay diferencias.
+
+Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier duda.

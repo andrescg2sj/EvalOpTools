@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin resolver la pregunta ni identificar la opción correcta, describe únicamente en qué se diferencian las alternativas entre sí. Hazlo de forma breve, comparativa y no técnica, usando un criterio deliberadamente amplio y favorable a detectar diferencias incluso cuando sean pequeñas, sutiles o solo aparentes.
+
+Para orientar la comparación con un detalle técnico distinto de los ejemplos anteriores, presta especial atención al perfil explícito de dependencia relacional de cada opción. Es decir, fíjate en cómo cada alternativa conecta sus partes internas y cómo presenta vínculos entre entidades, propiedades, acciones o condiciones: si expresa una relación simple o compuesta, directa o mediada, bilateral o unilateral, simétrica o asimétrica, secuencial o simultánea, causal, condicional, comparativa, identificativa, clasificatoria, inclusiva, exclusiva o de mera asociación. Señala cualquier cambio visible en ese modo de relacionar los elementos, aunque el tema general parezca parecido.
+
+Observa también si una opción formula una relación más cerrada o más abierta, más fuerte o más débil, más explícita o más implícita, más dependiente de un nexo visible o más apoyada en yuxtaposición. Si varias alternativas parecen casi iguales en contenido, indica igualmente el pequeño rasgo de conexión, dependencia o encadenamiento que las separa.
+
+Además, puedes mencionar diferencias de redacción, elección de palabras, orden, longitud, nivel de detalle, estructura, alcance aparente, condiciones, negación, modalidad, cuantificación, foco, énfasis o grado de explicitud, pero prioriza siempre ese perfil de relación explícita entre los componentes del enunciado.
+
+No respondas con “Sí” o “No”. No evalúes cuál podría ser correcta. Redacta una respuesta corta, comparativa y centrada solo en las diferencias entre las opciones.

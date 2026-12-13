@@ -1,0 +1,12 @@
+Valora esta MCQ solo por una propiedad: si algún distractor incorrecto puede ser “señalado por exclusión” por un estudiante con conocimientos escasos antes de resolver realmente la pregunta. Examina únicamente la plausibilidad superficial de las opciones incorrectas como conjunto y detecta si alguna rompe la compatibilidad local esperable con el enunciado y con las demás alternativas.
+
+Haz un chequeo de alineación superficial entre stem y opciones. Considera como señales de descarte fácil una alternativa incorrecta que:
+- no responda a la misma clase de cosa que pide el enunciado;
+- cambie de variable, entidad, dominio conceptual o nivel de abstracción respecto del resto;
+- contradiga una restricción explícita o una condición trivial del stem;
+- use signo, unidad, rango, cota, magnitud, dimensionalidad o formato claramente impropios;
+- introduzca un cuantificador absoluto, una salvedad aislada o una condición añadida no paralela a las demás;
+- resulte extrema, imposible, degenerada, caricaturesca o claramente menos verosímil que las otras opciones;
+- destaque por una anomalía formal aislada de notación, precisión numérica, longitud, estructura sintáctica, registro o estilo.
+
+Asigna 1 si ninguna opción incorrecta es obviamente descartable por estas pistas superficiales; 0 si al menos una lo es. Devuelve solo un número entre 0 y 1.

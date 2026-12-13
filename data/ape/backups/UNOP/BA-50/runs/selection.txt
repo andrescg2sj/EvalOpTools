@@ -1,0 +1,22 @@
+src: data/ape/backups/AA-100/runs/
+dst: data/ape/runs/
+prompt-9.txt
+prompt-24.txt
+prompt-19.txt
+prompt-23.txt
+prompt-7.txt
+prompt-90.txt
+prompt-30.txt
+prompt-58.txt
+prompt-44.txt
+prompt-36.txt
+prompt-68.txt
+prompt-77.txt
+prompt-54.txt
+prompt-52.txt
+prompt-73.txt
+prompt-33.txt
+prompt-89.txt
+prompt-92.txt
+prompt-70.txt
+prompt-80.txt

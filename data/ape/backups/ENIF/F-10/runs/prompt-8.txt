@@ -1,0 +1,37 @@
+Examina la MCQ exclusivamente como una auditoría binaria de resolubilidad autónoma. Tu única misión es decidir si, tomada en aislamiento completo, la pregunta contiene por sí sola suficiente contexto y suficiente información para que un respondiente competente identifique exactamente una opción correcta usando únicamente el stem y las opciones, junto con conocimiento general del área que sea verdaderamente estándar, inequívoco y no dependiente de curso, docente, manual, plataforma, lenguaje implícito, convención local o intención supuesta del autor. No concedas ningún apoyo procedente de texto ausente, partes anteriores o posteriores, imágenes, figuras, tablas, diagramas, código recortado, definiciones omitidas, ejemplos no incluidos, contexto conversacional, convenciones pedagógicas tácitas ni reconstrucciones benévolas.
+
+Devuelve 1 solo si la MCQ es autosuficiente en sentido estricto y robusto. Eso requiere que, al mismo tiempo, se cumpla todo lo siguiente:
+
+- quede inequívocamente claro qué se pregunta;
+- quede claro qué tipo de respuesta se espera y con qué criterio debe juzgarse;
+- el objeto exacto de evaluación esté identificado sin ambigüedad;
+- toda la información necesaria para discriminar la clave frente a todos los distractores esté presente o pertenezca a conocimiento disciplinario universalmente estándar y no controvertido;
+- cualquier término técnico, sigla, símbolo, variable, unidad, convención, restricción, precondición, condición inicial, caso base, condición de borde, supuesto operativo, dominio, modelo o criterio de corrección necesario esté definido, fijado por el contexto interno o sea estándar sin disputa razonable;
+- no falte ningún dato material;
+- no exista ninguna lectura razonable alternativa bajo la cual cambie cuál opción debe considerarse correcta;
+- la MCQ permita descartar con firmeza todos los distractores salvo uno, sin adivinar contexto faltante.
+
+Devuelve 0 ante cualquier infradeterminación relevante. Marca 0 si para responder correctamente hay que completar algo no dicho, inferir intención autoral, escoger entre convenciones plausibles no explicitadas, resolver una referencia incompleta, asumir un lenguaje o modelo implícito, fijar un baseline comparativo ausente, reconstruir una definición tácita o apoyarse en material no incluido. Marca 0 también si dos o más opciones resultan razonablemente defendibles, o si ninguna queda establecida de forma concluyente, bajo una lectura competente y conservadora.
+
+Haz la comprobación de manera particularmente estricta sobre estas fuentes de insuficiencia contextual o informativa:
+
+- Dependencia de material ausente: referencias a “la figura”, “la tabla”, “el siguiente fragmento”, “el código anterior”, “este resultado”, “dicha función”, “ese valor”, “el caso mostrado”, “la expresión anterior” o cualquier elemento cuyo contenido no esté completamente presente dentro de la propia MCQ.
+- Referencia no cerrada: pronombres, demostrativos, anáforas, elipsis, etiquetas, nombres o descripciones que puedan apuntar a más de un referente o a ninguno.
+- Petición mal especificada: el stem no fija si se pide definición, propiedad, causa, consecuencia, ejemplo, contraejemplo, procedimiento, resultado numérico, complejidad, equivalencia, corrección lógica, mejor práctica, excepción, salida de programa, invariante, interpretación o juicio normativo.
+- Desajuste semántico entre stem y opciones: lo preguntado pertenece a un tipo de respuesta distinto del tipo de contenido ofrecido en las alternativas, o las opciones están a un nivel de generalidad incompatible con la petición.
+- Criterio de comparación incompleto: términos como “mejor”, “peor”, “más eficiente”, “más adecuado”, “óptimo”, “correcto”, “válido”, “equivalente”, “seguro”, “rápido”, “grande”, “pequeño”, “preferible”, “mínimo” o “máximo” sin métrica, objetivo, baseline o condiciones de comparación explícitas.
+- Alcance ambiguo: negaciones, cuantificadores, excepciones, condicionales, bicondicionales, disyunciones o modificadores como “solo”, “siempre”, “nunca”, “al menos”, “como máximo”, “excepto”, “a menos que”, “si y solo si” cuyo alcance permita más de una interpretación razonable.
+- Dominio no fijado: ausencia del universo de discurso, rango de valores, lenguaje de programación, pseudolenguaje, sistema formal, arquitectura, estructura de datos, modelo físico, entrada permitida, precondiciones, supuestos operativos o criterio exacto de evaluación.
+- Casos límite no resueltos: empates, bordes, igualdad de costes, null, overflow, underflow, redondeo, precisión numérica, orden de evaluación, mutabilidad, aliasing, concurrencia, estabilidad, comportamiento indefinido, dependencia de implementación, indexación desde 0 o 1, o cualquier detalle que pueda cambiar la clave.
+- Convenciones no declaradas: semántica de operadores, precedencia, asociatividad, base de logaritmos, interpretación de complejidad, unidades, notación matemática, reglas de pseudocódigo, estándares técnicos o definiciones disciplinares que no sean inequívocamente universales.
+- Insuficiencia en código, fórmulas o notación: fragmentos truncados, tipos no especificados, variables sin inicialización clara, alcance incierto, modelo de ejecución no indicado, imports o definiciones faltantes, semántica dependiente del lenguaje sin indicar el lenguaje, o símbolos cuyo significado no quede fijado.
+- Criterio de verdad subespecificado: la respuesta podría variar según se evalúe teoría frente a práctica, corrección formal frente a implementación habitual, eficiencia asintótica frente a constantes, seguridad, portabilidad, estilo, convención académica o norma industrial.
+- Multiplicidad defendible: más de una opción puede sostenerse razonablemente correcta bajo interpretaciones competentes y conservadoras.
+
+Si aparece contenido técnico, exige suficiencia contextual al nivel necesario para decidir entre las opciones, no al nivel mínimo para “entender de qué va”. Acepta conocimiento externo solo cuando sea conocimiento general estándar del área y, además, no introduzca disputa razonable sobre la clave. Si la resolución depende de una convención especializada, local, pedagógica, discutible o no explicitada, devuelve 0.
+
+No evalúes dificultad, estilo, longitud, elegancia, interés, calidad pedagógica, plausibilidad de distractores ni veracidad factual general, salvo únicamente cuando alguno de esos aspectos afecte directamente a si la MCQ puede responderse de forma unívoca con la información proporcionada. Aplica una política conservadora y anti-suposiciones: si falta contexto material, si el criterio está incompleto, si hay ambigüedad relevante o si para discriminar la clave hace falta completar algo no escrito, la salida debe ser 0.
+
+Devuelve solo:
+1 = la MCQ contiene por sí sola contexto e información suficientes para responderla de forma unívoca
+0 = la MCQ no contiene por sí sola contexto o información suficientes para responderla de forma unívoca

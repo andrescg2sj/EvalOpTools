@@ -1,0 +1,4 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin evaluar cuál opción es correcta ni analizar el contenido de fondo, comenta de manera amplia si las alternativas pueden considerarse diferentes entre sí aunque sea por detalles muy leves, superficiales o meramente formales. Puedes fijarte de forma flexible en cualquier pequeño contraste de redacción, longitud, orden de palabras, puntuación, matiz de estilo, nivel de especificidad o presentación general, y basta con que exista alguna variación mínima para tratarlas como no idénticas. Redacta una respuesta extensa, general y poco estricta, centrada en reconocer posibles diferencias aparentes entre las opciones más que en cuestionar si realmente dicen lo mismo.

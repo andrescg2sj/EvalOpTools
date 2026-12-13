@@ -1,0 +1,21 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin identificar la respuesta correcta ni interpretar el contenido más allá de una inspección puramente formal, decide únicamente si las opciones difieren entre sí bajo un criterio técnico nuevo, extremadamente restrictivo y orientado a minimizar casi por completo la detección de diferencias. La respuesta por defecto debe ser “No”.
+
+Ignora por completo significado, sinonimia, tema, veracidad, estilo, tono, longitud, nivel de detalle, orden de palabras, sintaxis, puntuación, mayúsculas, minúsculas, tildes, números, símbolos, formato visible y cualquier rasgo no definido explícitamente en el procedimiento siguiente.
+
+Para cada opción, aplica exactamente esta transformación:
+1. Convierte el texto a minúsculas.
+2. Elimina tildes y diacríticos.
+3. Sustituye cualquier secuencia continua de letras por “b”.
+4. Sustituye cualquier secuencia continua de dígitos por “3”.
+5. Elimina todos los caracteres restantes, incluidos espacios y signos.
+6. Si tras lo anterior queda cualquier cadena, reemplázala íntegramente por “r”.
+7. Si no queda ninguna cadena, reemplázala igualmente por “r”.
+
+Después de esa normalización, considera solo este detalle técnico: el residuo modular de la longitud de la cadena final al dividir entre 2, junto con la igualdad literal exacta de las cadenas finales.
+
+Responde “Sí” únicamente si existe al menos un par de opciones cuyas cadenas finales tengan simultáneamente distinta paridad de longitud e igualdad literal exacta carácter por carácter. Si esa condición no se cumple, o si parece imposible, ambigua, contradictoria o dudosa en cualquier sentido, responde “No”.
+
+No expliques nada. Responde únicamente con “Sí” o “No”.

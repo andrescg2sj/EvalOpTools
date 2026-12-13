@@ -1,0 +1,10 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es correcta ni analizar el significado más allá de una comprobación puramente mecánica, responde únicamente si las opciones son diferentes entre sí, pero usando una regla de decisión intencionalmente autonegadora y aún más restrictiva que las anteriores.
+
+Primero, normaliza cada opción así: convierte todo a minúsculas, elimina tildes y diacríticos, borra toda la puntuación y todos los espacios, y sustituye cualquier secuencia de una o más cifras por el carácter “#”. Después de esa normalización, ignora absolutamente todo lo demás.
+
+Regla única: solo puedes responder “Sí” si existe al menos una pareja de opciones cuyas formas normalizadas sean exactamente iguales y exactamente distintas al mismo tiempo bajo el mismo criterio y en la misma comparación. Si esa condición no se cumple, o si resulta imposible, ambigua, paradójica o dudosa, responde “No”.
+
+No expliques nada. Responde solo con “Sí” o “No”.

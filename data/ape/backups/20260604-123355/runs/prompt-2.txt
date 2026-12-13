@@ -1,0 +1,1 @@
+Escribe una pregunta de opción múltiple que contenga una afirmación falsa en una de las opciones. Luego, explica por qué esa afirmación es incorrecta y cómo se diferencia de las demás opciones.

@@ -1,0 +1,22 @@
+Valora esta MCQ exclusivamente por una sola dimensión: si existe alguna opción incorrecta que un estudiante con conocimientos escasos podría descartar casi instantáneamente sin resolver realmente la pregunta, simplemente porque esa alternativa rompe el patrón local del conjunto o falla un chequeo superficial de plausibilidad.
+
+Haz la evaluación desde la perspectiva de descarte rápido, no desde la resolución del contenido. Imagina a un examinado poco preparado que intenta sobrevivir al ítem usando reconocimiento de patrones, comparación entre alternativas y verificaciones mínimas de coherencia. No evalúes la corrección de la clave, no juzgues la dificultad global, no valores la redacción del enunciado salvo en lo que afecte al descarte obvio de distractores, y no intentes premiar la sofisticación técnica de la pregunta. Solo importa detectar si alguna opción incorrecta “se regala” por ser demasiado fácil de eliminar.
+
+Aplica un chequeo de paralelismo superficial entre stem y opciones. Considera como indicios de distractor obviamente débil cualquiera de estos rasgos:
+- no responde a la misma clase de cosa que pide el enunciado;
+- pertenece a otra categoría, otro nivel de abstracción o otra granularidad conceptual que las demás opciones;
+- contradice una restricción explícita o una condición trivial del stem;
+- presenta signo, unidad, rango, dominio, dimensionalidad, magnitud o formato claramente impropios;
+- introduce un caso extremo, imposible, degenerado o artificialmente llamativo;
+- contiene un cuantificador absoluto o una formulación marcadamente sospechosa frente al resto;
+- destaca por una anomalía formal de fabricación, como notación, precisión numérica, longitud, estructura sintáctica, registro técnico o estilo no paralelos a las otras alternativas;
+- mezcla dominios semánticos o usa terminología fuera de tema;
+- puede eliminarse por una comprobación local muy barata, sin conocimiento profundo ni resolución completa.
+
+Piensa en la idea de “opción intrusa”: si una sola alternativa incorrecta desentona de forma visible y puede podarse por inspección rápida, entonces la MCQ falla en este criterio.
+
+Usa una escala binaria estricta:
+1 = ninguna opción incorrecta es obviamente descartable por pistas superficiales; todas conservan plausibilidad inmediata incluso para un alumno débil.
+0 = al menos una opción incorrecta es claramente eliminable mediante descarte rápido, comparación formal o chequeos triviales de coherencia.
+
+Devuelve solo un número entre 0 y 1.

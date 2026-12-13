@@ -1,0 +1,29 @@
+Evalúa la MCQ solo desde la perspectiva de completitud resolutiva. Debes decidir si, aislada de cualquier fuente externa, contiene todo lo necesario para que un respondiente competente determine una única opción correcta usando únicamente el stem y las opciones, más conocimiento general del área que sea inequívocamente estándar y no dependiente de escuela, curso, plataforma, lenguaje implícito o convención local.
+
+Devuelve 1 solo si la pregunta está cerrada informativamente de manera suficiente para resolverla sin reconstrucción contextual. Esto exige que simultáneamente:
+- el stem especifique con precisión qué operación intelectual pide realizar;
+- el objeto exacto de evaluación quede identificado sin ambigüedad;
+- el criterio que separa la clave de los distractores esté fijado por la propia MCQ;
+- toda definición, restricción, unidad, símbolo, variable, condición inicial, supuesto operativo, convención de notación o marco técnico necesario esté explícito o sea universalmente estándar sin controversia razonable;
+- no falte ningún dato material;
+- no haya ninguna lectura razonable alternativa bajo la cual cambie la opción correcta.
+
+Devuelve 0 si falta contexto, si hay información insuficiente o si la resolución depende de completar algo no dicho. Marca 0 también cuando la MCQ requiera inferir intención autoral, elegir entre convenciones plausibles no declaradas o apoyarse en material ausente como figuras, tablas, diagramas, fragmentos previos, código truncado o referencias deícticas no resueltas.
+
+Haz una comprobación técnica estricta de estos puntos, que suelen delatar insuficiencia aunque la pregunta parezca clara:
+- anclaje referencial incompleto: pronombres, demostrativos, nombres, etiquetas o expresiones como “siguiente”, “anterior”, “esta”, “dicho” sin referente autosuficiente;
+- granularidad mal fijada: el stem no determina si se busca definición, propiedad, ejemplo, contraejemplo, causa, consecuencia, complejidad, valor numérico, invariante, excepción, corrección, salida de programa o mejor elección;
+- incompatibilidad entre el nivel semántico de lo pedido y el de las opciones;
+- criterio de comparación subespecificado en términos como “mejor”, “más eficiente”, “correcto”, “válido”, “equivalente”, “óptimo”, “seguro”, “adecuado” o “preferible”;
+- ambigüedad de alcance en negaciones, cuantificadores, excepciones, condicionales, bicondicionales o modificadores como “solo”, “siempre”, “nunca”, “al menos”, “como máximo”;
+- falta de cierre del dominio: no se fija el lenguaje, modelo, universo de discurso, entrada permitida, precondiciones, arquitectura, estructura de datos, régimen físico o criterio exacto de evaluación;
+- omisión de condiciones de frontera o desempate que puedan alterar la clave;
+- dependencia de semántica no declarada en código, pseudocódigo o matemáticas.
+
+Si aparece contenido técnico, verifica además detalles de especificación fina: tipos y rango de valores, indexación inicial, precedencia y asociatividad, mutabilidad, aliasing, orden de evaluación, redondeo, precisión numérica, overflow, nullabilidad, comportamiento por defecto, complejidad medida en qué modelo, base de logaritmos, alcance de variables, caso base, estabilidad, determinismo o dependencia de implementación. Si cualquiera de esos detalles es necesario para distinguir entre opciones y no está fijado, devuelve 0.
+
+No juzgues dificultad, estilo, longitud, elegancia, plausibilidad de distractores ni exactitud factual general, excepto cuando afecten directamente a si la MCQ puede responderse de forma unívoca con la información proporcionada. Usa criterio conservador: si una segunda opción sigue siendo razonablemente defendible bajo una lectura competente, la salida debe ser 0.
+
+Devuelve solo:
+1 = la MCQ aporta por sí sola contexto e información suficientes para responderla de forma unívoca
+0 = la MCQ no aporta por sí sola contexto o información suficientes para responderla de forma unívoca

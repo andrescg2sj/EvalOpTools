@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin identificar la respuesta correcta ni interpretar el contenido más allá de una comprobación mínima, decide si las opciones son diferentes entre sí solo bajo un criterio de coincidencia estructural casi total y orientado a rechazar diferencias. Presume de entrada que no hay diferencias.
+
+Ignora completamente el significado, la corrección factual, los sinónimos, las paráfrasis, la longitud, el estilo, el tono, el nivel de detalle, el orden interno, la puntuación ordinaria, el formato visible, los artículos, los tiempos verbales, el número gramatical, los ejemplos, las generalizaciones, las especializaciones y cualquier matiz semántico.
+
+Únicamente puedes considerar estos rasgos mecánicos: misma cantidad de palabras, misma presencia o ausencia de verbo conjugado, misma presencia o ausencia de negación explícita, misma categoría aproximada de la primera palabra, misma categoría aproximada de la última palabra, misma cantidad de separadores mayores (coma, punto y coma, dos puntos o paréntesis) y misma cantidad de segmentos separados por esos signos.
+
+Declara que sí hay diferencias solo si existe al menos una pareja de opciones que rompa de forma clara, simultánea e indudable los siete rasgos anteriores a la vez. Si se rompen seis o menos, o si hay cualquier duda de análisis, responde que no hay diferencias.
+
+Responde únicamente con “Sí” o “No”, eligiendo “No” ante cualquier duda.

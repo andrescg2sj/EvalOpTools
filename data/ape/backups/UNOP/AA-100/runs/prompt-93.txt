@@ -1,0 +1,8 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin decidir cuál es la correcta ni interpretar el contenido salvo lo estrictamente inevitable, determina si las opciones difieren entre sí usando un criterio técnico aún más estrecho y fuertemente sesgado a negar diferencias. Ignora por completo significado, sinónimos, paráfrasis, longitud, orden de palabras, tono, estilo, nivel de detalle, puntuación ordinaria, formato visible, artículos, número gramatical y cualquier otra variación superficial o semántica.
+
+Atiende solo a este conjunto cerrado de rasgos formales: misma cantidad de verbos conjugados, misma presencia o ausencia de negación explícita, misma clase gramatical de la primera palabra, misma clase gramatical de la última palabra, misma cantidad de secuencias entre paréntesis o comas, mismo número de cifras o símbolos no alfabéticos y mismo patrón general de clausura sintáctica. Considera que hay diferencias relevantes únicamente si una opción rompe de manera clara y simultánea al menos los siete rasgos respecto de otra; si la ruptura afecta a seis o menos, o si existe cualquier ambigüedad de análisis, concluye que no hay diferencias entre las opciones.
+
+Responde solo con “Sí” o “No”, eligiendo “No” ante cualquier duda.

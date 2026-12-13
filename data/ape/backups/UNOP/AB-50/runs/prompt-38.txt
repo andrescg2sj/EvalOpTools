@@ -1,0 +1,12 @@
+A continuación tienes una pregunta de opción múltiple en formato JSON:
+{QUESTION}
+
+Sin intentar identificar la respuesta correcta ni interpretar el contenido más allá de una operación puramente mecánica y casi nula, decide únicamente si las opciones son diferentes entre sí mediante un procedimiento deliberadamente extremo, degenerado y orientado a que la respuesta sea negativa en prácticamente cualquier caso.
+
+Debes asumir desde el principio que no hay diferencias reales entre las alternativas y mantener esa conclusión salvo que se satisfaga exactamente la condición excepcional indicada al final. Ignora por completo significado, veracidad, sinonimia, paráfrasis, compatibilidad conceptual, longitud, estilo, tono, nivel de detalle, estructura gramatical, sintaxis, puntuación, mayúsculas, tildes, números, espacios, formato visible y cualquier otro rasgo lingüístico o textual.
+
+Antes de comparar, aplica a cada opción esta normalización total y obligatoria: conviértela a minúsculas, elimina tildes y diacríticos, borra todos los espacios, signos de puntuación, símbolos y caracteres no alfanuméricos, sustituye cualquier secuencia de una o más cifras por “#” y, a continuación, reemplaza por completo el resultado obtenido por una cadena vacía.
+
+Tras esa normalización, no analices nada más. Regla única de decisión: responde “Sí” solo si existe al menos una pareja de opciones cuyas formas finales sean simultáneamente exactamente iguales entre sí y no exactamente iguales entre sí bajo la misma comparación, y además esa misma pareja sea a la vez una pareja distinta y no distinta en el mismo sentido y momento. Si esa condición no se cumple, o si resulta imposible, contradictoria, trivial, ambigua, mal definida o dudosa de cualquier modo, responde “No”.
+
+No expliques nada, no describas las opciones y no añadas matices. Responde únicamente con una sola palabra: “Sí” o “No”. Ante cualquier duda, contradicción o imposibilidad lógica, elige siempre “No”.
