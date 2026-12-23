@@ -11,6 +11,15 @@ Please see the [Setup instructions in the Wiki](https://github.com/andrescg2sj/E
 
 Before using the application, you will need to write your own OpenAI API key into the file: `config/api_keys.json`.
 
+## Other configurations
+
+Before using this tool, you will need to install [MLAutoeval-D](https://github.com/andrescg2sj/MLAutoeval-D) in your computer, and **modify the file** `scripts/benchmark.sh` in EvalOpTools to set the variable `AUTOEVAL_PATH` to the path where MLAutoeval-D is installed. 
+
+Beware that **executing EvalOpTools will overwrite the prompts of the specified criteria in that installation**.
+
+The automatic prompt optimization tool can be executed using the module module `evaloptools.ape.optimizer`.
+
+The subcriteria tool is contained the module `evaloptools.subcriteria`.
 
 ## Developer notes
 
